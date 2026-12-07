@@ -1,0 +1,8 @@
+from src.config import ARTIFACTS_DIR, COURSE_LABELS, PROJECT_ROOT, SUBJECT_TO_COURSE
+
+__all__ = [
+    "ARTIFACTS_DIR",
+    "COURSE_LABELS",
+    "PROJECT_ROOT",
+    "SUBJECT_TO_COURSE",
+]

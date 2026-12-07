@@ -1,0 +1,1462 @@
+{
+  "test_samples": 189,
+  "course_labels": [
+    "Algoritma, Struktur Data & Teori Komputasi",
+    "Keamanan Siber & Jaringan",
+    "Kecerdasan Buatan & Machine Learning",
+    "Matematika Diskrit & Logika",
+    "Sistem Digital & Arsitektur Komputer"
+  ],
+  "classification_comparison": [
+    {
+      "model": "LinearSVM (Calibrated)",
+      "macro_f1": 0.9329,
+      "accuracy": 0.9418,
+      "weighted_f1": 0.9413,
+      "avg_latency_ms": 3.869,
+      "fallback_rate_pct": 0.0
+    },
+    {
+      "model": "IndoBERT (Fine-Tuned)",
+      "macro_f1": 0.9239,
+      "accuracy": 0.9312,
+      "weighted_f1": 0.9311,
+      "avg_latency_ms": 9.802,
+      "fallback_rate_pct": 100.0
+    },
+    {
+      "model": "Hybrid (threshold=0.55)",
+      "macro_f1": 0.9544,
+      "accuracy": 0.9577,
+      "weighted_f1": 0.9576,
+      "avg_latency_ms": 4.593,
+      "fallback_rate_pct": 7.41
+    },
+    {
+      "model": "Hybrid (threshold=0.65)",
+      "macro_f1": 0.9358,
+      "accuracy": 0.9418,
+      "weighted_f1": 0.9414,
+      "avg_latency_ms": 5.563,
+      "fallback_rate_pct": 17.46
+    },
+    {
+      "model": "Hybrid (threshold=0.75)",
+      "macro_f1": 0.9285,
+      "accuracy": 0.9365,
+      "weighted_f1": 0.9358,
+      "avg_latency_ms": 6.075,
+      "fallback_rate_pct": 22.75
+    }
+  ],
+  "per_source_hybrid_metrics": [
+    {
+      "dataset_source": "global_mmlu_id",
+      "samples": 163,
+      "accuracy": 0.9509,
+      "macro_f1": 0.9458
+    },
+    {
+      "dataset_source": "mmlu_prox_id",
+      "samples": 26,
+      "accuracy": 0.8846,
+      "macro_f1": 0.6151
+    }
+  ],
+  "svm_confidence_summary": {
+    "min": 0.3916,
+    "p25": 0.7972,
+    "median": 0.8963,
+    "p75": 0.9551,
+    "max": 0.9917
+  },
+  "classification_reports": {
+    "LinearSVM": {
+      "Algoritma, Struktur Data & Teori Komputasi": {
+        "precision": 0.8688524590163934,
+        "recall": 0.9814814814814815,
+        "f1-score": 0.9217391304347826,
+        "support": 54.0
+      },
+      "Keamanan Siber & Jaringan": {
+        "precision": 0.9411764705882353,
+        "recall": 0.7619047619047619,
+        "f1-score": 0.8421052631578947,
+        "support": 21.0
+      },
+      "Kecerdasan Buatan & Machine Learning": {
+        "precision": 1.0,
+        "recall": 0.9130434782608695,
+        "f1-score": 0.9545454545454546,
+        "support": 23.0
+      },
+      "Matematika Diskrit & Logika": {
+        "precision": 0.9574468085106383,
+        "recall": 0.9574468085106383,
+        "f1-score": 0.9574468085106383,
+        "support": 47.0
+      },
+      "Sistem Digital & Arsitektur Komputer": {
+        "precision": 1.0,
+        "recall": 0.9772727272727273,
+        "f1-score": 0.9885057471264368,
+        "support": 44.0
+      },
+      "accuracy": 0.9417989417989417,
+      "macro avg": {
+        "precision": 0.9534951476230535,
+        "recall": 0.9182298514860957,
+        "f1-score": 0.9328684807550415,
+        "support": 189.0
+      },
+      "weighted avg": {
+        "precision": 0.9454113157102549,
+        "recall": 0.9417989417989417,
+        "f1-score": 0.9413064650682683,
+        "support": 189.0
+      }
+    },
+    "IndoBERT": {
+      "Algoritma, Struktur Data & Teori Komputasi": {
+        "precision": 0.9122807017543859,
+        "recall": 0.9629629629629629,
+        "f1-score": 0.9369369369369369,
+        "support": 54.0
+      },
+      "Keamanan Siber & Jaringan": {
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.9230769230769231,
+        "support": 21.0
+      },
+      "Kecerdasan Buatan & Machine Learning": {
+        "precision": 0.8695652173913043,
+        "recall": 0.8695652173913043,
+        "f1-score": 0.8695652173913043,
+        "support": 23.0
+      },
+      "Matematika Diskrit & Logika": {
+        "precision": 0.9375,
+        "recall": 0.9574468085106383,
+        "f1-score": 0.9473684210526315,
+        "support": 47.0
+      },
+      "Sistem Digital & Arsitektur Komputer": {
+        "precision": 0.9534883720930233,
+        "recall": 0.9318181818181818,
+        "f1-score": 0.9425287356321839,
+        "support": 44.0
+      },
+      "accuracy": 0.9312169312169312,
+      "macro avg": {
+        "precision": 0.9345668582477428,
+        "recall": 0.915787205565189,
+        "f1-score": 0.923895246817996,
+        "support": 189.0
+      },
+      "weighted avg": {
+        "precision": 0.9326938955916925,
+        "recall": 0.9312169312169312,
+        "f1-score": 0.9310941277063478,
+        "support": 189.0
+      }
+    },
+    "Hybrid_0.65": {
+      "Algoritma, Struktur Data & Teori Komputasi": {
+        "precision": 0.8983050847457628,
+        "recall": 0.9814814814814815,
+        "f1-score": 0.9380530973451328,
+        "support": 54.0
+      },
+      "Keamanan Siber & Jaringan": {
+        "precision": 1.0,
+        "recall": 0.8095238095238095,
+        "f1-score": 0.8947368421052632,
+        "support": 21.0
+      },
+      "Kecerdasan Buatan & Machine Learning": {
+        "precision": 0.9545454545454546,
+        "recall": 0.9130434782608695,
+        "f1-score": 0.9333333333333333,
+        "support": 23.0
+      },
+      "Matematika Diskrit & Logika": {
+        "precision": 0.9375,
+        "recall": 0.9574468085106383,
+        "f1-score": 0.9473684210526315,
+        "support": 47.0
+      },
+      "Sistem Digital & Arsitektur Komputer": {
+        "precision": 0.9767441860465116,
+        "recall": 0.9545454545454546,
+        "f1-score": 0.9655172413793104,
+        "support": 44.0
+      },
+      "accuracy": 0.9417989417989417,
+      "macro avg": {
+        "precision": 0.9534189450675458,
+        "recall": 0.9232082064644509,
+        "f1-score": 0.9358017870431341,
+        "support": 189.0
+      },
+      "weighted avg": {
+        "precision": 0.9444564244278475,
+        "recall": 0.9417989417989417,
+        "f1-score": 0.9413760953316281,
+        "support": 189.0
+      }
+    }
+  },
+  "confusion_matrices": {
+    "LinearSVM": [
+      [
+        53,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        5,
+        16,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        21,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        45,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        43
+      ]
+    ],
+    "IndoBERT": [
+      [
+        52,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        18,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        20,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        45,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        2,
+        41
+      ]
+    ],
+    "Hybrid (t=0.65)": [
+      [
+        53,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        3,
+        17,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        21,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        45,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        42
+      ]
+    ]
+  },
+  "top_confused_pairs": {
+    "LinearSVM": [
+      {
+        "actual": "Keamanan Siber & Jaringan",
+        "predicted": "Algoritma, Struktur Data & Teori Komputasi",
+        "count": 5
+      },
+      {
+        "actual": "Algoritma, Struktur Data & Teori Komputasi",
+        "predicted": "Matematika Diskrit & Logika",
+        "count": 1
+      },
+      {
+        "actual": "Kecerdasan Buatan & Machine Learning",
+        "predicted": "Algoritma, Struktur Data & Teori Komputasi",
+        "count": 1
+      },
+      {
+        "actual": "Kecerdasan Buatan & Machine Learning",
+        "predicted": "Matematika Diskrit & Logika",
+        "count": 1
+      },
+      {
+        "actual": "Matematika Diskrit & Logika",
+        "predicted": "Algoritma, Struktur Data & Teori Komputasi",
+        "count": 1
+      }
+    ],
+    "IndoBERT": [
+      {
+        "actual": "Keamanan Siber & Jaringan",
+        "predicted": "Algoritma, Struktur Data & Teori Komputasi",
+        "count": 2
+      },
+      {
+        "actual": "Sistem Digital & Arsitektur Komputer",
+        "predicted": "Matematika Diskrit & Logika",
+        "count": 2
+      },
+      {
+        "actual": "Algoritma, Struktur Data & Teori Komputasi",
+        "predicted": "Kecerdasan Buatan & Machine Learning",
+        "count": 1
+      },
+      {
+        "actual": "Algoritma, Struktur Data & Teori Komputasi",
+        "predicted": "Sistem Digital & Arsitektur Komputer",
+        "count": 1
+      },
+      {
+        "actual": "Keamanan Siber & Jaringan",
+        "predicted": "Kecerdasan Buatan & Machine Learning",
+        "count": 1
+      }
+    ],
+    "Hybrid (t=0.65)": [
+      {
+        "actual": "Keamanan Siber & Jaringan",
+        "predicted": "Algoritma, Struktur Data & Teori Komputasi",
+        "count": 3
+      },
+      {
+        "actual": "Matematika Diskrit & Logika",
+        "predicted": "Algoritma, Struktur Data & Teori Komputasi",
+        "count": 2
+      },
+      {
+        "actual": "Sistem Digital & Arsitektur Komputer",
+        "predicted": "Matematika Diskrit & Logika",
+        "count": 2
+      },
+      {
+        "actual": "Algoritma, Struktur Data & Teori Komputasi",
+        "predicted": "Sistem Digital & Arsitektur Komputer",
+        "count": 1
+      },
+      {
+        "actual": "Keamanan Siber & Jaringan",
+        "predicted": "Kecerdasan Buatan & Machine Learning",
+        "count": 1
+      }
+    ]
+  },
+  "retrieval_ablation": [
+    {
+      "strategy": "TF-IDF Baseline (Hard)",
+      "course_hit_at_3": 0.9418,
+      "sub_subject_consistency_at_3": 0.8536,
+      "sub_subject_consistency_at_5": 0.8402,
+      "matdisk_consistency_at_3": 0.9433,
+      "matdisk_consistency_at_5": 0.9404,
+      "algo_consistency_at_3": 0.7346,
+      "avg_latency_ms": 2.007,
+      "p95_latency_ms": 2.261
+    },
+    {
+      "strategy": "TF-IDF Tuned + Stopword (Hard)",
+      "course_hit_at_3": 0.9418,
+      "sub_subject_consistency_at_3": 0.8501,
+      "sub_subject_consistency_at_5": 0.8339,
+      "matdisk_consistency_at_3": 0.9433,
+      "matdisk_consistency_at_5": 0.9404,
+      "algo_consistency_at_3": 0.7222,
+      "avg_latency_ms": 3.407,
+      "p95_latency_ms": 3.806
+    },
+    {
+      "strategy": "Okapi BM25 CSR (Hard)",
+      "course_hit_at_3": 0.9418,
+      "sub_subject_consistency_at_3": 0.843,
+      "sub_subject_consistency_at_5": 0.8169,
+      "matdisk_consistency_at_3": 0.9433,
+      "matdisk_consistency_at_5": 0.9447,
+      "algo_consistency_at_3": 0.7037,
+      "avg_latency_ms": 2.431,
+      "p95_latency_ms": 2.753
+    },
+    {
+      "strategy": "Dense E5-small (Hard)",
+      "course_hit_at_3": 0.9418,
+      "sub_subject_consistency_at_3": 0.8413,
+      "sub_subject_consistency_at_5": 0.8201,
+      "matdisk_consistency_at_3": 0.9504,
+      "matdisk_consistency_at_5": 0.9362,
+      "algo_consistency_at_3": 0.7099,
+      "avg_latency_ms": 14.848,
+      "p95_latency_ms": 16.461
+    },
+    {
+      "strategy": "Hybrid BM25+E5 RRF (Hard)",
+      "course_hit_at_3": 0.9418,
+      "sub_subject_consistency_at_3": 0.8642,
+      "sub_subject_consistency_at_5": 0.837,
+      "matdisk_consistency_at_3": 0.9574,
+      "matdisk_consistency_at_5": 0.9574,
+      "algo_consistency_at_3": 0.7469,
+      "avg_latency_ms": 16.491,
+      "p95_latency_ms": 17.789
+    },
+    {
+      "strategy": "Hybrid BM25+E5 RRF (Soft Top-2)",
+      "course_hit_at_3": 0.94,
+      "sub_subject_consistency_at_3": 0.8624,
+      "sub_subject_consistency_at_5": 0.8339,
+      "matdisk_consistency_at_3": 0.9716,
+      "matdisk_consistency_at_5": 0.9702,
+      "algo_consistency_at_3": 0.7346,
+      "avg_latency_ms": 16.483,
+      "p95_latency_ms": 17.692
+    }
+  ],
+  "retrieval_and_memory": {
+    "oracle_upper_bound": {
+      "tfidf_raw": {
+        "sub_subject_consistency_at_3": 0.9083,
+        "sub_subject_consistency_at_5": 0.8899
+      },
+      "hybrid": {
+        "sub_subject_consistency_at_3": 0.9206,
+        "sub_subject_consistency_at_5": 0.8931
+      }
+    },
+    "memory_report": {
+      "baseline_tfidf_shape": [
+        754,
+        15000
+      ],
+      "baseline_tfidf_nnz": 37591,
+      "baseline_tfidf_ram_kb": 443.47,
+      "baseline_tfidf_disk_kb": 236.01,
+      "tuned_tfidf_ram_kb": 204.04,
+      "tuned_tfidf_disk_kb": 119.19,
+      "bm25_ram_kb": 204.04,
+      "bm25_disk_kb": 34.92,
+      "dense_shape": [
+        754,
+        384
+      ],
+      "dense_ram_kb": 1131.0,
+      "dense_disk_kb": 1131.12,
+      "total_hybrid_ram_kb": 1539.08
+    },
+    "num_queries": 189
+  },
+  "paraphrase_stress_test": [
+    {
+      "title": "Parafrase Binary Search vs Quicksort",
+      "expected_course": "Algoritma, Struktur Data & Teori Komputasi",
+      "query_text": "Bagaimana kecepatan eksekusi pencarian biner dibandingkan pengurutan cepat saat data sudah terurut?",
+      "tfidf_raw": {
+        "predicted_course": "Algoritma, Struktur Data & Teori Komputasi",
+        "confidence": 0.869,
+        "model_used": "LinearSVM",
+        "retrieval_mode": "tfidf_raw",
+        "filter_mode": "hard_top1",
+        "top2_courses": [
+          {
+            "course": "Algoritma, Struktur Data & Teori Komputasi",
+            "probability": 0.869
+          },
+          {
+            "course": "Keamanan Siber & Jaringan",
+            "probability": 0.0833
+          }
+        ],
+        "low_similarity_warning": false,
+        "classification_latency_ms": 4.384,
+        "retrieval_latency_ms": 2.124,
+        "similar_questions": [
+          {
+            "rank": 1,
+            "similarity_score": 0.2354,
+            "sparse_score": 0.2354,
+            "bm25_score": null,
+            "dense_score": null,
+            "rrf_score": null,
+            "sample_id": "high_school_computer_science/test/48",
+            "dataset_source": "global_mmlu_id",
+            "subject": "high_school_computer_science",
+            "course_label": "Algoritma, Struktur Data & Teori Komputasi",
+            "question": "Seorang programmer sedang memilih antara menggunakan pencarian linear atau biner untuk menemukan nilai target dalam daftar yang diurutkan. Manakah dari berikut ini yang benar?",
+            "options": {
+              "A": "Dalam semua kasus, pencarian biner dari daftar yang diurutkan memerlukan lebih sedikit perbandingan daripada pencarian linear.",
+              "B": "Secara umum, keuntungan menggunakan pencarian biner dibandingkan pencarian linear meningkat seiring dengan bertambahnya ukuran daftar.",
+              "C": "Pencarian linear umumnya akan berjalan lebih cepat daripada pencarian biner karena pencarian linear memerlukan penerapan baris kode yang lebih sedikit.",
+              "D": "Menggunakan pencarian linear lebih baik daripada menggunakan pencarian biner jika ada potensi target tidak ditemukan dalam daftar."
+            },
+            "answer": "B"
+          },
+          {
+            "rank": 2,
+            "similarity_score": 0.1413,
+            "sparse_score": 0.1413,
+            "bm25_score": null,
+            "dense_score": null,
+            "rrf_score": null,
+            "sample_id": "college_computer_science/test/53",
+            "dataset_source": "global_mmlu_id",
+            "subject": "college_computer_science",
+            "course_label": "Algoritma, Struktur Data & Teori Komputasi",
+            "question": "Manakah dari algoritma pengurutan berikut yang memiliki waktu proses kasus rata-rata dan kasus terburuk O (n log n)?",
+            "options": {
+              "A": "Pengurutan gelembung",
+              "B": "Pengurutan penyisipan (Insertion sort)",
+              "C": "Pengurutan penggabungan (Merge sort)",
+              "D": "Quicksort"
+            },
+            "answer": "C"
+          }
+        ]
+      },
+      "hybrid_soft": {
+        "predicted_course": "Algoritma, Struktur Data & Teori Komputasi",
+        "confidence": 0.869,
+        "model_used": "LinearSVM",
+        "retrieval_mode": "hybrid",
+        "filter_mode": "hard_top1",
+        "top2_courses": [
+          {
+            "course": "Algoritma, Struktur Data & Teori Komputasi",
+            "probability": 0.869
+          },
+          {
+            "course": "Keamanan Siber & Jaringan",
+            "probability": 0.0833
+          }
+        ],
+        "low_similarity_warning": false,
+        "classification_latency_ms": 3.695,
+        "retrieval_latency_ms": 17.703,
+        "similar_questions": [
+          {
+            "rank": 1,
+            "similarity_score": 0.7122,
+            "sparse_score": 0.3888,
+            "bm25_score": 27.8123,
+            "dense_score": 0.8864,
+            "rrf_score": 0.016393,
+            "sample_id": "high_school_computer_science/test/48",
+            "dataset_source": "global_mmlu_id",
+            "subject": "high_school_computer_science",
+            "course_label": "Algoritma, Struktur Data & Teori Komputasi",
+            "question": "Seorang programmer sedang memilih antara menggunakan pencarian linear atau biner untuk menemukan nilai target dalam daftar yang diurutkan. Manakah dari berikut ini yang benar?",
+            "options": {
+              "A": "Dalam semua kasus, pencarian biner dari daftar yang diurutkan memerlukan lebih sedikit perbandingan daripada pencarian linear.",
+              "B": "Secara umum, keuntungan menggunakan pencarian biner dibandingkan pencarian linear meningkat seiring dengan bertambahnya ukuran daftar.",
+              "C": "Pencarian linear umumnya akan berjalan lebih cepat daripada pencarian biner karena pencarian linear memerlukan penerapan baris kode yang lebih sedikit.",
+              "D": "Menggunakan pencarian linear lebih baik daripada menggunakan pencarian biner jika ada potensi target tidak ditemukan dalam daftar."
+            },
+            "answer": "B"
+          },
+          {
+            "rank": 2,
+            "similarity_score": 0.6068,
+            "sparse_score": 0.157,
+            "bm25_score": 11.6432,
+            "dense_score": 0.849,
+            "rrf_score": 0.015927,
+            "sample_id": "college_computer_science/test/31",
+            "dataset_source": "global_mmlu_id",
+            "subject": "college_computer_science",
+            "course_label": "Algoritma, Struktur Data & Teori Komputasi",
+            "question": "Dalam sebuah pohon pencarian biner tinggi-seimbang, tinggi keturunan (descendant) kiri dan kanan dari node apa pun berbeda paling banyak 1. Manakah dari pernyataan berikut yang benar terkait pohon tersebut?\nI Waktu pencarian kasus terburuk adalah logaritmik dalam jumlah node.\nII. Waktu pencarian kasus rata-rata adalah logaritmik dalam jumlah node.\nIII. Waktu pencarian kasus terbaik adalah proporsional terhadap tinggi pohon.\nIV. Tinggi pohon adalah logaritmik dalam jumlah node.",
+            "options": {
+              "A": "I dan III saja",
+              "B": "II dan III saja",
+              "C": "II dan IV saja",
+              "D": "I, II, dan IV"
+            },
+            "answer": "D"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Parafrase MITM / Peladen Web",
+      "expected_course": "Keamanan Siber & Jaringan",
+      "query_text": "Bagaimana cara kerja penyadapan lalu lintas komunikasi terenkripsi antara klien dan peladen web?",
+      "tfidf_raw": {
+        "predicted_course": "Keamanan Siber & Jaringan",
+        "confidence": 0.9073,
+        "model_used": "LinearSVM",
+        "retrieval_mode": "tfidf_raw",
+        "filter_mode": "hard_top1",
+        "top2_courses": [
+          {
+            "course": "Keamanan Siber & Jaringan",
+            "probability": 0.9073
+          },
+          {
+            "course": "Sistem Digital & Arsitektur Komputer",
+            "probability": 0.0436
+          }
+        ],
+        "low_similarity_warning": false,
+        "classification_latency_ms": 3.665,
+        "retrieval_latency_ms": 1.624,
+        "similar_questions": [
+          {
+            "rank": 1,
+            "similarity_score": 0.1812,
+            "sparse_score": 0.1812,
+            "bm25_score": null,
+            "dense_score": null,
+            "rrf_score": null,
+            "sample_id": "computer_security/test/45",
+            "dataset_source": "global_mmlu_id",
+            "subject": "computer_security",
+            "course_label": "Keamanan Siber & Jaringan",
+            "question": "Manakah dari berikut ini yang merupakan alat Sniffing lalu lintas Nirkabel?",
+            "options": {
+              "A": "Maltego",
+              "B": "BurpSuit",
+              "C": "Nessus",
+              "D": "Wireshark"
+            },
+            "answer": "D"
+          },
+          {
+            "rank": 2,
+            "similarity_score": 0.1632,
+            "sparse_score": 0.1632,
+            "bm25_score": null,
+            "dense_score": null,
+            "rrf_score": null,
+            "sample_id": "computer_security/test/1",
+            "dataset_source": "global_mmlu_id",
+            "subject": "computer_security",
+            "course_label": "Keamanan Siber & Jaringan",
+            "question": "Misalkan koneksi TLS antara klien dan server berhasil. Proses membuat sesi mencakup pemeriksaan sertifikat server dan mengeksekusi pertukaran DiffieHelmann, namun klien tidak memberikan sertifikat klien. Selain itu, asumsikan klien dan server jujur, klien dan server tidak membocorkan kunci mereka, dan kriptografinya bagus. Manakah dari serangan berikut yang dilindungi TLS?\n1. Penyerang mengulang byte yang dikirim klien sebelumnya.\n2. Penyerang menyamar sebagai server.",
+            "options": {
+              "A": "Benar, Benar",
+              "B": "Salah, Salah",
+              "C": "Benar, Salah",
+              "D": "Salah, Benar"
+            },
+            "answer": "A"
+          }
+        ]
+      },
+      "hybrid_soft": {
+        "predicted_course": "Keamanan Siber & Jaringan",
+        "confidence": 0.9073,
+        "model_used": "LinearSVM",
+        "retrieval_mode": "hybrid",
+        "filter_mode": "hard_top1",
+        "top2_courses": [
+          {
+            "course": "Keamanan Siber & Jaringan",
+            "probability": 0.9073
+          },
+          {
+            "course": "Sistem Digital & Arsitektur Komputer",
+            "probability": 0.0436
+          }
+        ],
+        "low_similarity_warning": false,
+        "classification_latency_ms": 3.645,
+        "retrieval_latency_ms": 16.129,
+        "similar_questions": [
+          {
+            "rank": 1,
+            "similarity_score": 0.6172,
+            "sparse_score": 0.1555,
+            "bm25_score": 14.4128,
+            "dense_score": 0.8658,
+            "rrf_score": 0.016185,
+            "sample_id": "computer_security/test/44",
+            "dataset_source": "global_mmlu_id",
+            "subject": "computer_security",
+            "course_label": "Keamanan Siber & Jaringan",
+            "question": "Misalkan koneksi TLS antara klien dan server berhasil. Proses membuat sesi mencakup pemeriksaan sertifikat server dan mengeksekusi pertukaran DiffieHelmann, namun klien tidak memberikan sertifikat klien. Selain itu, asumsikan klien dan server jujur, klien dan server tidak membocorkan kunci mereka, dan kriptografinya bagus. Manakah dari serangan berikut yang dilindungi TLS?\n1. Penyerang mengganti byte yang dikirim oleh klien dengan byte yang pilihannya.\n2. Penyerang membaca byte teks biasa yang dikirim oleh klien.",
+            "options": {
+              "A": "Benar, Benar",
+              "B": "Salah, Salah",
+              "C": "Benar, Salah",
+              "D": "Salah, Benar"
+            },
+            "answer": "A"
+          },
+          {
+            "rank": 2,
+            "similarity_score": 0.6174,
+            "sparse_score": 0.1582,
+            "bm25_score": 14.3642,
+            "dense_score": 0.8646,
+            "rrf_score": 0.015927,
+            "sample_id": "computer_security/test/1",
+            "dataset_source": "global_mmlu_id",
+            "subject": "computer_security",
+            "course_label": "Keamanan Siber & Jaringan",
+            "question": "Misalkan koneksi TLS antara klien dan server berhasil. Proses membuat sesi mencakup pemeriksaan sertifikat server dan mengeksekusi pertukaran DiffieHelmann, namun klien tidak memberikan sertifikat klien. Selain itu, asumsikan klien dan server jujur, klien dan server tidak membocorkan kunci mereka, dan kriptografinya bagus. Manakah dari serangan berikut yang dilindungi TLS?\n1. Penyerang mengulang byte yang dikirim klien sebelumnya.\n2. Penyerang menyamar sebagai server.",
+            "options": {
+              "A": "Benar, Benar",
+              "B": "Salah, Salah",
+              "C": "Benar, Salah",
+              "D": "Salah, Benar"
+            },
+            "answer": "A"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Parafrase Overfitting Jaringan Saraf",
+      "expected_course": "Kecerdasan Buatan & Machine Learning",
+      "query_text": "Mengapa model jaringan saraf tiruan terlalu menghafal data latih namun gagal saat diuji pada data baru?",
+      "tfidf_raw": {
+        "predicted_course": "Kecerdasan Buatan & Machine Learning",
+        "confidence": 0.7316,
+        "model_used": "LinearSVM",
+        "retrieval_mode": "tfidf_raw",
+        "filter_mode": "hard_top1",
+        "top2_courses": [
+          {
+            "course": "Kecerdasan Buatan & Machine Learning",
+            "probability": 0.7316
+          },
+          {
+            "course": "Keamanan Siber & Jaringan",
+            "probability": 0.2109
+          }
+        ],
+        "low_similarity_warning": false,
+        "classification_latency_ms": 3.662,
+        "retrieval_latency_ms": 1.612,
+        "similar_questions": [
+          {
+            "rank": 1,
+            "similarity_score": 0.1998,
+            "sparse_score": 0.1998,
+            "bm25_score": null,
+            "dense_score": null,
+            "rrf_score": null,
+            "sample_id": "machine_learning/test/11",
+            "dataset_source": "global_mmlu_id",
+            "subject": "machine_learning",
+            "course_label": "Kecerdasan Buatan & Machine Learning",
+            "question": "_ mengacu pada model yang tidak dapat memodelkan data pelatihan atau menggeneralisasi data baru.",
+            "options": {
+              "A": "fitting yang baik",
+              "B": "overfitting",
+              "C": "underfitting",
+              "D": "semua pilihan di atas"
+            },
+            "answer": "C"
+          },
+          {
+            "rank": 2,
+            "similarity_score": 0.1448,
+            "sparse_score": 0.1448,
+            "bm25_score": null,
+            "dense_score": null,
+            "rrf_score": null,
+            "sample_id": "machine_learning/test/87",
+            "dataset_source": "global_mmlu_id",
+            "subject": "machine_learning",
+            "course_label": "Kecerdasan Buatan & Machine Learning",
+            "question": "Pernyataan 1| Kinerja klasifikasi CIFAR-10 untuk jaringan saraf konvolusi dapat melebihi 95%. Pernyataan 2| Ansambel jaringan saraf tidak meningkatkan akurasi klasifikasi karena representasi yang mereka pelajari sangat berkorelasi.",
+            "options": {
+              "A": "Benar, Benar",
+              "B": "Salah, Salah",
+              "C": "Benar, Salah",
+              "D": "Salah, Benar"
+            },
+            "answer": "C"
+          }
+        ]
+      },
+      "hybrid_soft": {
+        "predicted_course": "Kecerdasan Buatan & Machine Learning",
+        "confidence": 0.7316,
+        "model_used": "LinearSVM",
+        "retrieval_mode": "hybrid",
+        "filter_mode": "soft_top2",
+        "top2_courses": [
+          {
+            "course": "Kecerdasan Buatan & Machine Learning",
+            "probability": 0.7316
+          },
+          {
+            "course": "Keamanan Siber & Jaringan",
+            "probability": 0.2109
+          }
+        ],
+        "low_similarity_warning": false,
+        "classification_latency_ms": 3.668,
+        "retrieval_latency_ms": 17.148,
+        "similar_questions": [
+          {
+            "rank": 1,
+            "similarity_score": 0.6451,
+            "sparse_score": 0.2281,
+            "bm25_score": 18.4144,
+            "dense_score": 0.8696,
+            "rrf_score": 0.016393,
+            "sample_id": "machine_learning/test/11",
+            "dataset_source": "global_mmlu_id",
+            "subject": "machine_learning",
+            "course_label": "Kecerdasan Buatan & Machine Learning",
+            "question": "_ mengacu pada model yang tidak dapat memodelkan data pelatihan atau menggeneralisasi data baru.",
+            "options": {
+              "A": "fitting yang baik",
+              "B": "overfitting",
+              "C": "underfitting",
+              "D": "semua pilihan di atas"
+            },
+            "answer": "C"
+          },
+          {
+            "rank": 2,
+            "similarity_score": 0.6408,
+            "sparse_score": 0.2329,
+            "bm25_score": 16.7074,
+            "dense_score": 0.8604,
+            "rrf_score": 0.015975,
+            "sample_id": "machine_learning/test/72",
+            "dataset_source": "global_mmlu_id",
+            "subject": "machine_learning",
+            "course_label": "Kecerdasan Buatan & Machine Learning",
+            "question": "Pernyataan 1| Jaringan saraf skala industri biasanya dilatih pada CPU, bukan GPU. Pernyataan 2| Model ResNet-50 memiliki lebih dari 1 miliar parameter.",
+            "options": {
+              "A": "Benar, Benar",
+              "B": "Salah, Salah",
+              "C": "Benar, Salah",
+              "D": "Salah, Benar"
+            },
+            "answer": "B"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Parafrase Kontraposisi Logika",
+      "expected_course": "Matematika Diskrit & Logika",
+      "query_text": "Apakah pernyataan jika hujan maka jalan basah ekuivalen secara logis dengan kontraposisinya?",
+      "tfidf_raw": {
+        "predicted_course": "Matematika Diskrit & Logika",
+        "confidence": 0.8624,
+        "model_used": "LinearSVM",
+        "retrieval_mode": "tfidf_raw",
+        "filter_mode": "hard_top1",
+        "top2_courses": [
+          {
+            "course": "Matematika Diskrit & Logika",
+            "probability": 0.8624
+          },
+          {
+            "course": "Algoritma, Struktur Data & Teori Komputasi",
+            "probability": 0.0956
+          }
+        ],
+        "low_similarity_warning": false,
+        "classification_latency_ms": 4.031,
+        "retrieval_latency_ms": 1.804,
+        "similar_questions": [
+          {
+            "rank": 1,
+            "similarity_score": 0.2856,
+            "sparse_score": 0.2856,
+            "bm25_score": null,
+            "dense_score": null,
+            "rrf_score": null,
+            "sample_id": "formal_logic/dev/3",
+            "dataset_source": "global_mmlu_id",
+            "subject": "formal_logic",
+            "course_label": "Matematika Diskrit & Logika",
+            "question": "Buatlah tabel kebenaran lengkap untuk pasangan proposisi berikut. Kemudian, dengan menggunakan tabel kebenaran, tentukan apakah pernyataan tersebut secara logis setara atau bertentangan. Jika tidak ada, tentukan apakah pernyataan tersebut konsisten atau tidak konsisten. Jelaskan jawaban Anda.\nE ⊃ (F · E) dan ~E · F",
+            "options": {
+              "A": "Setara secara logis",
+              "B": "Kontradiktif",
+              "C": "Tidak setara secara logis atau bertentangan, tetapi konsisten",
+              "D": "Tidak konsisten"
+            },
+            "answer": "C"
+          },
+          {
+            "rank": 2,
+            "similarity_score": 0.2691,
+            "sparse_score": 0.2691,
+            "bm25_score": null,
+            "dense_score": null,
+            "rrf_score": null,
+            "sample_id": "formal_logic/test/109",
+            "dataset_source": "global_mmlu_id",
+            "subject": "formal_logic",
+            "course_label": "Matematika Diskrit & Logika",
+            "question": "Buatlah tabel kebenaran lengkap untuk pasangan proposisi berikut. Kemudian, dengan menggunakan tabel kebenaran, tentukan apakah pernyataan-pernyataan tersebut setara secara logis atau bertentangan. Jika tidak ada, tentukan apakah keduanya konsisten atau tidak. Benarkan jawaban Anda.\n~(J ∨ K) · L and (L ⊃ J) · K",
+            "options": {
+              "A": "Setara secara logis",
+              "B": "Kontradiktif",
+              "C": "Tidak setara secara logis ataupun bertentangan, namun konsisten",
+              "D": "Tidak konsisten"
+            },
+            "answer": "D"
+          }
+        ]
+      },
+      "hybrid_soft": {
+        "predicted_course": "Matematika Diskrit & Logika",
+        "confidence": 0.8624,
+        "model_used": "LinearSVM",
+        "retrieval_mode": "hybrid",
+        "filter_mode": "hard_top1",
+        "top2_courses": [
+          {
+            "course": "Matematika Diskrit & Logika",
+            "probability": 0.8624
+          },
+          {
+            "course": "Algoritma, Struktur Data & Teori Komputasi",
+            "probability": 0.0956
+          }
+        ],
+        "low_similarity_warning": false,
+        "classification_latency_ms": 3.918,
+        "retrieval_latency_ms": 17.498,
+        "similar_questions": [
+          {
+            "rank": 1,
+            "similarity_score": 0.5931,
+            "sparse_score": 0.144,
+            "bm25_score": 7.4831,
+            "dense_score": 0.8349,
+            "rrf_score": 0.015806,
+            "sample_id": "formal_logic/test/56",
+            "dataset_source": "global_mmlu_id",
+            "subject": "formal_logic",
+            "course_label": "Matematika Diskrit & Logika",
+            "question": "Buatlah tabel kebenaran lengkap untuk pasangan proposisi berikut. Kemudian, dengan menggunakan tabel kebenaran, tentukan apakah pernyataan-pernyataan tersebut setara secara logis atau bertentangan. Jika tidak ada, tentukan apakah keduanya konsisten atau tidak. Benarkan jawaban anda.\nI ≡ ~H dan ~(~I ≡ H)",
+            "options": {
+              "A": "Setara secara logis",
+              "B": "Kontradiktif",
+              "C": "Tidak setara secara logis ataupun bertentangan, namun konsisten",
+              "D": "Tidak konsisten"
+            },
+            "answer": "B"
+          },
+          {
+            "rank": 2,
+            "similarity_score": 0.5922,
+            "sparse_score": 0.1467,
+            "bm25_score": 7.5795,
+            "dense_score": 0.832,
+            "rrf_score": 0.015724,
+            "sample_id": "formal_logic/test/11",
+            "dataset_source": "global_mmlu_id",
+            "subject": "formal_logic",
+            "course_label": "Matematika Diskrit & Logika",
+            "question": "Buatlah tabel kebenaran lengkap untuk pasangan proposisi berikut. Kemudian, dengan menggunakan tabel kebenaran, tentukan apakah pernyataan-pernyataan tersebut setara secara logis atau bertentangan. Jika tidak ada, tentukan apakah keduanya konsisten atau tidak. Beri alasan pada jawaban Anda.\n(~M ⊃ ~N) ∨ (O ≡ N) dan (~M · N) · [(~O ∨ ~N) · (O ∨ N)]",
+            "options": {
+              "A": "Setara secara logis",
+              "B": "Kontradiktif",
+              "C": "Tidak setara secara logis ataupun bertentangan, namun konsisten",
+              "D": "Tidak konsisten"
+            },
+            "answer": "B"
+          }
+        ]
+      }
+    }
+  ],
+  "qualitative_demo": [
+    {
+      "title": "Kompleksitas Waktu & Struktur Data (Binary Heap / Dijkstra)",
+      "expected_course": "Algoritma, Struktur Data & Teori Komputasi",
+      "query_text": "Dalam implementasi algoritma Dijkstra untuk mencari lintasan terpendek pada graf berbobot non-negatif dengan V simpul dan E sisi menggunakan Binary Min-Heap sebagai priority queue, berapakah kompleksitas waktu asimtotiknya? A. O(V^2) B. O((V + E) log V) C. O(V * E) D. O(E log E + V^2)",
+      "output": {
+        "predicted_course": "Algoritma, Struktur Data & Teori Komputasi",
+        "confidence": 0.7649,
+        "model_used": "LinearSVM",
+        "retrieval_mode": "hybrid",
+        "filter_mode": "soft_top2",
+        "top2_courses": [
+          {
+            "course": "Algoritma, Struktur Data & Teori Komputasi",
+            "probability": 0.7649
+          },
+          {
+            "course": "Kecerdasan Buatan & Machine Learning",
+            "probability": 0.1709
+          }
+        ],
+        "low_similarity_warning": false,
+        "classification_latency_ms": 3.746,
+        "retrieval_latency_ms": 16.981,
+        "similar_questions": [
+          {
+            "rank": 1,
+            "similarity_score": 0.6765,
+            "sparse_score": 0.2974,
+            "bm25_score": 15.1943,
+            "dense_score": 0.8806,
+            "rrf_score": 0.015897,
+            "sample_id": "high_school_computer_science/test/52",
+            "dataset_source": "global_mmlu_id",
+            "subject": "high_school_computer_science",
+            "course_label": "Algoritma, Struktur Data & Teori Komputasi",
+            "question": "Manakah yang terkecil secara asimtotik?",
+            "options": {
+              "A": "O(1)",
+              "B": "O(n)",
+              "C": "O(n^2)",
+              "D": "O(log n)"
+            },
+            "answer": "A"
+          },
+          {
+            "rank": 2,
+            "similarity_score": 0.6638,
+            "sparse_score": 0.2974,
+            "bm25_score": 15.1943,
+            "dense_score": 0.8611,
+            "rrf_score": 0.015385,
+            "sample_id": "high_school_computer_science/test/31",
+            "dataset_source": "global_mmlu_id",
+            "subject": "high_school_computer_science",
+            "course_label": "Algoritma, Struktur Data & Teori Komputasi",
+            "question": "Manakah yang terbesar secara asimetris?",
+            "options": {
+              "A": "O(1)",
+              "B": "O(n)",
+              "C": "O(n^2)",
+              "D": "O(log n)"
+            },
+            "answer": "C"
+          },
+          {
+            "rank": 3,
+            "similarity_score": 0.5999,
+            "sparse_score": 0.1361,
+            "bm25_score": 18.8844,
+            "dense_score": 0.8497,
+            "rrf_score": 0.014568,
+            "sample_id": "college_computer_science/test/53",
+            "dataset_source": "global_mmlu_id",
+            "subject": "college_computer_science",
+            "course_label": "Algoritma, Struktur Data & Teori Komputasi",
+            "question": "Manakah dari algoritma pengurutan berikut yang memiliki waktu proses kasus rata-rata dan kasus terburuk O (n log n)?",
+            "options": {
+              "A": "Pengurutan gelembung",
+              "B": "Pengurutan penyisipan (Insertion sort)",
+              "C": "Pengurutan penggabungan (Merge sort)",
+              "D": "Quicksort"
+            },
+            "answer": "C"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Kriptografi & Keamanan Jaringan (TLS / Serangan MITM)",
+      "expected_course": "Keamanan Siber & Jaringan",
+      "query_text": "Protokol TLS menggunakan kombinasi kriptografi asimetris dan simetris pada fase handshake. Mekanisme apa yang paling efektif untuk mencegah serangan Man-in-the-Middle (MITM) pada pertukaran kunci publik server? A. Menggunakan mode ECB pada AES B. Memverifikasi sertifikat digital X.509 yang ditandatangani oleh Certificate Authority (CA) terpercaya C. Memperbesar ukuran buffer TCP window D. Menonaktifkan DNSSEC dan menggunakan HTTP biasa",
+      "output": {
+        "predicted_course": "Keamanan Siber & Jaringan",
+        "confidence": 0.921,
+        "model_used": "LinearSVM",
+        "retrieval_mode": "hybrid",
+        "filter_mode": "hard_top1",
+        "top2_courses": [
+          {
+            "course": "Keamanan Siber & Jaringan",
+            "probability": 0.921
+          },
+          {
+            "course": "Algoritma, Struktur Data & Teori Komputasi",
+            "probability": 0.058
+          }
+        ],
+        "low_similarity_warning": false,
+        "classification_latency_ms": 3.871,
+        "retrieval_latency_ms": 17.083,
+        "similar_questions": [
+          {
+            "rank": 1,
+            "similarity_score": 0.641,
+            "sparse_score": 0.1736,
+            "bm25_score": 25.5857,
+            "dense_score": 0.8927,
+            "rrf_score": 0.016185,
+            "sample_id": "computer_security/test/44",
+            "dataset_source": "global_mmlu_id",
+            "subject": "computer_security",
+            "course_label": "Keamanan Siber & Jaringan",
+            "question": "Misalkan koneksi TLS antara klien dan server berhasil. Proses membuat sesi mencakup pemeriksaan sertifikat server dan mengeksekusi pertukaran DiffieHelmann, namun klien tidak memberikan sertifikat klien. Selain itu, asumsikan klien dan server jujur, klien dan server tidak membocorkan kunci mereka, dan kriptografinya bagus. Manakah dari serangan berikut yang dilindungi TLS?\n1. Penyerang mengganti byte yang dikirim oleh klien dengan byte yang pilihannya.\n2. Penyerang membaca byte teks biasa yang dikirim oleh klien.",
+            "options": {
+              "A": "Benar, Benar",
+              "B": "Salah, Salah",
+              "C": "Benar, Salah",
+              "D": "Salah, Benar"
+            },
+            "answer": "A"
+          },
+          {
+            "rank": 2,
+            "similarity_score": 0.6336,
+            "sparse_score": 0.1638,
+            "bm25_score": 24.3716,
+            "dense_score": 0.8865,
+            "rrf_score": 0.015927,
+            "sample_id": "computer_security/test/1",
+            "dataset_source": "global_mmlu_id",
+            "subject": "computer_security",
+            "course_label": "Keamanan Siber & Jaringan",
+            "question": "Misalkan koneksi TLS antara klien dan server berhasil. Proses membuat sesi mencakup pemeriksaan sertifikat server dan mengeksekusi pertukaran DiffieHelmann, namun klien tidak memberikan sertifikat klien. Selain itu, asumsikan klien dan server jujur, klien dan server tidak membocorkan kunci mereka, dan kriptografinya bagus. Manakah dari serangan berikut yang dilindungi TLS?\n1. Penyerang mengulang byte yang dikirim klien sebelumnya.\n2. Penyerang menyamar sebagai server.",
+            "options": {
+              "A": "Benar, Benar",
+              "B": "Salah, Salah",
+              "C": "Benar, Salah",
+              "D": "Salah, Benar"
+            },
+            "answer": "A"
+          },
+          {
+            "rank": 3,
+            "similarity_score": 0.6353,
+            "sparse_score": 0.216,
+            "bm25_score": 30.8484,
+            "dense_score": 0.8611,
+            "rrf_score": 0.015827,
+            "sample_id": "computer_security/test/29",
+            "dataset_source": "global_mmlu_id",
+            "subject": "computer_security",
+            "course_label": "Keamanan Siber & Jaringan",
+            "question": "Berdasarkan makalah “SoK: SSL and HTTPS: Revisiting past challenges and evaluating certificates trust model enhancements”, manakah pernyataan berikut yang salah?",
+            "options": {
+              "A": "Dibandingkan sertifikat EV yang valid, sertifikat DV yang valid membuat pengguna yakin bahwa dia terhubung ke pihak yang dituju.",
+              "B": "Dengan OCSP stapling, server dapat membuktikan kepada browser bahwa sertifikatnya belum dicabut.",
+              "C": "DANE mempersulit oknum dalam melancarkan serangan SSL stripping.",
+              "D": "Penyematan kunci server mempersulit oknum untuk meyakinkan CA agar mencetak sertifikat untuk suatu situs dan meluncurkan serangan MITM di situs tersebut."
+            },
+            "answer": "A"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Regularisasi & Evaluasi Model Machine Learning",
+      "expected_course": "Kecerdasan Buatan & Machine Learning",
+      "query_text": "Ketika melatih model regresi linier dengan banyak fitur yang saling berkorelasi tinggi, kita ingin menekan koefisien agar tidak meledak sekaligus melakukan seleksi fitur otomatis menjadi nol. Teknik regularisasi manakah yang paling sesuai? A. Regularisasi L1 (Lasso) B. Regularisasi L2 (Ridge) C. Batch Normalization saja D. K-Means Clustering",
+      "output": {
+        "predicted_course": "Kecerdasan Buatan & Machine Learning",
+        "confidence": 0.9153,
+        "model_used": "LinearSVM",
+        "retrieval_mode": "hybrid",
+        "filter_mode": "hard_top1",
+        "top2_courses": [
+          {
+            "course": "Kecerdasan Buatan & Machine Learning",
+            "probability": 0.9153
+          },
+          {
+            "course": "Algoritma, Struktur Data & Teori Komputasi",
+            "probability": 0.0542
+          }
+        ],
+        "low_similarity_warning": false,
+        "classification_latency_ms": 3.831,
+        "retrieval_latency_ms": 16.013,
+        "similar_questions": [
+          {
+            "rank": 1,
+            "similarity_score": 0.6725,
+            "sparse_score": 0.2519,
+            "bm25_score": 41.4668,
+            "dense_score": 0.899,
+            "rrf_score": 0.016288,
+            "sample_id": "machine_learning/test/102",
+            "dataset_source": "global_mmlu_id",
+            "subject": "machine_learning",
+            "course_label": "Kecerdasan Buatan & Machine Learning",
+            "question": "Anda sedang melatih sebuah model regresi linear untuk tugas estimasi sederhana, dan mengamati bahwa model tersebut mengalami overfitting terhadap data. Anda memutuskan untuk menambahkan regularisasi $\\ell_2$ untuk menghukum bobotnya. Jika Anda meningkatkan koefisien regularisasi $\\ell_2$, apa yang akan terjadi terhadap bias dan varians model tersebut?",
+            "options": {
+              "A": "Peningkatan bias ; Peningkatan varians",
+              "B": "Peningkatan bias ; Penurunan varians",
+              "C": "Penurunan bias ; Peningkatan varians",
+              "D": "Penurunan bias ; Penurunan varians"
+            },
+            "answer": "B"
+          },
+          {
+            "rank": 2,
+            "similarity_score": 0.6922,
+            "sparse_score": 0.3106,
+            "bm25_score": 45.3942,
+            "dense_score": 0.8977,
+            "rrf_score": 0.016081,
+            "sample_id": "machine_learning/test/99",
+            "dataset_source": "global_mmlu_id",
+            "subject": "machine_learning",
+            "course_label": "Kecerdasan Buatan & Machine Learning",
+            "question": "Setelah mengaplikasikan penalti regularisasi dalam regresi linear, Anda menemukan bahwa sebagian koefisien w telah dinolkan. Manakah dari penalti berikut yang mungkin telah digunakan?",
+            "options": {
+              "A": "Norma L0",
+              "B": "Norma L1",
+              "C": "Norma L2",
+              "D": "baik (a) maupun (b)"
+            },
+            "answer": "D"
+          },
+          {
+            "rank": 3,
+            "similarity_score": 0.6695,
+            "sparse_score": 0.2453,
+            "bm25_score": 37.3332,
+            "dense_score": 0.8979,
+            "rrf_score": 0.015927,
+            "sample_id": "machine_learning/test/16",
+            "dataset_source": "global_mmlu_id",
+            "subject": "machine_learning",
+            "course_label": "Kecerdasan Buatan & Machine Learning",
+            "question": "Dalam membangun sebuah model regresi linear untuk dataset tertentu, Anda mengamati koefisien salah satu fitur yang memiliki nilai negatif yang relatif tinggi. Hal ini menunjukkan bahwa",
+            "options": {
+              "A": "Fitur ini memiliki efek yang kuat terhadap model (harus dipertahankan)",
+              "B": "Fitur ini tidak memiliki efek yang kuat terhadap model (harus diabaikan)",
+              "C": "Mustahil untuk mengomentari pentingnya fitur ini tanpa informasi tambahan",
+              "D": "Tidak ada yang dapat ditentukan."
+            },
+            "answer": "C"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Logika Predikat & Teori Grup",
+      "expected_course": "Matematika Diskrit & Logika",
+      "query_text": "Diberikan himpunan bilangan bulat modulo 7 tanpa nol, yaitu Z_7^* = {1, 2, 3, 4, 5, 6}, dengan operasi perkalian modulo 7. Manakah pernyataan yang benar mengenai struktur aljabar (Z_7^*, x)? A. Bukan merupakan grup karena tidak memiliki elemen identitas B. Merupakan grup siklik berorde 6 dengan generator 3 C. Tidak memenuhi sifat asosiatif D. Elemen 2 tidak memiliki invers perkalian modulo 7",
+      "output": {
+        "predicted_course": "Matematika Diskrit & Logika",
+        "confidence": 0.6529,
+        "model_used": "LinearSVM",
+        "retrieval_mode": "hybrid",
+        "filter_mode": "soft_top2",
+        "top2_courses": [
+          {
+            "course": "Matematika Diskrit & Logika",
+            "probability": 0.6529
+          },
+          {
+            "course": "Algoritma, Struktur Data & Teori Komputasi",
+            "probability": 0.3293
+          }
+        ],
+        "low_similarity_warning": false,
+        "classification_latency_ms": 3.891,
+        "retrieval_latency_ms": 17.321,
+        "similar_questions": [
+          {
+            "rank": 1,
+            "similarity_score": 0.6989,
+            "sparse_score": 0.3254,
+            "bm25_score": 51.8433,
+            "dense_score": 0.9001,
+            "rrf_score": 0.016393,
+            "sample_id": "abstract_algebra/test/18",
+            "dataset_source": "global_mmlu_id",
+            "subject": "abstract_algebra",
+            "course_label": "Matematika Diskrit & Logika",
+            "question": "Himpunan semua bilangan real pada operasi perkalian biasa bukanlah suatu grup karena",
+            "options": {
+              "A": "perkalian bukan merupakan operasi biner",
+              "B": "perkalian tidak bersifat asosiatif",
+              "C": "unsur identitasnya tidak ada",
+              "D": "nol tidak memiliki inversi"
+            },
+            "answer": "D"
+          },
+          {
+            "rank": 2,
+            "similarity_score": 0.6646,
+            "sparse_score": 0.2679,
+            "bm25_score": 33.9857,
+            "dense_score": 0.8783,
+            "rrf_score": 0.015927,
+            "sample_id": "abstract_algebra/test/78",
+            "dataset_source": "global_mmlu_id",
+            "subject": "abstract_algebra",
+            "course_label": "Matematika Diskrit & Logika",
+            "question": "Pernyataan 1 | Untuk n > 1, himpunan {1,2, ..., n-1} adalah grup pada modulus perkalian n. Pernyataan 2 | Terdapat bilangan bulat x sehingga 63x mod 100 = 1.",
+            "options": {
+              "A": "Benar, Benar",
+              "B": "Salah, Salah",
+              "C": "Benar, Salah",
+              "D": "Salah, Benar"
+            },
+            "answer": "D"
+          },
+          {
+            "rank": 3,
+            "similarity_score": 0.6562,
+            "sparse_score": 0.2601,
+            "bm25_score": 40.6453,
+            "dense_score": 0.8695,
+            "rrf_score": 0.01558,
+            "sample_id": "abstract_algebra/test/61",
+            "dataset_source": "global_mmlu_id",
+            "subject": "abstract_algebra",
+            "course_label": "Matematika Diskrit & Logika",
+            "question": "Pernyataan 1 | Himpunan matriks 2 x 2 dengan entri bilangan bulat dan determinan tak nol adalah grup dalam perkalian matriks. Pernyataan 2 | Himpunan matriks 2 x 2 dengan entri bilangan bulat dan determinan 1 adalah grup dalam perkalian matriks.",
+            "options": {
+              "A": "Benar, Benar",
+              "B": "Salah, Salah",
+              "C": "Benar, Salah",
+              "D": "Salah, Benar"
+            },
+            "answer": "D"
+          }
+        ]
+      }
+    },
+    {
+      "title": "Rangkaian Logika Sekuensial & Gerbang Digital (Flip-Flop JK / NAND)",
+      "expected_course": "Sistem Digital & Arsitektur Komputer",
+      "query_text": "Dalam perancangan rangkaian logika sekuensial sinkron, sebuah flip-flop JK diberi masukan J = 1 dan K = 1 pada saat pulsa clock aktif bekerja. Kondisi keluaran Q berikutnya serta fungsi gerbang NAND sebagai komponen pembangun rangkaian tersebut adalah: A. Keluaran Q menjadi 0 (reset) dan NAND hanya membentuk gerbang OR B. Keluaran Q mengalami toggle (berubah ke komplemennya Q') dan gerbang NAND bersifat universal C. Keluaran Q berada dalam kondisi terlarang (invalid) seperti kait SR berbasis NOR D. Keluaran Q tetap bertahan (no change) dan rangkaian menjadi penguat operasional",
+      "output": {
+        "predicted_course": "Sistem Digital & Arsitektur Komputer",
+        "confidence": 0.8281,
+        "model_used": "LinearSVM",
+        "retrieval_mode": "hybrid",
+        "filter_mode": "hard_top1",
+        "top2_courses": [
+          {
+            "course": "Sistem Digital & Arsitektur Komputer",
+            "probability": 0.8281
+          },
+          {
+            "course": "Algoritma, Struktur Data & Teori Komputasi",
+            "probability": 0.0954
+          }
+        ],
+        "low_similarity_warning": false,
+        "classification_latency_ms": 3.929,
+        "retrieval_latency_ms": 17.588,
+        "similar_questions": [
+          {
+            "rank": 1,
+            "similarity_score": 0.7256,
+            "sparse_score": 0.4612,
+            "bm25_score": 71.0225,
+            "dense_score": 0.8679,
+            "rrf_score": 0.016393,
+            "sample_id": "electrical_engineering/test/2",
+            "dataset_source": "global_mmlu_id",
+            "subject": "electrical_engineering",
+            "course_label": "Sistem Digital & Arsitektur Komputer",
+            "question": "Manakah dari kumpulan gerbang logika berikut yang ditetapkan sebagai gate universal?",
+            "options": {
+              "A": "NOR, NAND.",
+              "B": "XOR, NOR, NAND.",
+              "C": "OR, NOT, AND.",
+              "D": "NOR, NAND, XNOR."
+            },
+            "answer": "A"
+          },
+          {
+            "rank": 2,
+            "similarity_score": 0.5583,
+            "sparse_score": 0.0439,
+            "bm25_score": 9.1906,
+            "dense_score": 0.8353,
+            "rrf_score": 0.014361,
+            "sample_id": "electrical_engineering/test/13",
+            "dataset_source": "global_mmlu_id",
+            "subject": "electrical_engineering",
+            "course_label": "Sistem Digital & Arsitektur Komputer",
+            "question": "Komutator pada generator DC digunakan untuk",
+            "options": {
+              "A": "mengumpulkan arus",
+              "B": "memperkecil kehilangan",
+              "C": "meningkatkan efisiensi",
+              "D": "mengonversi arus jangkar masuk AC menjadi DC"
+            },
+            "answer": "D"
+          },
+          {
+            "rank": 3,
+            "similarity_score": 0.5507,
+            "sparse_score": 0.0253,
+            "bm25_score": 7.1132,
+            "dense_score": 0.8336,
+            "rrf_score": 0.013696,
+            "sample_id": "electrical_engineering/test/100",
+            "dataset_source": "global_mmlu_id",
+            "subject": "electrical_engineering",
+            "course_label": "Sistem Digital & Arsitektur Komputer",
+            "question": "Salah satu dari berikut ini adalah fungsi utama osilator",
+            "options": {
+              "A": "menghasilkan osilasi sinusoidal",
+              "B": "menghasilkan bentuk gelombang nonsinusoidal",
+              "C": "menghasilkan osilasi berkelanjutan pada amplitudo konstan dan frekuensi tertentu",
+              "D": "tidak ada jawaban yang benar"
+            },
+            "answer": "C"
+          }
+        ]
+      }
+    }
+  ]
+}

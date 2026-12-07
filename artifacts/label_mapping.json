@@ -1,0 +1,38 @@
+{
+  "course_labels": [
+    "Algoritma, Struktur Data & Teori Komputasi",
+    "Keamanan Siber & Jaringan",
+    "Kecerdasan Buatan & Machine Learning",
+    "Matematika Diskrit & Logika",
+    "Sistem Digital & Arsitektur Komputer"
+  ],
+  "label2id": {
+    "Algoritma, Struktur Data & Teori Komputasi": 0,
+    "Keamanan Siber & Jaringan": 1,
+    "Kecerdasan Buatan & Machine Learning": 2,
+    "Matematika Diskrit & Logika": 3,
+    "Sistem Digital & Arsitektur Komputer": 4
+  },
+  "id2label": {
+    "0": "Algoritma, Struktur Data & Teori Komputasi",
+    "1": "Keamanan Siber & Jaringan",
+    "2": "Kecerdasan Buatan & Machine Learning",
+    "3": "Matematika Diskrit & Logika",
+    "4": "Sistem Digital & Arsitektur Komputer"
+  },
+  "subject_to_course": {
+    "college_computer_science": "Algoritma, Struktur Data & Teori Komputasi",
+    "high_school_computer_science": "Algoritma, Struktur Data & Teori Komputasi",
+    "computer_security": "Keamanan Siber & Jaringan",
+    "machine_learning": "Kecerdasan Buatan & Machine Learning",
+    "abstract_algebra": "Matematika Diskrit & Logika",
+    "formal_logic": "Matematika Diskrit & Logika",
+    "electrical_engineering": "Sistem Digital & Arsitektur Komputer",
+    "stemez-ComputerScience": "Algoritma, Struktur Data & Teori Komputasi",
+    "stemez-ElectricCircuits": "Sistem Digital & Arsitektur Komputer"
+  },
+  "dataset_sources": [
+    "global_mmlu_id",
+    "mmlu_prox_id"
+  ]
+}

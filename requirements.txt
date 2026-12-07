@@ -1,0 +1,12 @@
+datasets
+transformers
+accelerate
+sentence-transformers
+scikit-learn
+scipy
+joblib
+pandas
+pyarrow
+torch
+matplotlib
+seaborn
