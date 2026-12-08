@@ -1,3 +1,3 @@
 artifacts/indobert_model/*
 .venv/*
-_pycache_/*
+__pycache__/*
