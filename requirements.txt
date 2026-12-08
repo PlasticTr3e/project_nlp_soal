@@ -10,3 +10,4 @@ pyarrow
 torch
 matplotlib
 seaborn
+streamlit
