@@ -54,7 +54,9 @@ def make_rating_sheets(test_asli: pd.DataFrame) -> dict:
             key_rows.append({
                 "pair_id": f"p{len(key_rows) + 1:04d}", "query_id": q["sample_id"], "query_course": q["course_label"],
                 "rank": h["rank"], "candidate_id": h["sample_id"], "candidate_course": h["course_label"],
-                "app_status": out["status"], "query_text": q["full_text"],
+                "app_status": out["status"],
+                "query_text": q["question"] + "\nA. " + q["option_a"] + "\nB. " + q["option_b"]
+                + "\nC. " + q["option_c"] + "\nD. " + q["option_d"],
                 "candidate_text": h["question"] + "\nA. " + h["options"]["A"] + "\nB. " + h["options"]["B"]
                 + "\nC. " + h["options"]["C"] + "\nD. " + h["options"]["D"],
             })
