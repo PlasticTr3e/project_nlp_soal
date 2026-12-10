@@ -6,4 +6,3 @@ artifacts/indobert_s*/
 artifacts/indobert_checkpoints/
 artifacts/indobert_model/
 artifacts/bank_soal_dense.npy
-artifacts/bank_soal_tfidf.npz

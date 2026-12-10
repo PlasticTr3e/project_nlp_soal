@@ -7,7 +7,7 @@ Aplikasi untuk mahasiswa S1/D4: tempel sebuah soal, lalu aplikasi
 
 | Bagian | Metode | Peran |
 |---|---|---|
-| Klasifikasi | TF-IDF (char n-gram) + Linear SVM terkalibrasi (Platt) | **Model aplikasi** |
+| Klasifikasi | TF-IDF (kata unigram, dipilih lewat grid di data validasi) + Linear SVM terkalibrasi (Platt) | **Model aplikasi** |
 | Keputusan | Ambang yakin mata kuliah / rumpun + gerbang kemiripan, dipilih di data validasi | Mata kuliah, rumpun saja, atau ditolak |
 | Soal serupa | TF-IDF + cosine similarity di dalam mata kuliah/rumpun yang ditebak | Aplikasi |
 | IndoBERT (`indobert-base-p1`, 3 seed) | Fine-tuning, deep learning | **Pembanding untuk paper saja**, tidak dipasang di aplikasi |
@@ -17,11 +17,25 @@ Aplikasi untuk mahasiswa S1/D4: tempel sebuah soal, lalu aplikasi
 
 | Split | Sumber | Isi | Dipakai untuk |
 |---|---|---|---|
-| train / val / test_terj (70/15/15) | Global-MMLU `id` (Apache-2.0), 25 subjek | ~4.600 soal kuliah terjemahan | latih / pilih model & ambang / uji |
+| train / val / test_terj (70/15/15) | Global-MMLU `id` (Apache-2.0), 25 subjek | 4.542 soal kuliah terjemahan (setelah dibersihkan) | latih / pilih model & ambang / uji |
 | test_asli | ditulis tim (`data/manual/test_asli.csv`) | 230 soal asli, 10 per mata kuliah | **uji utama** |
 | ood_val / ood_test | IndoMMLU (CC BY-NC-SA 4.0), SMA/PTN: Sejarah, PPKN, Kesenian, Penjaskes, Agama | ~230 soal di luar cakupan | setel / uji penolakan |
 
 Soal berlabel *culturally sensitive* dibuang, duplikat persis dan nyaris kembar (cosine ≥ 0,90) dibuang, tanpa augmentasi dan tanpa data buatan LLM.
+
+## Hasil akhir (evaluasi final sekali, 2026-12-10)
+
+| Macro-F1 | Uji-terjemahan (682) | Soal asli (230) |
+|---|---|---|
+| **SVM (aplikasi)** | **0,863** [0,826; 0,889] | **0,694** [0,627; 0,745] |
+| IndoBERT (3 seed) | 0,849 ± 0,013 | 0,779 ± 0,016 |
+| McNemar SVM vs IndoBERT | p = 0,91 | p = 0,012 |
+
+- Skor SVM turun 0,169 [0,106; 0,245] dari soal terjemahan ke soal asli. IndoBERT lebih tahan terhadap penurunan ini.
+- Soal SMA yang ditolak: SVM 52%. Akurasi saat aplikasi yakin menjawab mata kuliah: 93% (terjemahan), 80% (asli).
+- Soal serupa (2 penilai, skala 0/1/2): P@5 topik sama 0,48, konsep sama 0,11, κ berbobot 0,65.
+
+Penjelasan lengkap (data, metode, hasil, keputusan desain, keterbatasan): **`TECHNICAL_DOCS_v2.md`**.
 
 ## Cara menjalankan
 
