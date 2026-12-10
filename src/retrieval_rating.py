@@ -105,5 +105,80 @@ def hitung_p_at_5() -> pd.DataFrame:
     return out
 
 
+# ----------------------------------------------------------------------------- round 2 (graded rubric)
+N_RERATE = 20
+RERATE_SHEETS = [MANUAL_DIR / "penilaian2_rater1.csv", MANUAL_DIR / "penilaian2_rater2.csv"]
+RUBRIC2_PATH = MANUAL_DIR / "RUBRIK_PENILAIAN_v2.md"
+RUBRIC2 = """# Rubrik penilaian "soal serupa" v2 (ronde 2, skala 0-1-2)
+
+Ronde 1 (0/1) menghasilkan kappa 0,35: penilai berbeda pendapat terutama pada kandidat yang
+**topiknya sama tetapi konsepnya berbeda**. Rubrik v2 memberi tingkat tersendiri untuk kasus itu.
+
+Isi kolom `skor` dengan **2**, **1**, atau **0**. Jangan melihat lembar penilai lain.
+
+| Skor | Arti | Contoh (dari catatan ronde 1) |
+|---|---|---|
+| **2** | **Konsep sama**: kandidat bisa dipakai untuk melatih konsep yang persis diuji kueri (boleh beda angka/konteks) | entalpi reaksi <-> hukum Hess; sifat estimator OLS <-> bias/konsistensi OLS; teori keadilan Rawls <-> Rawls (walau kandidat dari Filsafat) |
+| **1** | **Topik/bab sama, konsep berbeda**: berguna sebagai latihan satu bab, tapi tidak melatih konsep kueri | worm <-> trojan (sama-sama malware); elastisitas silang <-> elastisitas harga; dua teknik sampling berbeda; struktur otak <-> fungsi lobus frontal |
+| **0** | **Tidak berkaitan**: bab berbeda, atau hanya kata-katanya yang mirip | entalpi <-> tata nama senyawa; lobi (praktik humas) <-> model PR dua arah |
+
+Aturan bantu:
+- Nilai berdasarkan **konsep yang diuji**, bukan mata kuliah asal kandidat.
+- Soal hafalan fakta (mis. jarak Andromeda) dinilai 2 hanya bila kandidat menguji fakta/konsep yang sama; bila hanya satu bab, 1.
+- Ragu antara dua skor -> pilih yang lebih rendah dan tulis alasan di `catatan`.
+"""
+
+
+def make_rerate_sheets() -> dict:
+    """Round 2: the same pairs for a random subset of 20 queries, re-rated on a 0/1/2 scale."""
+    key = pd.read_csv(KEY_PATH)
+    queries = pd.Series(key["query_id"].unique()).sample(N_RERATE, random_state=RANDOM_STATE)
+    sub = key[key["query_id"].isin(queries)]
+    for i, path in enumerate(RERATE_SHEETS):
+        if path.exists():
+            print(f"[Rating-v2] {path.name} sudah ada, tidak ditimpa.")
+            continue
+        sheet = sub[["pair_id", "query_text", "candidate_text"]].sample(frac=1.0, random_state=RANDOM_STATE + 500 + 100 * i)
+        sheet.rename(columns={"query_text": "soal_kueri", "candidate_text": "soal_kandidat"}).assign(skor="", catatan="").to_csv(path, index=False)
+    RUBRIC2_PATH.write_text(RUBRIC2, encoding="utf-8")
+    print(f"[Rating-v2] {N_RERATE} kueri x {TOP_K} = {len(sub)} pasang -> {[p.name for p in RERATE_SHEETS]}")
+    return {"n_queries": N_RERATE, "n_pairs": int(len(sub))}
+
+
+def hitung_p_at_5_v2() -> pd.DataFrame:
+    key = pd.read_csv(KEY_PATH)
+    scores = {}
+    for i, path in enumerate(RERATE_SHEETS, start=1):
+        s = pd.read_csv(path, dtype={"skor": str})
+        s["skor"] = s["skor"].str.strip()
+        bad = s[~s["skor"].isin(["0", "1", "2"])]
+        if len(bad):
+            raise ValueError(f"{path.name}: {len(bad)} baris belum diisi 0/1/2")
+        scores[f"rater{i}"] = s.set_index("pair_id")["skor"].astype(int)
+    df = key.join(pd.DataFrame(scores), on="pair_id", how="inner")
+    rows = []
+    for name, cut in (("strict_konsep_sama", 2), ("lenient_topik_sama", 1)):
+        b1, b2 = (df["rater1"] >= cut).astype(int), (df["rater2"] >= cut).astype(int)
+        for col, v in (("rater1", b1), ("rater2", b2), ("consensus", b1 & b2)):
+            per_q = v.groupby(df["query_id"]).sum() / TOP_K
+            m, se = float(per_q.mean()), float(per_q.std(ddof=1) / np.sqrt(len(per_q)))
+            rows.append({"round": 2, "metric": f"P@{TOP_K}_{name}_{col}", "value": m, "ci_low": m - 1.96 * se, "ci_high": m + 1.96 * se})
+        rows.append({"round": 2, "metric": f"cohen_kappa_{name}", "value": float(cohen_kappa_score(b1, b2))})
+    rows.append({"round": 2, "metric": "weighted_kappa_quadratic_0_1_2",
+                 "value": float(cohen_kappa_score(df["rater1"], df["rater2"], weights="quadratic"))})
+    out = pd.DataFrame(rows)
+    out.to_csv(EVAL_DIR / "retrieval_results_v2.csv", index=False)
+    df.to_csv(EVAL_DIR / "retrieval_judgements_v2_merged.csv", index=False)
+    print(out.round(4).to_string(index=False))
+    return out
+
+
 if __name__ == "__main__":
-    hitung_p_at_5()
+    import sys as _sys
+
+    if "--v2-sheets" in _sys.argv:
+        make_rerate_sheets()
+    elif "--v2" in _sys.argv:
+        hitung_p_at_5_v2()
+    else:
+        hitung_p_at_5()

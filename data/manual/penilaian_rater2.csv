@@ -1,4 +1,4 @@
-pair_id,soal_kueri,soal_kandidat,relevan,catatan
+﻿pair_id,soal_kueri,soal_kandidat,relevan,catatan
 p0100,"Algoritma berikut yang termasuk kriptografi kunci publik (asimetris) adalah
 A. 3DES
 B. AES
@@ -7,7 +7,7 @@ D. RSA","Bentuk enkripsi apa yang digunakan WPA?
 A. Kunci bersama
 B. LEAP
 C. TKIP
-D. AES",,
+D. AES",1,
 p0069,"Model PR yang menggunakan riset untuk memahami publik dan bertujuan mencapai saling pengertian, sehingga organisasi pun bersedia berubah, adalah
 A. two-way asymmetrical
 B. two-way symmetrical
@@ -16,7 +16,7 @@ D. press agentry/publicity","Pernyataan mana yang TIDAK benar untuk manajemen ma
 A. Keduanya memerlukan pemantauan riset.
 B. Keduanya menghadapi risiko akut.
 C. Praktik organisasi baru dikembangkan sebagai hasil dari masing-masing hal.
-D. Keduanya berpotensi merusak reputasi organisasi.",,
+D. Keduanya berpotensi merusak reputasi organisasi.",0,
 p0168,"Harga sebuah barang naik 10% dan jumlah yang diminta turun 5%. Permintaan barang tersebut bersifat
 A. elastis dengan koefisien 2
 B. inelastis dengan koefisien 0,5
@@ -25,7 +25,7 @@ D. elastis uniter","Saat elastisitas harga permintaan lebih dari 1, permintaan
 A. tidak elastis secara sempurna.
 B. elastis.
 C. tidak elastis.
-D. elastis unit.",,
+D. elastis unit.",1,
 p0206,"Pengemudi memasang sabuk pengaman agar bunyi alarm di dasbor berhenti, sehingga perilaku memakai sabuk makin sering. Proses ini merupakan contoh
 A. hukuman positif
 B. penguatan positif
@@ -34,7 +34,7 @@ D. penguatan negatif","Dalam pengasuhan time-out, seorang anak pengganggu yang i
 A. penguatan positif
 B. penguatan negatif
 C. hukuman negatif
-D. pelatihan kelalaian",,
+D. pelatihan kelalaian",1,Masih terkait konsep pengondisian operan: penguatan negatif dan time-out sebagai prosedur perilaku.
 p0200,"Seorang pedagang memilih lokasi berjualan setelah menghitung jumlah pengunjung dan biaya sewa untuk memaksimalkan keuntungan. Menurut Max Weber, ini termasuk tindakan
 A. rasional instrumental
 B. tradisional
@@ -43,7 +43,7 @@ D. rasional nilai","Bagi perusahaan persaingan sempurna, keputusan untuk menutup
 A. berada di bawah biaya total rata-rata minimum.
 B. lebih besar dari biaya variabel rata-rata minimum, tetapi lebih rendah dari biaya total rata-rata minimum.
 C. berada di bawah biaya variabel rata-rata minimum.
-D. sama dengan biaya total rata-rata minimum.",,
+D. sama dengan biaya total rata-rata minimum.",0,
 p0052,"Benda diletakkan 15 cm di depan lensa cembung berjarak fokus 10 cm. Jarak bayangan dari lensa adalah
 A. 5 cm
 B. 25 cm
@@ -52,7 +52,7 @@ D. 6 cm","Suatu radikal silil yang mengandung fragmen Si-H· memiliki nilai g 2,
 A. 15,5 MHz = 11,104 mT = 27,201 Gauss = 0,862 x 10^-4 cm-1
 B. 15,5 MHz = 7,352 mT = 10,104 Gauss = 18,39 x 10^-4 cm-1
 C. 15,5 MHz = 1,55 mT = 0,562 Gauss = 31,0 x 10^-4 cm-1
-D. 15,5 MHz = 0,553 mT = 5,530 Gauss = 5,17 x 10^-4 cm-1",,
+D. 15,5 MHz = 0,553 mT = 5,530 Gauss = 5,17 x 10^-4 cm-1",0,
 p0218,"Simpangan baku sampel dari data 2, 4, 6 adalah
 A. 1,63
 B. 2,67
@@ -61,7 +61,7 @@ D. 4","Pemain di National Football League memiliki berat rata-rata sekitar 248 p
 A. 47 pon
 B. 67 pon
 C. 94 pon
-D. 141 pon",,
+D. 141 pon",1,
 p0011,"Inhibitor kompetitif menurunkan laju reaksi enzim dengan cara
 A. merusak struktur primer enzim secara permanen
 B. bersaing dengan substrat untuk menempati sisi aktif, sehingga pengaruhnya dapat dikurangi dengan menambah konsentrasi substrat
@@ -70,7 +70,7 @@ D. berikatan di sisi alosterik sehingga pengaruhnya tidak dapat diatasi dengan s
 A. hanya kelompok ionisasi pada enzim yang berpartisipasi dalam reaksi tersebut
 B. hanya kelompok ionisasi pada substrat yang berpartisipasi dalam reaksi tersebut
 C. kelompok ionisasi baik pada enzim maupun substrat berpartisipasi dalam reaksi tersebut
-D. tidak ada kelompok ionisasi pada enzim atau substrat yang berpartisipasi dalam reaksi tersebut",,
+D. tidak ada kelompok ionisasi pada enzim atau substrat yang berpartisipasi dalam reaksi tersebut",1,"Sama-sama membahas faktor yang memengaruhi aktivitas enzim, meski mekanismenya berbeda."
 p0021,"Tegangan sinusoidal jala-jala PLN memiliki nilai puncak sekitar 311 V. Nilai rms tegangan tersebut kira-kira
 A. 311 V
 B. 220 V
@@ -79,7 +79,7 @@ D. 155 V","Sebuah step-up chopper mempunyai tegangan input 110 V dan tegangan ou
 A. 0,32.
 B. 0,67.
 C. 0,45.
-D. 0,27",,
+D. 0,27",0,
 p0034,"Menurut teorema Gauss–Markov, jika asumsi klasik terpenuhi maka estimator OLS bersifat
 A. selalu berdistribusi seragam
 B. konsisten hanya pada sampel kecil
@@ -88,7 +88,7 @@ D. bias tetapi efisien","Termasuk nilai tertunda yang relevan pada variabel depe
 A. Estimasi koefisien yang bias tetapi konsisten
 B. Estimasi koefisien yang bias dan tidak konsisten
 C. Estimasi koefisien yang tidak bias tetapi tidak konsisten
-D. Estimasi koefisien yang tidak bias dan konsisten tetapi tidak efisien.",,
+D. Estimasi koefisien yang tidak bias dan konsisten tetapi tidak efisien.",0,
 p0131,"Pada regresi logistik, jika nilai w·x + b untuk suatu sampel sama dengan 0, probabilitas sampel tersebut masuk kelas positif adalah
 A. 0
 B. 0,5
@@ -97,7 +97,7 @@ D. 1","Mengingat sampel memiliki simpangan baku sama dengan nol, manakah pernyat
 A. Simpangan baku populasi juga nol.
 B. Rata-rata sampel dan median sampel adalah sama.
 C. Sampel mungkin memiliki outlier.
-D. Populasinya memiliki sebaran yang simetris.",,
+D. Populasinya memiliki sebaran yang simetris.",0,
 p0043,"Menurut prinsip perbedaan (difference principle) John Rawls, ketimpangan sosial-ekonomi dapat dibenarkan jika
 A. memberi manfaat terbesar bagi pihak yang paling kurang beruntung
 B. dihasilkan melalui pasar bebas
@@ -106,7 +106,7 @@ D. meningkatkan total laba perusahaan","Manajer dipercayakan untuk menjalankan p
 A. Pemegang Saham, Kepedulian dan Keterampilan, Ketekunan
 B. Pemangku Kepentingan, Kepedulian dan Keterampilan, Ketekunan
 C. Pemegang Saham, Kepentingan Pribadi, Ketekunan
-D. Pemangku kepentingan, Kepedulian dan keterampilan, Kepentingan pribadi",,
+D. Pemangku kepentingan, Kepedulian dan keterampilan, Kepentingan pribadi",0,
 p0028,"Resistor 6 Ω dan 3 Ω dirangkai paralel, lalu rangkaian itu diseri dengan resistor 4 Ω. Resistansi ekivalen totalnya adalah
 A. 9 Ω
 B. 13 Ω
@@ -115,7 +115,7 @@ D. 2 Ω","Sirkuit snubber digunakan dengan SCR
 A. secara seri.
 B. secara paralel.
 C. salah satu (seri atau paralel).
-D. antiparalel.",,
+D. antiparalel.",0,
 p0166,"Harga sebuah barang naik 10% dan jumlah yang diminta turun 5%. Permintaan barang tersebut bersifat
 A. elastis dengan koefisien 2
 B. inelastis dengan koefisien 0,5
@@ -124,7 +124,7 @@ D. elastis uniter","Misalkan harga daging sapi naik sebesar 10 persen dan jumlah
 A. permintaan daging sapi bersifat elastis terhadap harga dan pengeluaran konsumen untuk daging sapi turun.
 B. permintaan daging sapi bersifat elastis terhadap harga dan pengeluaran konsumen untuk daging sapi naik.
 C. permintaan daging sapi bersifat tidak elastis terhadap harga dan pengeluaran konsumen untuk daging sapi turun.
-D. permintaan daging sapi bersifat tidak elastis terhadap harga dan pengeluaran konsumen untuk daging sapi naik.",,
+D. permintaan daging sapi bersifat tidak elastis terhadap harga dan pengeluaran konsumen untuk daging sapi naik.",1,
 p0169,"Harga sebuah barang naik 10% dan jumlah yang diminta turun 5%. Permintaan barang tersebut bersifat
 A. elastis dengan koefisien 2
 B. inelastis dengan koefisien 0,5
@@ -133,7 +133,7 @@ D. elastis uniter","Saat barang dikenakan pajak, beban pajak dikenakan khususnya
 A. permintaan bersifat tidak elastis dan persediaan bersifat tidak elastis
 B. permintaan bersifat tidak elastis dan persediaan bersifat elastis
 C. permintaan bersifat elastis dan persediaan bersifat tidak elastis
-D. permintaan bersifat elastis dan persediaan bersifat elastis",,
+D. permintaan bersifat elastis dan persediaan bersifat elastis",1,Elastisitas permintaan berkaitan langsung dengan pembagian beban pajak.
 p0161,"Biaya tetap sebuah usaha Rp100 ribu dan biaya variabel Rp10 ribu per unit. Pada produksi 20 unit, biaya rata-rata total (ATC) adalah
 A. Rp10 ribu
 B. Rp15 ribu
@@ -142,7 +142,7 @@ D. Rp5 ribu","Manakah dari hal-hal berikut ini yang benar?
 A. Biaya total rata-rata = total biaya tetap dibagi jumlah unit yang diproduksi.
 B. Biaya total rata-rata = biaya variabel rata-rata dibagi dengan jumlah unit yang diproduksi.
 C. Biaya total rata-rata = biaya variabel rata-rata ditambah biaya marginal.
-D. Biaya total rata-rata = biaya variabel rata-rata ditambah biaya tetap rata-rata.",,
+D. Biaya total rata-rata = biaya variabel rata-rata ditambah biaya tetap rata-rata.",1,
 p0197,"Seorang pedagang memilih lokasi berjualan setelah menghitung jumlah pengunjung dan biaya sewa untuk memaksimalkan keuntungan. Menurut Max Weber, ini termasuk tindakan
 A. rasional instrumental
 B. tradisional
@@ -151,7 +151,7 @@ D. rasional nilai","Biaya marginal selalu bersinggungan dengan biaya variabel ra
 A. kuantitas yang memaksimalkan keuntungan
 B. minimum biaya marginal
 C. maksimum biaya variabel rata-rata
-D. minimum biaya variabel rata-rata",,
+D. minimum biaya variabel rata-rata",0,
 p0233,"Penambahan salt acak pada setiap kata sandi sebelum di-hash bertujuan utama untuk
 A. mempercepat proses verifikasi login
 B. menggagalkan serangan rainbow table dan membuat hash kata sandi yang sama menjadi berbeda
@@ -160,7 +160,7 @@ D. memungkinkan kata sandi didekripsi kembali oleh admin","Dalam makalah Brumley
 A. Blinding mencegah server menggunakan optimasi CRT, yang penting untuk serangan pengaturan waktu.
 B. Blinding mengubah bilangan prima p dan q yang digunakan, sehingga oknum tidak dapat mengetahui nilai p dan q server yang sebenarnya.
 C. Blinding mengacak ciphertext yang sedang didekripsi, sehingga mengaburkan korelasi antara input oknum dan perbedaan waktu.
-D. Blinding menambah jumlah waktu acak pada dekripsi karena perkalian dan pembagian dengan nilai acak blinding r, sehingga mengaburkan perbedaan waktu yang digunakan dalam serangan.",,
+D. Blinding menambah jumlah waktu acak pada dekripsi karena perkalian dan pembagian dengan nilai acak blinding r, sehingga mengaburkan perbedaan waktu yang digunakan dalam serangan.",0,
 p0057,"Gaya mendatar 10 N bekerja pada balok 2 kg di atas lantai licin. Percepatan balok adalah
 A. 5 m/s²
 B. 12 m/s²
@@ -169,7 +169,7 @@ D. 20 m/s²","Apa nilai numerik dan satuan konstanta Boltzmann yang benar?
 A. 1,38 × 10−21 m^3 · kg · s^−2 · K^−1
 B. 1,38 × 10−22 m^2 · kg · s^−3 · K^−1
 C. 1,38 × 10−23 m^2 · kg · s^−2 · K^−1
-D. 1,38 × 10−24 m^2 · kg · s^−2 · K^−2",,
+D. 1,38 × 10−24 m^2 · kg · s^−2 · K^−2",0,
 p0223,"Orde terkecil dari grup yang tidak abelian adalah
 A. 4
 B. 5
@@ -178,7 +178,7 @@ D. 6","Pernyataan 1 | Beberapa grup abelian dengan orde 45 memiliki subgrup deng
 A. Benar, Benar
 B. Salah, Salah
 C. Benar, Salah
-D. Salah, Benar",,
+D. Salah, Benar",1,
 p0072,"Sengketa Pulau Sipadan dan Ligitan antara Indonesia dan Malaysia diputus ICJ pada 2002. Dasar kewenangan ICJ untuk mengadili sengketa tersebut adalah
 A. keanggotaan otomatis di ASEAN
 B. persetujuan kedua negara melalui perjanjian khusus (special agreement)
@@ -187,7 +187,7 @@ D. permintaan sepihak dari Malaysia tanpa persetujuan Indonesia","Apa makna dari
 A. Anggapan persetujuan Dewan Keamanan terhadap angkatan bersenjata ketika Negara Bagian telah diperingatkan sebelumnya
 B. Otorisasi implisit atas dasar jumlah suara tertentu oleh anggota Dewan Keamanan PBB
 C. Anggapan bahwa seluruh serangan yang melanggar hukum akan tunduk pada angkatan bersenjata dengan resolusi Dewan Keamanan PBB
-D. Dalam kasus serangan berulang yang melanggar hukum, Dewan Keamanan PBB akan memberikan wewenang kepada Negara Bagian tetangga untuk mengambil tindakan apa pun yang dianggap perlu untuk memperbaiki situasi",,
+D. Dalam kasus serangan berulang yang melanggar hukum, Dewan Keamanan PBB akan memberikan wewenang kepada Negara Bagian tetangga untuk mengambil tindakan apa pun yang dianggap perlu untuk memperbaiki situasi",0,
 p0250,"Pelanggan sebuah kedai kopi rata-rata berbelanja Rp200.000 per bulan dengan margin 25% dan bertahan selama 3 tahun. Tanpa memperhitungkan diskonto, nilai seumur hidup pelanggan (CLV) adalah
 A. Rp600.000
 B. Rp150.000
@@ -196,7 +196,7 @@ D. Rp7.200.000","Nilai taksiran rumah di suatu kota memiliki rerata $125.000 den
 A. $23.000
 B. $25.300
 C. $28.000
-D. $30.300",,
+D. $30.300",0,
 p0164,"Biaya tetap sebuah usaha Rp100 ribu dan biaya variabel Rp10 ribu per unit. Pada produksi 20 unit, biaya rata-rata total (ATC) adalah
 A. Rp10 ribu
 B. Rp15 ribu
@@ -205,7 +205,7 @@ D. Rp5 ribu","Biaya marginal selalu bersinggungan dengan biaya variabel rata-rat
 A. kuantitas yang memaksimalkan keuntungan
 B. minimum biaya marginal
 C. maksimum biaya variabel rata-rata
-D. minimum biaya variabel rata-rata",,
+D. minimum biaya variabel rata-rata",1,
 p0078,"Asas bahwa setiap perjanjian yang berlaku mengikat para pihak dan harus dilaksanakan dengan itikad baik disebut
 A. rebus sic stantibus
 B. pacta sunt servanda
@@ -214,7 +214,7 @@ D. jus cogens","Kapan reservasi dianggap tidak sah berdasarkan hukum perjanjian?
 A. Reservasi tidak sah apabila mayoritas para pihak Negara Bagian menolaknya
 B. Reservasi tidak sah hanya apabila pengadilan internasional mengatakan demikian
 C. Reservasi tidak sah hanya apabila tidak sesuai dengan norma hukum internasional yang harus ditaati (jus cogens)
-D. Reservasi tidak sah apabila tidak sesuai dengan objek dan tujuan perjanjian",,
+D. Reservasi tidak sah apabila tidak sesuai dengan objek dan tujuan perjanjian",0,
 p0026,"Resistor 6 Ω dan 3 Ω dirangkai paralel, lalu rangkaian itu diseri dengan resistor 4 Ω. Resistansi ekivalen totalnya adalah
 A. 9 Ω
 B. 13 Ω
@@ -223,7 +223,7 @@ D. 2 Ω","Manakah dari berikut ini yang merupakan elemen pasif?
 A. Resistor
 B. Bohlam
 C. Keduanya
-D. Tidak ada jawaban yang benar.",,
+D. Tidak ada jawaban yang benar.",1,
 p0126,"Produsen pakaian olahraga membagi pasar berdasarkan gaya hidup aktif, minat petualangan, dan nilai kesehatan konsumen. Dasar segmentasi ini adalah
 A. psikografis
 B. perilaku penggunaan
@@ -232,7 +232,7 @@ D. geografis","Segmentasi psikografis didasarkan pada:
 A. Sisi kuantitatif analisis demografi konsumen.
 B. Sisi kuantitatif analisis geografi konsumen.
 C. Pola tempat tinggal individu dan preferensi siklus hidup.
-D. Orang berkelompok menurut karakteristik, nilai, dan gaya hidup psikologis mereka.",,
+D. Orang berkelompok menurut karakteristik, nilai, dan gaya hidup psikologis mereka.",1,
 p0002,"Tersedia koin bernilai 1, 3, dan 4 dalam jumlah tak terbatas. Algoritma greedy (selalu ambil koin terbesar) membutuhkan 3 koin untuk membentuk nilai 6. Jumlah koin minimum yang diperoleh dengan pemrograman dinamis untuk nilai 6 adalah
 A. 1
 B. 4
@@ -241,7 +241,7 @@ D. 2","Koefisien gesekan statis antara sebuah koin kecil dan permukaan pemutar p
 A. 0,024 m
 B. 0,048 m
 C. 0,121 m
-D. 0,242 m",,
+D. 0,242 m",0,
 p0154,"Rasio cadangan wajib perbankan 10%. Jika ada setoran baru Rp100 miliar dan bank meminjamkan seluruh kelebihan cadangannya, jumlah maksimum uang giral yang dapat tercipta adalah
 A. Rp100 miliar
 B. Rp10 miliar
@@ -250,7 +250,7 @@ D. Rp1.000 miliar","Misalkan rasio cadangan adalah 0,1. Jika sebuah bank mendapa
 A. $20
 B. $180
 C. $2.000
-D. Lebih besar dari $200 tetapi kurang dari $500",,
+D. Lebih besar dari $200 tetapi kurang dari $500",1,
 p0134,"Pada regresi logistik, jika nilai w·x + b untuk suatu sampel sama dengan 0, probabilitas sampel tersebut masuk kelas positif adalah
 A. 0
 B. 0,5
@@ -259,7 +259,7 @@ D. 1","Dua kelas mengikuti ujian yang sama. Misalkan suatu nilai tertentu berada
 A. Siswa di kelas pertama umumnya mendapat nilai lebih tinggi daripada siswa di kelas kedua.
 B. Siswa di kelas kedua umumnya mendapat nilai lebih tinggi daripada siswa di kelas pertama.
 C. Nilai pada persentil ke-20 untuk kelas pertama berada pada persentil ke-40 untuk kelas kedua.
-D. Nilai pada persentil ke-50 untuk kelas pertama berada pada persentil ke-90 untuk kelas kedua.",,
+D. Nilai pada persentil ke-50 untuk kelas pertama berada pada persentil ke-90 untuk kelas kedua.",0,
 p0230,"Orde elemen 8 dalam grup Z₁₂ terhadap penjumlahan modulo 12 adalah
 A. 4
 B. 8
@@ -268,7 +268,7 @@ D. 12","Pernyataan 1 | Jika suatu grup mempunyai unsur dengan orde 15, grup ters
 A. Benar, Benar
 B. Salah, Salah
 C. Benar, Salah
-D. Salah, Benar",,
+D. Salah, Benar",1,
 p0077,"Asas bahwa setiap perjanjian yang berlaku mengikat para pihak dan harus dilaksanakan dengan itikad baik disebut
 A. rebus sic stantibus
 B. pacta sunt servanda
@@ -277,7 +277,7 @@ D. jus cogens","Apakah tindakan sementara yang dikeluarkan ICJ mengikat para pih
 A. Tidak, menurut penafsiran literal dari ketentuan Negara Bagian yang terkait, tindakan sementara tersebut tidak mengikat
 B. Tidak, kecuali jika para pihak telah menyetujuinya sebelumnya
 C. Bergantung pada Pengadilan apakah tindakan sementara tersebut akan mengikat
-D. Ya, telah dimiliki secara konsisten oleh Pengadilan sejak kasus La Grand (2001) bahwa tindakan tersebut bersifat mengikat",,
+D. Ya, telah dimiliki secara konsisten oleh Pengadilan sejak kasus La Grand (2001) bahwa tindakan tersebut bersifat mengikat",0,
 p0229,"Orde elemen 8 dalam grup Z₁₂ terhadap penjumlahan modulo 12 adalah
 A. 4
 B. 8
@@ -286,7 +286,7 @@ D. 12","Pernyataan 1 | Jika aH merupakan elemen dari grup faktor, maka |aH| memb
 A. Itu benar
 B. Salah, Salah
 C. Benar, Salah
-D. Salah, Benar",,
+D. Salah, Benar",1,
 p0073,"Sengketa Pulau Sipadan dan Ligitan antara Indonesia dan Malaysia diputus ICJ pada 2002. Dasar kewenangan ICJ untuk mengadili sengketa tersebut adalah
 A. keanggotaan otomatis di ASEAN
 B. persetujuan kedua negara melalui perjanjian khusus (special agreement)
@@ -295,7 +295,7 @@ D. permintaan sepihak dari Malaysia tanpa persetujuan Indonesia","Bagaimana sifa
 A. UDHR merupakan perjanjian multilateral
 B. UDHR merupakan resolusi Majelis Umum PBB
 C. UDHR merupakan resolusi Dewan Keamanan PBB
-D. UDHR merupakan deklarasi yang digunakan oleh beberapa Negara Bagian pada konferensi internasional",,
+D. UDHR merupakan deklarasi yang digunakan oleh beberapa Negara Bagian pada konferensi internasional",0,
 p0086,"Turunan dari f(x) = x² sin x adalah
 A. x² cos x
 B. 2x sin x − x² cos x
@@ -304,7 +304,7 @@ D. 2x cos x","Kurva y = (sin x + cos x)^4 dan y = (sin x - cos x)^4 bersinggunga
 A. 2
 B. π
 C. 4
-D. 3π/2",,
+D. 3π/2",1,
 p0079,"Asas bahwa setiap perjanjian yang berlaku mengikat para pihak dan harus dilaksanakan dengan itikad baik disebut
 A. rebus sic stantibus
 B. pacta sunt servanda
@@ -313,7 +313,7 @@ D. jus cogens","Apa yang dimaksud dengan perjanjian yang dilaksanakan sendiri?
 A. Perjanjian yang dilaksanakan sendiri hanya digunakan pihak eksekutif
 B. Perjanjian yang dilaksanakan sendiri cukup jelas dan tepat sehingga tidak memerlukan tindakan penerapan lebih lanjut
 C. Dilaksanakan sendiri bergantung pada penerapan langkah yang ditetapkan dalam perjanjian itu sendiri
-D. Perjanjian yang dilaksanakan sendiri mengikuti doktrin transformasi",,
+D. Perjanjian yang dilaksanakan sendiri mengikuti doktrin transformasi",1,
 p0185,"Dalam sebuah perusahaan konsultan, seorang analis melapor kepada kepala departemen keuangan sekaligus kepada manajer proyek. Struktur ini disebut
 A. struktur fungsional murni
 B. struktur sederhana
@@ -322,7 +322,7 @@ D. struktur divisional","Elemen jaringan budaya manakah yang membentuk tanda keb
 A. Simbol
 B. Ritual dan rutinitas
 C. Struktur kekuasaan
-D. pengendalian sistem",,
+D. pengendalian sistem",0,
 p0240,"Determinan matriks A = [[1, 2, 0], [0, 3, 1], [2, 0, 1]] adalah
 A. −1
 B. 3
@@ -331,7 +331,7 @@ D. 5","Jika A adalah matrik 2 kali 2 yang (i, j) entrinya sama dengan i + j, dan
 A. -2
 B. -1
 C. 0
-D. 2",,
+D. 2",1,
 p0232,"Penambahan salt acak pada setiap kata sandi sebelum di-hash bertujuan utama untuk
 A. mempercepat proses verifikasi login
 B. menggagalkan serangan rainbow table dan membuat hash kata sandi yang sama menjadi berbeda
@@ -340,7 +340,7 @@ D. memungkinkan kata sandi didekripsi kembali oleh admin","Misalkan HH adalah fu
 A. Dengan H(k \| m)H(k∥m), siapa saja dapat menghitung H(w \| k \| m \| \text{PB})H(w∥k∥m∥PB) untuk ww apa pun
 B. Dengan H(k \| m)H(k∥m), siapa saja dapat menghitung H(k \| m \| w)H(k∥m∥w) untuk ww apa pun
 C. Dengan H(k \| m)H(k∥m), siapa saja dapat menghitung H(k \| m \| \text{PB} \| w)H(k∥m∥PB∥w) untuk ww apa pun
-D. Siapa saja dapat menghitung H( k \| m )H(k∥m) untuk mm apa pun",,
+D. Siapa saja dapat menghitung H( k \| m )H(k∥m) untuk mm apa pun",1,
 p0066,"Model PR yang menggunakan riset untuk memahami publik dan bertujuan mencapai saling pengertian, sehingga organisasi pun bersedia berubah, adalah
 A. two-way asymmetrical
 B. two-way symmetrical
@@ -349,7 +349,7 @@ D. press agentry/publicity","Bidang hubungan masyarakat manakah yang menangani i
 A. Opini publik
 B. Manajemen masalah
 C. Public affair
-D. Pelobian",,
+D. Pelobian",1,
 p0004,"Tersedia koin bernilai 1, 3, dan 4 dalam jumlah tak terbatas. Algoritma greedy (selalu ambil koin terbesar) membutuhkan 3 koin untuk membentuk nilai 6. Jumlah koin minimum yang diperoleh dengan pemrograman dinamis untuk nilai 6 adalah
 A. 1
 B. 4
@@ -358,7 +358,7 @@ D. 2","Manakah dari hal berikut ini yang merupakan komponen M1 untuk mengukur ju
 A. Deposito tabungan
 B. Emas batangan
 C. Uang tunai dan koin
-D. Sertifikat Treasury berjangka waktu 30 tahun",,
+D. Sertifikat Treasury berjangka waktu 30 tahun",0,
 p0181,"Dalam sebuah perusahaan konsultan, seorang analis melapor kepada kepala departemen keuangan sekaligus kepada manajer proyek. Struktur ini disebut
 A. struktur fungsional murni
 B. struktur sederhana
@@ -367,7 +367,7 @@ D. struktur divisional","Spesialisasi merupakan ciri struktur organisasi yang ma
 A. Matriks
 B. Divisional
 C. Multi-divisional
-D. Fungsional",,
+D. Fungsional",1,
 p0123,"Sebuah merek mi instan beriklan besar-besaran di televisi dan media sosial agar konsumen mencarinya di warung, sehingga warung terdorong menyediakan produk itu. Strategi ini disebut
 A. personal selling
 B. push strategy
@@ -376,7 +376,7 @@ D. pull strategy","____________ menggambarkan sifat ekstrinsik dari produk (warn
 A. Reposisi merek.
 B. Peregangan merek.
 C. Ekuitas merek.
-D. Citra merek.",,
+D. Citra merek.",0,
 p0214,"Peneliti membagi mahasiswa menurut fakultas, lalu mengambil sampel acak secara proporsional dari tiap fakultas. Teknik ini disebut
 A. systematic sampling
 B. cluster sampling
@@ -385,7 +385,7 @@ D. convenience sampling","Sebuah perusahaan memiliki 1.000 karyawan yang terseba
 A. Ya, karena setiap karyawan memiliki peluang yang sama untuk terpilih.
 B. Ya, karena setiap pabrik terwakili secara setara.
 C. Ya, karena ini adalah contoh dari stratified sampling, yang merupakan kasus khusus dari pengambilan sampel acak sederhana.
-D. Tidak, karena tidak setiap kelompok yang terdiri dari 30 karyawan memiliki peluang yang sama untuk terpilih.",,
+D. Tidak, karena tidak setiap kelompok yang terdiri dari 30 karyawan memiliki peluang yang sama untuk terpilih.",0,"Sama-sama membahas metode pengambilan sampel, meski tekniknya berbeda."
 p0065,"Menurut Situational Crisis Communication Theory (Coombs), untuk krisis yang terjadi karena kelalaian organisasi yang sebenarnya dapat dicegah, strategi respons yang dianjurkan adalah
 A. deny, misalnya menyerang penuduh
 B. diam sepenuhnya
@@ -394,7 +394,7 @@ D. rebuild, misalnya permintaan maaf dan kompensasi","Apa itu peretasan etis?
 A. “Peretasan” etika sehingga mereka membenarkan perilaku egois yang tidak diinginkan
 B. Peretasan sistem (misalnya, selama pengujian penetrasi) untuk mengungkap kerentanan sehingga dapat diperbaiki, daripada dieksploitasi
 C. Meretas sistem yang dijalankan oleh orang-orang yang etikanya tidak Anda setujui
-D. Istilah slang untuk pengembangan perangkat lunak yang cepat, misalnya sebagai bagian dari hackathon",,
+D. Istilah slang untuk pengembangan perangkat lunak yang cepat, misalnya sebagai bagian dari hackathon",1,
 p0162,"Biaya tetap sebuah usaha Rp100 ribu dan biaya variabel Rp10 ribu per unit. Pada produksi 20 unit, biaya rata-rata total (ATC) adalah
 A. Rp10 ribu
 B. Rp15 ribu
@@ -403,7 +403,7 @@ D. Rp5 ribu","Dalam jangka pendek, sebuah perusahaan menggunakan tenaga kerja da
 A. Kurva biaya marginal dan biaya variabel rata-rata akan bergeser ke atas.
 B. Kurva biaya tetap rata-rata dan biaya total rata-rata akan bergeser ke atas.
 C. Kurva biaya marginal dan biaya tetap rata-rata akan bergeser ke atas.
-D. Kurva biaya marginal, biaya tetap rata-rata, biaya variabel rata-rata, dan biaya total rata-rata semuanya akan bergeser ke atas.",,
+D. Kurva biaya marginal, biaya tetap rata-rata, biaya variabel rata-rata, dan biaya total rata-rata semuanya akan bergeser ke atas.",1,
 p0118,"Kontraposisi dari pernyataan ""Jika hujan turun, maka jalan basah"" adalah
 A. Hujan turun dan jalan tidak basah
 B. Jika hujan tidak turun, maka jalan tidak basah
@@ -412,7 +412,7 @@ D. Jika jalan tidak basah, maka hujan tidak turun","Dalam metode pengukuran daya
 A. 0
 B. 0,5.
 C. 1
-D. tidak ada jawaban yang benar.",,
+D. tidak ada jawaban yang benar.",0,
 p0049,"Menurut Immanuel Kant, berbohong kepada pelanggan tetap salah meskipun menguntungkan, karena
 A. tidak mencerminkan watak yang berani
 B. tindakan itu tidak dapat diuniversalkan dan memperlakukan orang semata-mata sebagai alat
@@ -421,7 +421,7 @@ D. melanggar peraturan perlindungan konsumen","Nagel mengeklaim bahwa sebelum me
 A. tindakan yang hanya berdampak pada diri mereka sendiri.
 B. karakter mereka.
 C. apa yang disebabkan oleh faktor-faktor di luar kendali mereka.
-D. tindakan yang tidak melanggar hak siapapun.",,
+D. tindakan yang tidak melanggar hak siapapun.",0,
 p0068,"Model PR yang menggunakan riset untuk memahami publik dan bertujuan mencapai saling pengertian, sehingga organisasi pun bersedia berubah, adalah
 A. two-way asymmetrical
 B. two-way symmetrical
@@ -430,7 +430,7 @@ D. press agentry/publicity","Segmentasi populasi ke dalam psikografis, demografi
 A. Manajemen masalah
 B. Hubungan investor
 C. Public affair
-D. Komunikasi pemasaran",,
+D. Komunikasi pemasaran",0,
 p0127,"Produsen pakaian olahraga membagi pasar berdasarkan gaya hidup aktif, minat petualangan, dan nilai kesehatan konsumen. Dasar segmentasi ini adalah
 A. psikografis
 B. perilaku penggunaan
@@ -439,7 +439,7 @@ D. geografis","Manakah dari berikut ini yang bukan merupakan dasar yang berguna 
 A. Berdasarkan omset.
 B. Berdasarkan lokasi geografis.
 C. Berdasarkan ukuran organisasi.
-D. Berdasarkan jenis industri.",,
+D. Berdasarkan jenis industri.",1,
 p0005,"Tersedia koin bernilai 1, 3, dan 4 dalam jumlah tak terbatas. Algoritma greedy (selalu ambil koin terbesar) membutuhkan 3 koin untuk membentuk nilai 6. Jumlah koin minimum yang diperoleh dengan pemrograman dinamis untuk nilai 6 adalah
 A. 1
 B. 4
@@ -448,7 +448,7 @@ D. 2","Disipasi daya pada induktor ideal adalah
 A. Maksimum
 B. Minimum
 C. Nol
-D. Nilai terbatas",,
+D. Nilai terbatas",0,
 p0044,"Menurut prinsip perbedaan (difference principle) John Rawls, ketimpangan sosial-ekonomi dapat dibenarkan jika
 A. memberi manfaat terbesar bagi pihak yang paling kurang beruntung
 B. dihasilkan melalui pasar bebas
@@ -457,7 +457,7 @@ D. meningkatkan total laba perusahaan","Manakah dari berikut ini yang bukan meru
 A. Perusahaan memiliki tanggung jawab besar daripada sekedar memproduksi penawaran demi mendapatkan profit.
 B. Perusahaan memiliki konstituen pemangku kepentingan yang lebih luas katimbang konstituen pemegang saham saja.
 C. Dampak perusahaan hanya terbatas pada transaksi pasar yang sederhana.
-D. Perusahaan melayani nilai kemanusiaan yang lebih luas, tidak semata-mata berfokus pada nilai ekonomi.",,
+D. Perusahaan melayani nilai kemanusiaan yang lebih luas, tidak semata-mata berfokus pada nilai ekonomi.",0,
 p0063,"Menurut Situational Crisis Communication Theory (Coombs), untuk krisis yang terjadi karena kelalaian organisasi yang sebenarnya dapat dicegah, strategi respons yang dianjurkan adalah
 A. deny, misalnya menyerang penuduh
 B. diam sepenuhnya
@@ -466,7 +466,7 @@ D. rebuild, misalnya permintaan maaf dan kompensasi","Apa yang dimaksud dengan "
 A. Menjalankan tes dari lokasi yang dirahasiakan
 B. Menggunakan enkripsi selama pengujian untuk membuat sumber serangan tidak dapat ditentukan
 C. Melakukan pengujian penetrasi tanpa sepengetahuan organisasi target
-D. Berhati-hati untuk menghindari yang mungkin menarik perhatian selama aktivitas uji penetrasi, misalnya oleh operator atau layanan IDS",,
+D. Berhati-hati untuk menghindari yang mungkin menarik perhatian selama aktivitas uji penetrasi, misalnya oleh operator atau layanan IDS",0,
 p0194,"Masuknya unsur musik Barat ke dalam musik dangdut tanpa menghilangkan ciri khas dangdut itu sendiri merupakan contoh
 A. amalgamasi
 B. asimilasi
@@ -475,7 +475,7 @@ D. segregasi","Model ekologi Bronfenbrenner (1979) menyatakan bahwa ______ terdi
 A. meosistem
 B. eksosistem
 C. makrosistem
-D. endosistem",,
+D. endosistem",0,
 p0107,"Unsur natrium (Z = 11) dalam sistem periodik terletak pada
 A. periode 3, golongan IA
 B. periode 1, golongan VIIIA
@@ -484,7 +484,7 @@ D. periode 3, golongan IIA","Imunoglobulin yang memiliki rantai berat epsilon da
 A. IgE
 B. IgA
 C. IgD
-D. IgM",,
+D. IgM",0,
 p0132,"Pada regresi logistik, jika nilai w·x + b untuk suatu sampel sama dengan 0, probabilitas sampel tersebut masuk kelas positif adalah
 A. 0
 B. 0,5
@@ -493,7 +493,7 @@ D. 1","Manakah dari hal-hal berikut yang menggambarkan teorema limit pusat? I. R
 A. I saja
 B. I & II saja
 C. II saja
-D. III saja",,
+D. III saja",0,
 p0091,"Program jahat yang dapat menggandakan dan menyebarkan dirinya sendiri melalui jaringan tanpa perlu menempel pada berkas lain maupun interaksi pengguna disebut
 A. logic bomb
 B. trojan horse
@@ -502,7 +502,7 @@ D. worm","Marx mengatakan bahwa berkembangnya gerakan buruh melalui produksi ber
 A. sebuah kelas dalam dirinya sendiri
 B. sebuah kelas oleh dirinya sendiri
 C. sebuah kelas untuk dirinya sendiri
-D. sebuah kelas penguasa",,
+D. sebuah kelas penguasa",0,
 p0235,"Penambahan salt acak pada setiap kata sandi sebelum di-hash bertujuan utama untuk
 A. mempercepat proses verifikasi login
 B. menggagalkan serangan rainbow table dan membuat hash kata sandi yang sama menjadi berbeda
@@ -511,7 +511,7 @@ D. memungkinkan kata sandi didekripsi kembali oleh admin","Misalkan kotak pencar
 A. buffer
 B. penyimpanan eksternal
 C. daya pemrosesan
-D. penyimpanan lokal",,
+D. penyimpanan lokal",0,
 p0234,"Penambahan salt acak pada setiap kata sandi sebelum di-hash bertujuan utama untuk
 A. mempercepat proses verifikasi login
 B. menggagalkan serangan rainbow table dan membuat hash kata sandi yang sama menjadi berbeda
@@ -520,7 +520,7 @@ D. memungkinkan kata sandi didekripsi kembali oleh admin","Pesan harus dienkrips
 A. Situs Pengirim
 B. Situs
 C. Situs Penerima
-D. Konferensi",,
+D. Konferensi",0,"Sama-sama berada dalam ranah kriptografi, tetapi salt dan enkripsi adalah mekanisme yang berbeda."
 p0061,"Menurut Situational Crisis Communication Theory (Coombs), untuk krisis yang terjadi karena kelalaian organisasi yang sebenarnya dapat dicegah, strategi respons yang dianjurkan adalah
 A. deny, misalnya menyerang penuduh
 B. diam sepenuhnya
@@ -529,7 +529,7 @@ D. rebuild, misalnya permintaan maaf dan kompensasi","Bagian ________ dari kampa
 A. masalah publik
 B. manajemen krisis
 C. hubungan konsumen
-D. hubungan masyarakat",,
+D. hubungan masyarakat",1,
 p0145,"Tahun cahaya merupakan satuan
 A. waktu, yaitu lamanya cahaya Matahari sampai ke Bumi
 B. kecerahan bintang
@@ -538,7 +538,7 @@ D. jarak, yaitu jarak yang ditempuh cahaya dalam satu tahun","Jarak antara Bumi 
 A. 9,3 x 1.013 meter
 B. 9,3 x 1.010 meter
 C. 1,5 x 1.014 meter
-D. 1,5 x 1.017 meter",,
+D. 1,5 x 1.017 meter",1,
 p0018,"Sel darah merah dimasukkan ke dalam larutan hipotonik. Yang akan terjadi adalah
 A. sel menggembung dan dapat pecah (lisis) karena air masuk
 B. sel mengkerut karena air keluar
@@ -547,7 +547,7 @@ D. sel menyerap zat terlarut secara aktif","Dua jenis sel tumbuhan xilem yang me
 A. kolenkim dan sklerenkim
 B. anggota tabung saringan dan sel-sel pendamping
 C. trakeid dan elemen-elemen pembuluh
-D. elemen-elemen pembuluh dan sel-sel pendamping",,
+D. elemen-elemen pembuluh dan sel-sel pendamping",0,
 p0208,"Pengemudi memasang sabuk pengaman agar bunyi alarm di dasbor berhenti, sehingga perilaku memakai sabuk makin sering. Proses ini merupakan contoh
 A. hukuman positif
 B. penguatan positif
@@ -556,7 +556,7 @@ D. penguatan negatif","Apa perbedaan utama antara penguatan negatif dan hukuman?
 A. Hukuman digunakan pada hewan bukan manusia, dan penguatan negatif digunakan pada manusia.
 B. Penguatan negatif digunakan dalam pengondisian klasik, dan hukuman digunakan dalam pengondisian operan.
 C. Hukuman terutama digunakan ketika melatih organisme untuk melakukan suatu perilaku dan penguatan negatif digunakan untuk melatih organisme agar berhenti melakukan suatu perilaku.
-D. Hukuman mengurangi frekuensi suatu perilaku dan penguatan negatif meningkatkan frekuensi suatu perilaku.",,
+D. Hukuman mengurangi frekuensi suatu perilaku dan penguatan negatif meningkatkan frekuensi suatu perilaku.",1,Membahas penguatan dan hukuman dalam pengondisian operan.
 p0113,"Banyaknya baris pada tabel kebenaran untuk formula yang memuat 4 variabel proposisional berbeda adalah
 A. 4
 B. 32
@@ -565,7 +565,7 @@ D. 16","Sebuah step-up chopper mempunyai tegangan input 110 V dan tegangan outpu
 A. 0,32.
 B. 0,67.
 C. 0,45.
-D. 0,27",,
+D. 0,27",0,
 p0182,"Dalam sebuah perusahaan konsultan, seorang analis melapor kepada kepala departemen keuangan sekaligus kepada manajer proyek. Struktur ini disebut
 A. struktur fungsional murni
 B. struktur sederhana
@@ -574,7 +574,7 @@ D. struktur divisional","Struktur fungsional membantu menciptakan ......
 A. Kerja sama tim
 B. Spesialisasi
 C. Kelompok kerja proyek
-D. karyawan dengan berbagai keahlian",,
+D. karyawan dengan berbagai keahlian",1,
 p0015,"Inhibitor kompetitif menurunkan laju reaksi enzim dengan cara
 A. merusak struktur primer enzim secara permanen
 B. bersaing dengan substrat untuk menempati sisi aktif, sehingga pengaruhnya dapat dikurangi dengan menambah konsentrasi substrat
@@ -583,7 +583,7 @@ D. berikatan di sisi alosterik sehingga pengaruhnya tidak dapat diatasi dengan s
 A. pelapukan
 B. suksesi yang stabil
 C. suksesi sekunder
-D. suksesi primer",,
+D. suksesi primer",0,
 p0245,"Perspektif yang menekankan bahwa individu bertindak berdasarkan makna yang muncul dari interaksi sosial, dengan tokoh George Herbert Mead dan Herbert Blumer, adalah
 A. fungsionalisme struktural
 B. interaksionisme simbolik
@@ -592,7 +592,7 @@ D. teori konflik","Teori keseimbangan perubahan sosial menekankan
 A. globalisasi 
 B. stabilitas dan struktur masyarakat
 C. sekularisme dan mekanisasi
-D. industrialisasi",,
+D. industrialisasi",0,
 p0191,"Masuknya unsur musik Barat ke dalam musik dangdut tanpa menghilangkan ciri khas dangdut itu sendiri merupakan contoh
 A. amalgamasi
 B. asimilasi
@@ -601,7 +601,7 @@ D. segregasi","Refleks rooting merupakan ciri khas neonatus
 A. menoleh ke arah rangsangan ketika pipinya disentuh
 B. menarik diri dari rangsangan yang menyakitkan
 C. melipat kaki dan melengkungkan punggung sebagai respons terhadap suara yang tiba-tiba
-D. menggenggam benda yang menekan telapak tangan mereka",,
+D. menggenggam benda yang menekan telapak tangan mereka",0,
 p0048,"Menurut Immanuel Kant, berbohong kepada pelanggan tetap salah meskipun menguntungkan, karena
 A. tidak mencerminkan watak yang berani
 B. tindakan itu tidak dapat diuniversalkan dan memperlakukan orang semata-mata sebagai alat
@@ -610,7 +610,7 @@ D. melanggar peraturan perlindungan konsumen","Hobbes menyatakan bahwa semua huk
 A. memaksimalkan kebahagiaan.
 B. jangan pernah memperlakukan orang lain sebagai alat untuk mencapai tujuan Anda.
 C. jangan lakukan pada orang lain apa yang tidak ingin Anda lakukan pada diri Anda sendiri.
-D. praktikkan kebajikan dalam segala hal yang Anda lakukan.",,
+D. praktikkan kebajikan dalam segala hal yang Anda lakukan.",0,
 p0090,"Turunan dari f(x) = x² sin x adalah
 A. x² cos x
 B. 2x sin x − x² cos x
@@ -619,7 +619,7 @@ D. 2x cos x","Dalam ruang xyz, koordinat titik manakah pada bidang 2x + y + 3z =
 A. (0, 0, 1)
 B. (3/7, 3/14, 9/14)
 C. (7/15, 8/15, 1/15)
-D. (5/6, 1/3, 1/3)",,
+D. (5/6, 1/3, 1/3)",0,
 p0159,"PDB nominal sebuah negara Rp1.200 triliun, sedangkan PDB riil Rp1.000 triliun. Deflator PDB adalah
 A. 83,3
 B. 120
@@ -628,7 +628,7 @@ D. 20","Jika PDB Riil = $200 miliar dan indeks harga = 200, maka PDB Nominal ada
 A. $4 miliar
 B. $400 miliar
 C. $200 miliar
-D. $2 miliar",,
+D. $2 miliar",1,
 p0058,"Gaya mendatar 10 N bekerja pada balok 2 kg di atas lantai licin. Percepatan balok adalah
 A. 5 m/s²
 B. 12 m/s²
@@ -637,7 +637,7 @@ D. 20 m/s²","Sebuah kotak bermassa 10 kg meluncur datar tanpa gesekan dengan ke
 A. 1 N
 B. 2 N
 C. 3 N
-D. 4 N",,
+D. 4 N",1,
 p0111,"Banyaknya baris pada tabel kebenaran untuk formula yang memuat 4 variabel proposisional berbeda adalah
 A. 4
 B. 32
@@ -646,7 +646,7 @@ D. 16","Berapa banyak entri dalam tabel kebenaran gerbang NAND dengan 3 input?
 A. 3
 B. 6
 C. 8
-D. 9",,
+D. 9",1,
 p0175,"Sokrates menuntun lawan bicaranya menemukan pengetahuan dengan serangkaian pertanyaan, ibarat bidan membantu kelahiran. Metode ini disebut
 A. fenomenologi
 B. dialektika Hegel
@@ -655,7 +655,7 @@ D. skeptisisme radikal","“Ketika seseorang mulai menemukan sesuatu yang absolu
 A. menjelaskan pengalaman-pengalaman indra dalam kerangka konsep umum yang tidak dapat dijelaskan.
 B. menunjukkan bagaimana objek pengalaman tertentu menyebabkan kita mengingat ide-ide bawaan.
 C. menggambarkan pengalaman indra tanpa memberi penjelasan tentang metode dialektika.
-D. menolak penggunaan alasan, lebih memilih dialektika untuk mencapai pengetahuan.",,
+D. menolak penggunaan alasan, lebih memilih dialektika untuk mencapai pengetahuan.",0,
 p0047,"Menurut Immanuel Kant, berbohong kepada pelanggan tetap salah meskipun menguntungkan, karena
 A. tidak mencerminkan watak yang berani
 B. tindakan itu tidak dapat diuniversalkan dan memperlakukan orang semata-mata sebagai alat
@@ -664,7 +664,7 @@ D. melanggar peraturan perlindungan konsumen","Hobbes mendefinisikan ketidakadil
 A. mengambil lebih dari satu bagian suatu barang.
 B. kegagalan untuk memenuhi janji.
 C. memperlakukan orang lain hanya sebagai sarana.
-D. melanggar hukum alam.",,
+D. melanggar hukum alam.",0,
 p0222,"Orde terkecil dari grup yang tidak abelian adalah
 A. 4
 B. 5
@@ -673,7 +673,7 @@ D. 6","Beberapa grup (G, 0) dikenal sebagai abelian. Jika demikian, manakah dari
 A. g = g^-1 untuk setiap g dalam G
 B. g = g^2 untuk setiap g dalam G
 C. (g o h)^2 = g^2 o h^2 untuk setiap g,h dalam G
-D. G adalah orde berhingga",,
+D. G adalah orde berhingga",1,
 p0017,"Sel darah merah dimasukkan ke dalam larutan hipotonik. Yang akan terjadi adalah
 A. sel menggembung dan dapat pecah (lisis) karena air masuk
 B. sel mengkerut karena air keluar
@@ -682,7 +682,7 @@ D. sel menyerap zat terlarut secara aktif","Sel-sel kanker yang dibiakkan dalam 
 A. membelah dalam jumlah tidak terbatas
 B. tidak menunjukkan inhibisi kontak
 C. memerlukan permukaan perlekatan agar dapat tumbuh
-D. berproliferasi dengan kerapatan sel yang sama",,
+D. berproliferasi dengan kerapatan sel yang sama",0,
 p0149,"Gerhana bulan hanya dapat terjadi pada fase bulan
 A. purnama
 B. kuartal terakhir
@@ -691,7 +691,7 @@ D. bulan baru","Di samping kondisi yang diperlukan untuk setiap gerhana matahari
 A. Bumi harus sepenuhnya terletak di dalam penumbra Bulan.
 B. Penumbra Bulan harus menyentuh area tempat Anda berada.
 C. Bumi harus berada di dekat aphelion di orbit Mataharinya.
-D. Umbra Bulan harus menyentuh area tempat Anda berada.",,
+D. Umbra Bulan harus menyentuh area tempat Anda berada.",1,
 p0029,"Resistor 6 Ω dan 3 Ω dirangkai paralel, lalu rangkaian itu diseri dengan resistor 4 Ω. Resistansi ekivalen totalnya adalah
 A. 9 Ω
 B. 13 Ω
@@ -700,7 +700,7 @@ D. 2 Ω","Osilator kristal kuarsa terdiri dari
 A. hanya frekuensi resonansi seri.
 B. hanya frekuensi resonansi paralel.
 C. keduanya (frekuensi seri dan paralel).
-D. bukan frekuensi seri atau paralel.",,
+D. bukan frekuensi seri atau paralel.",0,
 p0008,"Algoritma pengurutan berikut yang bersifat stabil dan memiliki kompleksitas kasus terburuk O(n log n) adalah
 A. Heap sort
 B. Quick sort
@@ -709,7 +709,7 @@ D. Merge sort","Manakah dari algoritma berikut memiliki waktu pengoperasian Θ(n
 A. Bubblesort
 B. Mergesort
 C. Heapsort
-D. Quicksort",,
+D. Quicksort",1,
 p0217,"Simpangan baku sampel dari data 2, 4, 6 adalah
 A. 1,63
 B. 2,67
@@ -718,7 +718,7 @@ D. 4","Manakah dari hal-hal berikut yang menjelaskan mengapa t, bukannya z, haru
 A. Teorema Limit Pusat berlaku untuk proporsi tetapi tidak untuk rerata.
 B. Kita menggunakan z untuk proporsi karena proporsi kurang lebih normal. Rerata tidak demikian.
 C. Kita menggunakan z karena distribusi pengambilan sampel dari proporsi sampel kurang lebih normal, tetapi tidak demikian untuk distribusi pengambilan sampel dari rerata sampel.
-D. Saat menggunakan simpangan baku sampel untuk memperkirakan simpangan baku populasi, ada lebih banyak variabilitas dalam distribusi pengambilan sampel dari statistik.",,
+D. Saat menggunakan simpangan baku sampel untuk memperkirakan simpangan baku populasi, ada lebih banyak variabilitas dalam distribusi pengambilan sampel dari statistik.",1,Sama-sama konsep statistik tentang simpangan baku dan pemilihan prosedur inferensi.
 p0103,"Sebanyak 4 gram NaOH (Mr = 40) dilarutkan dalam air hingga volume larutan 500 mL. Molaritas larutan adalah
 A. 0,2 M
 B. 0,008 M
@@ -727,7 +727,7 @@ D. 2 M","Suatu penyangga dibuat dari konsentrasi seimbang asam lemah dan basa ko
 A. Dampak kecil.
 B. Secara signifikan meningkatkan pH.
 C. Secara signifikan menurunkan pH.
-D. Mengubah pH secara asimtotik menjadi pKa asam.",,
+D. Mengubah pH secara asimtotik menjadi pKa asam.",0,
 p0177,"René Descartes sampai pada pernyataan ""cogito ergo sum"" melalui metode
 A. fenomenologi
 B. keraguan metodis
@@ -736,7 +736,7 @@ D. induksi empiris","Determinisme lunak mensyaratkan bahwa _____.
 A. kita bebas memilih keinginan kita
 B. tidak ada batasan pada perilaku manusia
 C. tesis determinisme adalah salah
-D. tesis determinisme benar",,
+D. tesis determinisme benar",0,
 p0219,"Simpangan baku sampel dari data 2, 4, 6 adalah
 A. 1,63
 B. 2,67
@@ -749,7 +749,7 @@ III: {100}
 A. AKU AKU AKU
 B. II, III
 C. AKU AKU AKU AKU
-D. AKU AKU AKU, II",,
+D. AKU AKU AKU, II",1,
 p0212,"Peneliti membagi mahasiswa menurut fakultas, lalu mengambil sampel acak secara proporsional dari tiap fakultas. Teknik ini disebut
 A. systematic sampling
 B. cluster sampling
@@ -758,7 +758,7 @@ D. convenience sampling","Seorang peneliti yang berencana melakukan survei terha
 A. Ini merupakan sampel acak sederhana yang diperoleh dengan cara yang lebih mudah dan murah dibandingkan prosedur yang melibatkan pengambilan sampel dari seluruh populasi kepala sekolah.
 B. Ini merupakan sampel cluster di mana populasi dibagi menjadi kelompok-kelompok heterogen yang disebut klaster.
 C. Ini merupakan contoh pengambilan sampel sistematis, yang memberikan sampel wajar selama urutan awal daftar tidak berkaitan dengan variabel yang dipertimbangkan.
-D. Ini merupakan sampel bertingkat, yang mungkin memberikan informasi komparatif yang tidak dapat diberikan sampel acak sederhana.",,
+D. Ini merupakan sampel bertingkat, yang mungkin memberikan informasi komparatif yang tidak dapat diberikan sampel acak sederhana.",1,Sama-sama membahas rancangan dan teknik pengambilan sampel.
 p0039,"Model regresi memiliki R² = 0,64. Artinya
 A. 64% variasi variabel dependen dijelaskan oleh variabel independen dalam model
 B. koefisien korelasi antara X dan Y adalah 0,64
@@ -767,7 +767,7 @@ D. model benar pada 64% observasi","Termasuk nilai tertunda yang relevan pada va
 A. Estimasi koefisien yang bias tetapi konsisten
 B. Estimasi koefisien yang bias dan tidak konsisten
 C. Estimasi koefisien yang tidak bias tetapi tidak konsisten
-D. Estimasi koefisien yang tidak bias dan konsisten tetapi tidak efisien.",,
+D. Estimasi koefisien yang tidak bias dan konsisten tetapi tidak efisien.",0,
 p0210,"Pengemudi memasang sabuk pengaman agar bunyi alarm di dasbor berhenti, sehingga perilaku memakai sabuk makin sering. Proses ini merupakan contoh
 A. hukuman positif
 B. penguatan positif
@@ -776,7 +776,7 @@ D. penguatan negatif","Karena Jake, andalan tim, terlambat berlatih bola basket,
 A. hukuman positif.
 B. penguatan negatif.
 C. pemodelan.
-D. omission training.",,
+D. omission training.",1,
 p0001,"Tersedia koin bernilai 1, 3, dan 4 dalam jumlah tak terbatas. Algoritma greedy (selalu ambil koin terbesar) membutuhkan 3 koin untuk membentuk nilai 6. Jumlah koin minimum yang diperoleh dengan pemrograman dinamis untuk nilai 6 adalah
 A. 1
 B. 4
@@ -785,7 +785,7 @@ D. 2","Misalnya k >= 2. Misalnya L adalah himpunan string dalam {0, 1}^* sehingg
 A. k + 2
 B. 2k
 C. k log k
-D. k^2",,
+D. k^2",0,
 p0125,"Sebuah merek mi instan beriklan besar-besaran di televisi dan media sosial agar konsumen mencarinya di warung, sehingga warung terdorong menyediakan produk itu. Strategi ini disebut
 A. personal selling
 B. push strategy
@@ -794,7 +794,7 @@ D. pull strategy","Perkembangan media sosial telah memungkinkan individu untuk b
 A. Siaran.
 B. Konten buatan pengguna.
 C. Pemasaran viral.
-D. Pemasaran jarak jauh.",,
+D. Pemasaran jarak jauh.",0,
 p0014,"Inhibitor kompetitif menurunkan laju reaksi enzim dengan cara
 A. merusak struktur primer enzim secara permanen
 B. bersaing dengan substrat untuk menempati sisi aktif, sehingga pengaruhnya dapat dikurangi dengan menambah konsentrasi substrat
@@ -803,7 +803,7 @@ D. berikatan di sisi alosterik sehingga pengaruhnya tidak dapat diatasi dengan s
 A. Hampir semua molekul enzim berinteraksi dengan molekul asetaldehida.
 B. Energi aktivasi reaksi mengalami penurunan.
 C. Perubahan energi bebas pada reaksi mengalami penurunan.
-D. Enzim tidak lagi spesifik untuk asetaldehida.",,
+D. Enzim tidak lagi spesifik untuk asetaldehida.",1,Sama-sama membahas enzim dan pengaruhnya terhadap laju reaksi.
 p0120,"Kontraposisi dari pernyataan ""Jika hujan turun, maka jalan basah"" adalah
 A. Hujan turun dan jalan tidak basah
 B. Jika hujan tidak turun, maka jalan tidak basah
@@ -812,7 +812,7 @@ D. Jika jalan tidak basah, maka hujan tidak turun","Dua buah penghantar panjang 
 A. 100N.
 B. 0,1 N.
 C. 1 N.
-D. 0,01 N.",,
+D. 0,01 N.",0,
 p0190,"Seorang manajer mewakili perusahaan dalam perundingan kontrak dengan serikat pekerja. Menurut Mintzberg, peran ini termasuk kelompok peran
 A. teknis
 B. pengambilan keputusan (decisional)
@@ -821,7 +821,7 @@ D. informasional","Menurut Belbin (1981) seseorang yang ekstrovert dan antusias 
 A. Koordinator
 B. Pembentuk
 C. Penyelidik sumber daya
-D. Pelaksana",,
+D. Pelaksana",0,"Keduanya membahas peran dalam kelompok/organisasi, tetapi menggunakan kerangka teori yang berbeda."
 p0060,"Gaya mendatar 10 N bekerja pada balok 2 kg di atas lantai licin. Percepatan balok adalah
 A. 5 m/s²
 B. 12 m/s²
@@ -830,7 +830,7 @@ D. 20 m/s²","Sekantong pasir memiliki massa 5 kg dan berat 50 N di Bumi. Berapa
 A. Massa 5 kg berat 100 N
 B. Massa 5 kg berat 50 N
 C. Massa 5 kg berat 25 N
-D. Massa 10 kg berat 100 N",,
+D. Massa 10 kg berat 100 N",1,
 p0215,"Peneliti membagi mahasiswa menurut fakultas, lalu mengambil sampel acak secara proporsional dari tiap fakultas. Teknik ini disebut
 A. systematic sampling
 B. cluster sampling
@@ -839,7 +839,7 @@ D. convenience sampling","Mahasiswa pascasarjana merancang dan melakukan proyek 
 A. mahasiswa tersebut sebaiknya dicantumkan sebagai penulis pertama.
 B. terserah pada mahasiswa tersebut untuk menentukan kredit kepenulisan.
 C. terserah pada penasihat tersebut untuk menentukan kredit kepenulisan.
-D. mahasiswa tersebut harus mengajukan pengaduan terhadap penasihat kepada Komite Etik.",,
+D. mahasiswa tersebut harus mengajukan pengaduan terhadap penasihat kepada Komite Etik.",1,
 p0074,"Sengketa Pulau Sipadan dan Ligitan antara Indonesia dan Malaysia diputus ICJ pada 2002. Dasar kewenangan ICJ untuk mengadili sengketa tersebut adalah
 A. keanggotaan otomatis di ASEAN
 B. persetujuan kedua negara melalui perjanjian khusus (special agreement)
@@ -848,7 +848,7 @@ D. permintaan sepihak dari Malaysia tanpa persetujuan Indonesia","Siapa yang ber
 A. Hanya organ utama PBB yang dapat meminta pendapat penasihat (Dewan Keamanan, Majelis Umum, ECOSOC, Dewan Perwalian, Sekretariat)
 B. Seluruh organisasi internasional dapat meminta pendapat penasihat
 C. Majelis Umum dan Dewan Keamanan dapat meminta pendapat penasihat terhadap pertanyaan hukum, serta ‘organ Perserikatan Bangsa-Bangsa lainnya dan badan-badan khusus, yang dapat setiap saat diberikan wewenang oleh Majelis Umum, juga dapat meminta pendapat penasihat Pengadilan terhadap pertanyaan hukum yang timbul dalam ruang lingkup kegiatan mereka’
-D. Organ utama PBB dapat meminta pendapat penasihat serta Negara Bagian yang telah disahkan oleh Majelis Umum",,
+D. Organ utama PBB dapat meminta pendapat penasihat serta Negara Bagian yang telah disahkan oleh Majelis Umum",0,
 p0226,"Orde elemen 8 dalam grup Z₁₂ terhadap penjumlahan modulo 12 adalah
 A. 4
 B. 8
@@ -857,7 +857,7 @@ D. 12","Unsur (4, 2) dari Z_12 x Z_8 mempunyai orde
 A. 4
 B. 8
 C. 12
-D. 6",,
+D. 6",0,
 p0199,"Seorang pedagang memilih lokasi berjualan setelah menghitung jumlah pengunjung dan biaya sewa untuk memaksimalkan keuntungan. Menurut Max Weber, ini termasuk tindakan
 A. rasional instrumental
 B. tradisional
@@ -866,7 +866,7 @@ D. rasional nilai","Perusahaan dengan struktur pasar berikut memaksimalkan keunt
 A. Hanya I
 B. I dan II saja
 C. I dan III saja
-D. I, II, III dan IV",,
+D. I, II, III dan IV",1,
 p0137,"Hasil confusion matrix sebuah classifier: TP = 40, FP = 10, FN = 20, TN = 30. Nilai precision classifier tersebut adalah
 A. 0,67
 B. 0,73
@@ -875,7 +875,7 @@ D. 0,70","Variabel acak X didistribusikan secara normal, dengan rerata 25 dan si
 A. 25,00 – 22,30 = 2,70
 B. 27,70 – 22,30 = 5,40
 C. 27,70 ÷ 22,30 = 1,24
-D. 2,00(4,00) = 8,00",,
+D. 2,00(4,00) = 8,00",0,
 p0189,"Seorang manajer mewakili perusahaan dalam perundingan kontrak dengan serikat pekerja. Menurut Mintzberg, peran ini termasuk kelompok peran
 A. teknis
 B. pengambilan keputusan (decisional)
@@ -884,7 +884,7 @@ D. informasional","Manakah yang tidak menjadi bagian dari aliran utama yang diid
 A. Ekspektasi
 B. Peluang pilihan
 C. Masalah
-D. Solusi",,
+D. Solusi",0,"Keduanya berkaitan dengan pengambilan keputusan manajerial, tetapi kerangka konsepnya berbeda."
 p0093,"Program jahat yang dapat menggandakan dan menyebarkan dirinya sendiri melalui jaringan tanpa perlu menempel pada berkas lain maupun interaksi pengguna disebut
 A. logic bomb
 B. trojan horse
@@ -893,7 +893,7 @@ D. worm","_________________ mungkin merupakan bagian tersembunyi dari suatu prog
 A. crypter
 B. virus
 C. backdoor
-D. key-logger",,
+D. key-logger",0,
 p0136,"Hasil confusion matrix sebuah classifier: TP = 40, FP = 10, FN = 20, TN = 30. Nilai precision classifier tersebut adalah
 A. 0,67
 B. 0,73
@@ -902,7 +902,7 @@ D. 0,70","Apa modus dari kumpulan skor berikut? 70, 70, 80, 80, 60, 60, 50, 90, 
 A. 74
 B. 75
 C. 90
-D. 40",,
+D. 40",0,
 p0221,"Orde terkecil dari grup yang tidak abelian adalah
 A. 4
 B. 5
@@ -911,7 +911,7 @@ D. 6","Jika (G, .) adalah suatu grup sehingga (ab)^-1 = a^-1b^-1, untuk semua a,
 A. semi grup komutatif
 B. grup abelian
 C. grup non-abelian
-D. Bukan keduanya",,
+D. Bukan keduanya",0,
 p0163,"Biaya tetap sebuah usaha Rp100 ribu dan biaya variabel Rp10 ribu per unit. Pada produksi 20 unit, biaya rata-rata total (ATC) adalah
 A. Rp10 ribu
 B. Rp15 ribu
@@ -920,7 +920,7 @@ D. Rp5 ribu","Manakah dari pernyataan berikut yang tidak benar tentang skala eko
 A. Skala ekonomi dikaitkan dengan peningkatan output produksi.
 B. Skala ekonomi dikaitkan dengan kenaikan atau peningkatan porsi kurva biaya total rata-rata (ATC).
 C. Skala ekonomi dikaitkan dengan menurun atau mengecilnya bagian kurva ATC.
-D. Skala ekonomi menghasilkan penurunan biaya rata-rata per unit.",,
+D. Skala ekonomi menghasilkan penurunan biaya rata-rata per unit.",1,
 p0241,"Perspektif yang menekankan bahwa individu bertindak berdasarkan makna yang muncul dari interaksi sosial, dengan tokoh George Herbert Mead dan Herbert Blumer, adalah
 A. fungsionalisme struktural
 B. interaksionisme simbolik
@@ -929,7 +929,7 @@ D. teori konflik","Manakah dari perspektif sosiologi berikut yang memandang masy
 A. Fungsionalisme
 B. Teori konflik
 C. Interaksionisme simbolik
-D. Teori peran",,
+D. Teori peran",1,
 p0129,"Produsen pakaian olahraga membagi pasar berdasarkan gaya hidup aktif, minat petualangan, dan nilai kesehatan konsumen. Dasar segmentasi ini adalah
 A. psikografis
 B. perilaku penggunaan
@@ -938,7 +938,7 @@ D. geografis","Agar efektif, proses segmentasi pasar harus memenuhi persyaratan 
 A. Perusahaan harus menghindari pemfokusan pada non-variabel, misalnya profitabilitas dan volume.
 B. Segmen pasar harus memiliki daya dan ukuran pembelian yang dapat diukur.
 C. Perusahaan harus memperluas kemampuannya melampaui kapabilitas pemasarannya untuk menangkap pasar yang semakin tumbuh.
-D. Segmen pasar harus mencerminkan perubahan sikap dan gaya hidup masyarakat.",,
+D. Segmen pasar harus mencerminkan perubahan sikap dan gaya hidup masyarakat.",0,
 p0138,"Hasil confusion matrix sebuah classifier: TP = 40, FP = 10, FN = 20, TN = 30. Nilai precision classifier tersebut adalah
 A. 0,67
 B. 0,73
@@ -947,7 +947,7 @@ D. 0,70","Perhatikan dua himpunan X = {10, 30, 45, 50, 55, 70, 90} dan Y = {10, 
 A. Himpunan tersebut memiliki median yang identik.
 B. Himpunan tersebut memiliki rata-rata yang identik.
 C. Himpunan tersebut memiliki jangkauan yang identik.
-D. Tidak ada jawaban yang benar.",,
+D. Tidak ada jawaban yang benar.",1,
 p0160,"PDB nominal sebuah negara Rp1.200 triliun, sedangkan PDB riil Rp1.000 triliun. Deflator PDB adalah
 A. 83,3
 B. 120
@@ -956,7 +956,7 @@ D. 20","Kenaikan harga forklift yang diimpor ke Amerika Serikat dari Belgia akan
 A. meningkatkan indeks harga konsumen dan deflator PDB.
 B. meningkatkan indeks harga konsumen tetapi tidak meningkatkan deflator PDB.
 C. meningkatkan deflator PDB tetapi tidak meningkatkan indeks harga konsumen.
-D. tidak berpengaruh pada indeks harga konsumen atau deflator PDB.",,
+D. tidak berpengaruh pada indeks harga konsumen atau deflator PDB.",0,
 p0040,"Model regresi memiliki R² = 0,64. Artinya
 A. 64% variasi variabel dependen dijelaskan oleh variabel independen dalam model
 B. koefisien korelasi antara X dan Y adalah 0,64
@@ -965,7 +965,7 @@ D. model benar pada 64% observasi","Manakah dari berikut ini yang merupakan resp
 A. Menggunakan bentuk fungsional logaritmik daripada bentuk linear
 B. Menambahkan lag variabel di sisi kanan model regresi
 C. Memperkirakan model dalam bentuk pembedaan pertama
-D. Menghaous semua outlier besar dari data.",,
+D. Menghaous semua outlier besar dari data.",0,
 p0055,"Benda diletakkan 15 cm di depan lensa cembung berjarak fokus 10 cm. Jarak bayangan dari lensa adalah
 A. 5 cm
 B. 25 cm
@@ -977,7 +977,7 @@ di mana r adalah radius dan h adalah tinggi kerucut.
 A. −48/π cm/mnt
 B. −4/(3π) cm/mnt
 C. −8/(3π) cm/mnt
-D. −16/(3π) cm/mnt",,
+D. −16/(3π) cm/mnt",1,
 p0128,"Produsen pakaian olahraga membagi pasar berdasarkan gaya hidup aktif, minat petualangan, dan nilai kesehatan konsumen. Dasar segmentasi ini adalah
 A. psikografis
 B. perilaku penggunaan
@@ -986,7 +986,7 @@ D. geografis","Siklus kehidupan keluarga:
 A. Merupakan cara untuk menerapkan segmentasi psikografis.
 B. Merupakan proses pembentukan dan pembubaran keluarga.
 C. Memberikan gambaran mengenai hubungan antara usia, pekerjaan, pendapatan, dan tempat tinggal.
-D. Terdiri dari 11 tahap pertumbuhan pribadi dari bayi hingga pensiun.",,
+D. Terdiri dari 11 tahap pertumbuhan pribadi dari bayi hingga pensiun.",0,
 p0135,"Pada regresi logistik, jika nilai w·x + b untuk suatu sampel sama dengan 0, probabilitas sampel tersebut masuk kelas positif adalah
 A. 0
 B. 0,5
@@ -995,7 +995,7 @@ D. 1","Pernyataan mana yang salah tentang sampel acak sederhana?
 A. Sampel harus berukuran besar secara wajar agar dianggap sebagai sampel acak sederhana.
 B. Inspeksi sampel tidak memberikan indikasi apakah hal tersebut merupakan sampel acak sederhana atau bukan.
 C. Atribut sampel acak sederhana dapat sangat berbeda dari atribut populasi.
-D. Setiap elemen populasi memiliki peluang yang sama untuk dipilih.",,
+D. Setiap elemen populasi memiliki peluang yang sama untuk dipilih.",0,
 p0201,"Kasus Phineas Gage menunjukkan perubahan kepribadian dan kontrol diri setelah cedera otak. Bagian otak yang terutama rusak adalah
 A. batang otak
 B. serebelum
@@ -1004,7 +1004,7 @@ D. lobus frontal","Studi kasus cedera otak Phineas Gage penting karena alasan be
 A. Kecelakaan Gage adalah salah satu kecelakaan pertama yang diobati dengan obat yang mengubah neurotransmiter di otak.
 B. Ini merupakan salah satu contoh pertama yang terdokumentasi dengan baik mengenai area otak tertentu yang dikaitkan dengan serangkaian perubahan fisik dan emosional.
 C. Kecelakaan ini memberi psikiater kesempatan pertama untuk merawat pasien yang mengalami kerusakan otak dengan teknik psikoterapi.
-D. Pemindaian CAT digunakan untuk pertama kalinya dalam kasus Phineas Gage untuk mendokumentasikan tingkat cedera otak.",,
+D. Pemindaian CAT digunakan untuk pertama kalinya dalam kasus Phineas Gage untuk mendokumentasikan tingkat cedera otak.",1,
 p0045,"Menurut prinsip perbedaan (difference principle) John Rawls, ketimpangan sosial-ekonomi dapat dibenarkan jika
 A. memberi manfaat terbesar bagi pihak yang paling kurang beruntung
 B. dihasilkan melalui pasar bebas
@@ -1013,7 +1013,7 @@ D. meningkatkan total laba perusahaan","Apa istilah untuk proses yang memungkink
 A. Rencana sosial
 B. Strategi sosial
 C. Audit sosial
-D. Akun sosial",,
+D. Akun sosial",0,
 p0207,"Pengemudi memasang sabuk pengaman agar bunyi alarm di dasbor berhenti, sehingga perilaku memakai sabuk makin sering. Proses ini merupakan contoh
 A. hukuman positif
 B. penguatan positif
@@ -1022,7 +1022,7 @@ D. penguatan negatif","Ketidakberdayaan yang dipelajari adalah contoh dari kekua
 A. ekspektasi
 B. penguatan positif
 C. penguatan negatif
-D. Pengondisian klasik",,
+D. Pengondisian klasik",0,"Sama-sama topik psikologi perilaku, tetapi learned helplessness bukan konsep penguatan negatif."
 p0225,"Orde terkecil dari grup yang tidak abelian adalah
 A. 4
 B. 5
@@ -1031,7 +1031,7 @@ D. 6","Pernyataan 1 | Jika suatu grup mempunyai unsur dengan orde 15, grup terse
 A. Benar, Benar
 B. Salah, Salah
 C. Benar, Salah
-D. Salah, Benar",,
+D. Salah, Benar",0,
 p0059,"Gaya mendatar 10 N bekerja pada balok 2 kg di atas lantai licin. Percepatan balok adalah
 A. 5 m/s²
 B. 12 m/s²
@@ -1040,7 +1040,7 @@ D. 20 m/s²","Sebuah tiang titik memiliki gaya sebesar 4π x 10^-4 weber. Besar 
 A. 15 N.
 B. 20 N.
 C. 7,5N.
-D. 3,75N.",,
+D. 3,75N.",0,
 p0025,"Tegangan sinusoidal jala-jala PLN memiliki nilai puncak sekitar 311 V. Nilai rms tegangan tersebut kira-kira
 A. 311 V
 B. 220 V
@@ -1049,7 +1049,7 @@ D. 155 V","Besaran analog listrik untuk elemen pegas (K) dalam analogi gaya-tega
 A. L
 B. R
 C. 1/C
-D. C",,
+D. C",0,
 p0114,"Banyaknya baris pada tabel kebenaran untuk formula yang memuat 4 variabel proposisional berbeda adalah
 A. 4
 B. 32
@@ -1058,7 +1058,7 @@ D. 16","Pada interl 8085, nama dari register 16 bit adalah
 A. pointer stack.
 B. penghitung program.
 C. keduanya (A dan B).
-D. tidak ada jawaban yang benar.",,
+D. tidak ada jawaban yang benar.",1,
 p0062,"Menurut Situational Crisis Communication Theory (Coombs), untuk krisis yang terjadi karena kelalaian organisasi yang sebenarnya dapat dicegah, strategi respons yang dianjurkan adalah
 A. deny, misalnya menyerang penuduh
 B. diam sepenuhnya
@@ -1067,7 +1067,7 @@ D. rebuild, misalnya permintaan maaf dan kompensasi","Misalnya A adalah himpunan
 A. n^m
 B. n!/(n - m)!
 C. n!
-D. n!/(m!(n - m)!)",,
+D. n!/(m!(n - m)!)",0,"Keduanya topik matematika diskrit, tetapi teori himpunan dan kontraposisi berbeda konsep."
 p0104,"Sebanyak 4 gram NaOH (Mr = 40) dilarutkan dalam air hingga volume larutan 500 mL. Molaritas larutan adalah
 A. 0,2 M
 B. 0,008 M
@@ -1076,7 +1076,7 @@ D. 2 M","Waktu korelasi rotasi benda bulat beradius r yang direndam dalam cairan
 A. 420 ns
 B. 42 ns
 C. 4.2 ns
-D. 420 ps",,
+D. 420 ps",0,
 p0170,"Harga sebuah barang naik 10% dan jumlah yang diminta turun 5%. Permintaan barang tersebut bersifat
 A. elastis dengan koefisien 2
 B. inelastis dengan koefisien 0,5
@@ -1085,7 +1085,7 @@ D. elastis uniter","Jika harga layanan ponsel dari perusahaan A naik sebesar 5 p
 A. permintaan untuk perusahaan B bersifat elastis terhadap harga.
 B. persediaan untuk perusahaan B bersifat elastis terhadap harga.
 C. perusahaan A dan B adalah substitusi karena elastisitas lintas harga lebih besar dari nol.
-D. perusahaan A dan B adalah komplementer karena elastisitas lintas harga lebih kecil dari nol.",,
+D. perusahaan A dan B adalah komplementer karena elastisitas lintas harga lebih kecil dari nol.",1,
 p0110,"Unsur natrium (Z = 11) dalam sistem periodik terletak pada
 A. periode 3, golongan IA
 B. periode 1, golongan VIIIA
@@ -1094,7 +1094,7 @@ D. periode 3, golongan IIA","Celah Kirkwood diamati di sabuk asteroid utama term
 A. asteroid akan berkitar dengan periode setengah dari periode Jupiter
 B. asteroid akan berkitar dengan periode dua kali dari Jupiter
 C. asteroid akan berkitar dengan periode dua kali dari Mars
-D. A dan B",,
+D. A dan B",0,
 p0202,"Kasus Phineas Gage menunjukkan perubahan kepribadian dan kontrol diri setelah cedera otak. Bagian otak yang terutama rusak adalah
 A. batang otak
 B. serebelum
@@ -1103,7 +1103,7 @@ D. lobus frontal","Manakah dari berikut ini yang melengkapi analogi di bawah ini
 A. lobus parietal bagi lobus temporal.”
 B. lobus oksipital bagi lobus parietal.”
 C. lobus frontal bagi lobus oksipital.”
-D. lobus oksipital bagi lobus temporal.”",,
+D. lobus oksipital bagi lobus temporal.”",0,
 p0231,"Penambahan salt acak pada setiap kata sandi sebelum di-hash bertujuan utama untuk
 A. mempercepat proses verifikasi login
 B. menggagalkan serangan rainbow table dan membuat hash kata sandi yang sama menjadi berbeda
@@ -1112,7 +1112,7 @@ D. memungkinkan kata sandi didekripsi kembali oleh admin","Digest yang dibuat ol
 A. Modication detection code (MDC)
 B. Ubah koneksi autentikasi
 C. Kontrol autentikasi pesan
-D. Cipher autentikasi pesan",,
+D. Cipher autentikasi pesan",1,
 p0012,"Inhibitor kompetitif menurunkan laju reaksi enzim dengan cara
 A. merusak struktur primer enzim secara permanen
 B. bersaing dengan substrat untuk menempati sisi aktif, sehingga pengaruhnya dapat dikurangi dengan menambah konsentrasi substrat
@@ -1121,7 +1121,7 @@ D. berikatan di sisi alosterik sehingga pengaruhnya tidak dapat diatasi dengan s
 A. pembentukan tautan kovalen yang ireversibel dengan enzim secara efektif mencegah disosiasi enzim darinya
 B. memodifikasi secara ireversibel sejumlah residu asam amino yang membantu pembentukan tempat aktif pada enzim
 C. berkompetisi dengan molekul substrat untuk enzim yang sama tetapi dengan tempat pengikatan yang berbeda dibandingkan tempat pengikatan substrat
-D. menurunkan secara reversibel jumlah molekul enzim yang tersedia untuk mengikat substrat",,
+D. menurunkan secara reversibel jumlah molekul enzim yang tersedia untuk mengikat substrat",1,
 p0196,"Seorang pedagang memilih lokasi berjualan setelah menghitung jumlah pengunjung dan biaya sewa untuk memaksimalkan keuntungan. Menurut Max Weber, ini termasuk tindakan
 A. rasional instrumental
 B. tradisional
@@ -1130,7 +1130,7 @@ D. rasional nilai","Penulis mana yang paling diasosiasikan dengan struktur birok
 A. Henry Fayol
 B. Max Weber
 C. Adam Smith
-D. Mary Parker Follett",,
+D. Mary Parker Follett",0,
 p0106,"Unsur natrium (Z = 11) dalam sistem periodik terletak pada
 A. periode 3, golongan IA
 B. periode 1, golongan VIIIA
@@ -1139,7 +1139,7 @@ D. periode 3, golongan IIA","Manakah dari organisme berikut ini yang termasuk da
 A. Paus
 B. Teritip
 C. Sianobakteri
-D. Protista",,
+D. Protista",0,
 p0249,"Pelanggan sebuah kedai kopi rata-rata berbelanja Rp200.000 per bulan dengan margin 25% dan bertahan selama 3 tahun. Tanpa memperhitungkan diskonto, nilai seumur hidup pelanggan (CLV) adalah
 A. Rp600.000
 B. Rp150.000
@@ -1148,7 +1148,7 @@ D. Rp7.200.000","Jumlah pelanggan yang dilayani per hari oleh sebuah department 
 A. (3.034, 3.466)
 B. (2.930, 3.570)
 C. (2.610, 3.890)
-D. (2.450, 4.050)",,
+D. (2.450, 4.050)",1,
 p0054,"Benda diletakkan 15 cm di depan lensa cembung berjarak fokus 10 cm. Jarak bayangan dari lensa adalah
 A. 5 cm
 B. 25 cm
@@ -1157,7 +1157,7 @@ D. 6 cm","Sebuah tiang titik memiliki gaya sebesar 4π x 10^-4 weber. Besar gaya
 A. 15 N.
 B. 20 N.
 C. 7,5N.
-D. 3,75N.",,
+D. 3,75N.",0,
 p0089,"Turunan dari f(x) = x² sin x adalah
 A. x² cos x
 B. 2x sin x − x² cos x
@@ -1166,7 +1166,7 @@ D. 2x cos x","Ada berapa akar riil yang dimiliki polinomial 2x^5 + 8x - 7?
 A. Tidak ada
 B. Satu
 C. Dua
-D. Tiga",,
+D. Tiga",0,
 p0151,"Rasio cadangan wajib perbankan 10%. Jika ada setoran baru Rp100 miliar dan bank meminjamkan seluruh kelebihan cadangannya, jumlah maksimum uang giral yang dapat tercipta adalah
 A. Rp100 miliar
 B. Rp10 miliar
@@ -1175,7 +1175,7 @@ D. Rp1.000 miliar","Jika PDB Riil = $200 miliar dan indeks harga = 200, maka PDB
 A. $4 miliar
 B. $400 miliar
 C. $200 miliar
-D. $2 miliar",,
+D. $2 miliar",1,
 p0193,"Masuknya unsur musik Barat ke dalam musik dangdut tanpa menghilangkan ciri khas dangdut itu sendiri merupakan contoh
 A. amalgamasi
 B. asimilasi
@@ -1184,7 +1184,7 @@ D. segregasi","Menaikkan volume pada pemutar musik akan mengubah aspek suara yan
 A. amplitudo gelombang
 B. frekuensi gelombang
 C. tinggi nada
-D. transduksi nada",,
+D. transduksi nada",0,
 p0033,"Menurut teorema Gauss–Markov, jika asumsi klasik terpenuhi maka estimator OLS bersifat
 A. selalu berdistribusi seragam
 B. konsisten hanya pada sampel kecil
@@ -1193,7 +1193,7 @@ D. bias tetapi efisien","Jika estimator disebut memiliki varians minimum, manaka
 A. Probabilitas bahwa estimasi sangat jauh dari nilainya yang benar diminimalkan
 B. Estimator efisien
 C. Estimator tersebut akan disebut “terbaik”
-D. Estimator tersebut akan selalu tidak bias",,
+D. Estimator tersebut akan selalu tidak bias",0,
 p0186,"Seorang manajer mewakili perusahaan dalam perundingan kontrak dengan serikat pekerja. Menurut Mintzberg, peran ini termasuk kelompok peran
 A. teknis
 B. pengambilan keputusan (decisional)
@@ -1202,7 +1202,7 @@ D. informasional","Oonomi pekerja dalam pengambilan keputusan merupakan contoh d
 A. kebebasan pekerja
 B. Negosiasi pekerja yang lebih luas
 C. Pemberdayaan pekerja
-D. Peningkatan daya pekerja",,
+D. Peningkatan daya pekerja",0,
 p0071,"Sengketa Pulau Sipadan dan Ligitan antara Indonesia dan Malaysia diputus ICJ pada 2002. Dasar kewenangan ICJ untuk mengadili sengketa tersebut adalah
 A. keanggotaan otomatis di ASEAN
 B. persetujuan kedua negara melalui perjanjian khusus (special agreement)
@@ -1211,7 +1211,7 @@ D. permintaan sepihak dari Malaysia tanpa persetujuan Indonesia","Apa yang dimak
 A. Norma hukum internasional yang ditaati, tidak diperbolehkan penghinaan dan tidak akan pernah dapat diubah bahkan dengan persetujuan Negara Bagian
 B. Aturan hukum internasional yang ditetapkan dalam perjanjian multilateral dengan partisipasi luas
 C. Keputusan Dewan Keamanan PBB
-D. Aturan hukum internasional yang menjadi dasar keputusan ICJ",,
+D. Aturan hukum internasional yang menjadi dasar keputusan ICJ",0,
 p0220,"Simpangan baku sampel dari data 2, 4, 6 adalah
 A. 1,63
 B. 2,67
@@ -1220,7 +1220,7 @@ D. 4","Estimasi interval kepercayaan ditentukan dari belanja bahan makanan bulan
 A. II saja
 B. I dan II
 C. I dan III
-D. II dan III",,
+D. II dan III",0,
 p0115,"Banyaknya baris pada tabel kebenaran untuk formula yang memuat 4 variabel proposisional berbeda adalah
 A. 4
 B. 32
@@ -1229,7 +1229,7 @@ D. 16","Manakah dari berikut ini yang merupakan transduser pergeseran variabel?
 A. takometer
 B. potensiometer
 C. sinkronoskop
-D. tidak ada jawaban yang benar",,
+D. tidak ada jawaban yang benar",0,
 p0053,"Benda diletakkan 15 cm di depan lensa cembung berjarak fokus 10 cm. Jarak bayangan dari lensa adalah
 A. 5 cm
 B. 25 cm
@@ -1238,7 +1238,7 @@ D. 6 cm","Energi yang tersimpan dalam medan magnet dalam sebuah solenoid yang pa
 A. 0,015 joule.
 B. 0,15 joule.
 C. 0,015 joule.
-D. 1,15 joule.",,
+D. 1,15 joule.",0,
 p0139,"Hasil confusion matrix sebuah classifier: TP = 40, FP = 10, FN = 20, TN = 30. Nilai precision classifier tersebut adalah
 A. 0,67
 B. 0,73
@@ -1247,7 +1247,7 @@ D. 0,70","Jika $1.000 disimpan ke dalam rekening giro dan kelebihan cadangan men
 A. 70%.
 B. 30%.
 C. 40%.
-D. 90%.",,
+D. 90%.",0,
 p0007,"Algoritma pengurutan berikut yang bersifat stabil dan memiliki kompleksitas kasus terburuk O(n log n) adalah
 A. Heap sort
 B. Quick sort
@@ -1256,7 +1256,7 @@ D. Merge sort","Dari algoritma pengurutan berikut, manakah yang memiliki waktu p
 A. Pengurutan penyisipan (Insertion sort)
 B. Quicksort
 C. Pengurutan penggabungan (Merge sort)
-D. Pengurutan seleksi (Selection sort)",,
+D. Pengurutan seleksi (Selection sort)",1,
 p0192,"Masuknya unsur musik Barat ke dalam musik dangdut tanpa menghilangkan ciri khas dangdut itu sendiri merupakan contoh
 A. amalgamasi
 B. asimilasi
@@ -1265,7 +1265,7 @@ D. segregasi","Di dalam keluarga imigran, konflik serius antara ibu dan anak rem
 A. remaja yang berjuang untuk menjadi independen
 B. tingkat penyesuaian mereka yang berbeda terhadap lingkungan baru
 C. keterikatan yang merupakan ciri khas keluarga yang telah meninggalkan tanah kelahirannya
-D. psikopatologi yang timbul akibat stres pengalaman imigrasi",,
+D. psikopatologi yang timbul akibat stres pengalaman imigrasi",0,
 p0239,"Determinan matriks A = [[1, 2, 0], [0, 3, 1], [2, 0, 1]] adalah
 A. −1
 B. 3
@@ -1274,7 +1274,7 @@ D. 5","Misalkan A dan B adalah matriks tidak dapat dibalikkan n x n, di mana n >
 A. I saja
 B. II saja
 C. III saja
-D. I, II, dan III",,
+D. I, II, dan III",0,
 p0237,"Determinan matriks A = [[1, 2, 0], [0, 3, 1], [2, 0, 1]] adalah
 A. −1
 B. 3
@@ -1286,7 +1286,7 @@ III. Matriks A memiliki nilai eigen −3 dan 1.
 A. I saja
 B. II saja
 C. III saja
-D. I dan II saja",,
+D. I dan II saja",1,
 p0070,"Model PR yang menggunakan riset untuk memahami publik dan bertujuan mencapai saling pengertian, sehingga organisasi pun bersedia berubah, adalah
 A. two-way asymmetrical
 B. two-way symmetrical
@@ -1295,7 +1295,7 @@ D. press agentry/publicity","Dalam bidang humas manakah yang mungkin melibatkan 
 A. Perusahaan
 B. Hubungan keuangan
 C. Public affair
-D. Bisnis ke bisnis",,
+D. Bisnis ke bisnis",1,"Lobi merupakan salah satu ranah praktik humas, tetapi bukan konsep model PR dua arah."
 p0096,"Algoritma berikut yang termasuk kriptografi kunci publik (asimetris) adalah
 A. 3DES
 B. AES
@@ -1304,7 +1304,7 @@ D. RSA","Enkripsi kunci publik lebih menguntungkan dibandingkan Kriptografi kunc
 A. Cepat
 B. Penyimpanan
 C. Pertukaran kunci
-D. Panjang kunci",,
+D. Panjang kunci",1,
 p0205,"Kasus Phineas Gage menunjukkan perubahan kepribadian dan kontrol diri setelah cedera otak. Bagian otak yang terutama rusak adalah
 A. batang otak
 B. serebelum
@@ -1313,7 +1313,7 @@ D. lobus frontal","Kerusakan pada lobus oksipital otak kemungkinan besar akan me
 A. pendengaran
 B. sentuhan
 C. keseimbangan
-D. penglihatan",,
+D. penglihatan",0,
 p0016,"Sel darah merah dimasukkan ke dalam larutan hipotonik. Yang akan terjadi adalah
 A. sel menggembung dan dapat pecah (lisis) karena air masuk
 B. sel mengkerut karena air keluar
@@ -1322,7 +1322,7 @@ D. sel menyerap zat terlarut secara aktif","Manakah dari pernyataan berikut ini 
 A. Penguapan air dari sel-sel mesofil daun menghasilkan tegangan dalam kolom air.
 B. Air bergerak dari daerah sumber dengan tekanan hidrostatis tinggi ke daerah pengendapan dengan tekanan hidrostatis rendah.
 C. Kohesi molekul-molekul air bertanggung jawab terhadap pembentukan emboli (gelembung udara) di dalam kolom air.
-D. Sel-sel hidup pada xilem menyediakan saluran utama untuk naiknya air.",,
+D. Sel-sel hidup pada xilem menyediakan saluran utama untuk naiknya air.",0,
 p0098,"Algoritma berikut yang termasuk kriptografi kunci publik (asimetris) adalah
 A. 3DES
 B. AES
@@ -1331,7 +1331,7 @@ D. RSA","Tanda tangan digital memerlukan
 A. Sistem kunci pribadi
 B. Sistem kunci bersama
 C. Sistem kunci publik
-D. Semua jawaban benar",,
+D. Semua jawaban benar",0,
 p0246,"Pelanggan sebuah kedai kopi rata-rata berbelanja Rp200.000 per bulan dengan margin 25% dan bertahan selama 3 tahun. Tanpa memperhitungkan diskonto, nilai seumur hidup pelanggan (CLV) adalah
 A. Rp600.000
 B. Rp150.000
@@ -1340,7 +1340,7 @@ D. Rp7.200.000","Taksi di wilayah metropolitan dikendarai rata-rata 75.000 mil p
 A. 0,06
 B. 0,34
 C. 0,66
-D. 0,94",,
+D. 0,94",1,
 p0036,"Model regresi memiliki R² = 0,64. Artinya
 A. 64% variasi variabel dependen dijelaskan oleh variabel independen dalam model
 B. koefisien korelasi antara X dan Y adalah 0,64
@@ -1349,7 +1349,7 @@ D. model benar pada 64% observasi","Manakah dari pernyataan berikut ini yang sal
 A. Tidak ada dalam model untuk memastikan bahwa perkiraan probabilitas berada di antara nol dan satu
 B. Meski probabiltas terpangkas pada nol dan satu, mungkin akan ada banyak observasi di mana probabilitas tepat nol atau tepat satu
 C. Syarat kesalahan akan menjadi heteroskedastik dan biasanya tidak didistribusikan
-D. Model lebih sulit untuk diperkirakan dibandingkan model regresi standar dengan variabel dependen berkelanjutan",,
+D. Model lebih sulit untuk diperkirakan dibandingkan model regresi standar dengan variabel dependen berkelanjutan",0,"R² dan model probabilitas linier sama-sama konsep regresi, tetapi menguji aspek yang berbeda."
 p0133,"Pada regresi logistik, jika nilai w·x + b untuk suatu sampel sama dengan 0, probabilitas sampel tersebut masuk kelas positif adalah
 A. 0
 B. 0,5
@@ -1358,7 +1358,7 @@ D. 1","""Uji hipotesis menghasilkan nilai P 0,20."" Manakah dari berikut ini yan
 A. Probabilitas mendapatkan temuan yang setidaknya sama ekstremnya dengan temuan yang diperoleh secara kebetulan jika hipotesis nihilnya benar adalah 0,20.
 B. Probabilitas mendapatkan temuan yang setidaknya sama ekstremnya dengan temuan yang diperoleh secara kebetulan dari pengambilan sampel acak berulang adalah 0,20.
 C. Probabilitas adalah 0,20 bahwa temuan kita signifikan.
-D. Probabilitas mendapatkan temuan ini adalah 0,20.",,
+D. Probabilitas mendapatkan temuan ini adalah 0,20.",1,
 p0244,"Perspektif yang menekankan bahwa individu bertindak berdasarkan makna yang muncul dari interaksi sosial, dengan tokoh George Herbert Mead dan Herbert Blumer, adalah
 A. fungsionalisme struktural
 B. interaksionisme simbolik
@@ -1367,7 +1367,7 @@ D. teori konflik","Kaum Struktural-Fungsionalis menggambarkan masyarakat sebagai
 A. jaringan interaksi yang kompleks pada tingkat mikro
 B. sumber konflik, kesenjangan, dan keterasingan
 C. struktur hubungan sosial yang tidak stabil
-D. kerangka normatif peran dan institusi",,
+D. kerangka normatif peran dan institusi",1,
 p0227,"Orde elemen 8 dalam grup Z₁₂ terhadap penjumlahan modulo 12 adalah
 A. 4
 B. 8
@@ -1376,7 +1376,7 @@ D. 12","Pernyataan 1 | Setiap elemen dari suatu grup menghasilkan subgrup siklik
 A. Itu benar
 B. Salah, Salah
 C. Benar, Salah
-D. Salah, Benar",,
+D. Salah, Benar",1,
 p0183,"Dalam sebuah perusahaan konsultan, seorang analis melapor kepada kepala departemen keuangan sekaligus kepada manajer proyek. Struktur ini disebut
 A. struktur fungsional murni
 B. struktur sederhana
@@ -1385,7 +1385,7 @@ D. struktur divisional","Bagaimana struktur organisasi yang dicirikan oleh gaya 
 A. Hirarkis
 B. Birokratis
 C. Datar
-D. Fungsional",,
+D. Fungsional",0,
 p0236,"Determinan matriks A = [[1, 2, 0], [0, 3, 1], [2, 0, 1]] adalah
 A. −1
 B. 3
@@ -1397,7 +1397,7 @@ III. Jika A memiliki dua nilai eigen yang berbeda, maka A^2 memiliki dua nilai e
 A. Aku hanya
 B. II hanya
 C. Hanya III
-D. Hanya II dan III",,
+D. Hanya II dan III",1,
 p0023,"Tegangan sinusoidal jala-jala PLN memiliki nilai puncak sekitar 311 V. Nilai rms tegangan tersebut kira-kira
 A. 311 V
 B. 220 V
@@ -1406,7 +1406,7 @@ D. 155 V","Manakah dari berikut ini yang merupakan elemen aktif?
 A. Sumber tegangan
 B. Sumber arus
 C. Keduanya
-D. Tidak ada jawaban yang benar.",,
+D. Tidak ada jawaban yang benar.",0,
 p0067,"Model PR yang menggunakan riset untuk memahami publik dan bertujuan mencapai saling pengertian, sehingga organisasi pun bersedia berubah, adalah
 A. two-way asymmetrical
 B. two-way symmetrical
@@ -1415,7 +1415,7 @@ D. press agentry/publicity","Manakah pernyataan yang benar tentang model hubunga
 A. Model ini beradaptasi dengan perubahan lingkungan organisasi.
 B. Model ini mengadopsi kebijakan transparansi untuk membangun kepercayaan publik.
 C. Model ini berfokus pada menghilangkan hambatan komunikasi antar divisi bisnisnya.
-D. Model ini sering berkomunikasi dengan publiknya untuk melakukan perubahan di luar organisasi.",,
+D. Model ini sering berkomunikasi dengan publiknya untuk melakukan perubahan di luar organisasi.",0,
 p0094,"Program jahat yang dapat menggandakan dan menyebarkan dirinya sendiri melalui jaringan tanpa perlu menempel pada berkas lain maupun interaksi pengguna disebut
 A. logic bomb
 B. trojan horse
@@ -1424,7 +1424,7 @@ D. worm","Peta x -> axa^2 dari grup G dalam dirinya sendiri adalah homomorfisme 
 A. G adalah abelian
 B. G = {e}
 C. a^3 = e
-D. a^2 = a",,
+D. a^2 = a",0,
 p0031,"Menurut teorema Gauss–Markov, jika asumsi klasik terpenuhi maka estimator OLS bersifat
 A. selalu berdistribusi seragam
 B. konsisten hanya pada sampel kecil
@@ -1433,7 +1433,7 @@ D. bias tetapi efisien","Akan seperti apa properti estimator OLS jika terdapat m
 A. Properti akan konsisten, tidak bias dan efisien
 B. Properti akan konsisten dan tidak bias tetapi tidak efisien
 C. Properti akan konsisten tetapi tidak tidak bias
-D. Properti tidak akan konsisten",,
+D. Properti tidak akan konsisten",0,
 p0228,"Orde elemen 8 dalam grup Z₁₂ terhadap penjumlahan modulo 12 adalah
 A. 4
 B. 8
@@ -1442,7 +1442,7 @@ D. 12","Himpunan bilangan bulat Z dengan operasi biner ""*"" didefinisikan sebag
 A. 0
 B. 1
 C. -1
-D. 12",,
+D. 12",1,
 p0203,"Kasus Phineas Gage menunjukkan perubahan kepribadian dan kontrol diri setelah cedera otak. Bagian otak yang terutama rusak adalah
 A. batang otak
 B. serebelum
@@ -1451,7 +1451,7 @@ D. lobus frontal","Bagian otak Phineas Gage mana yang rusak akibat kecelakaan sa
 A. korpus kalosum
 B. lobus temporal
 C. medulla oblongata
-D. korteks prefrontal",,
+D. korteks prefrontal",1,
 p0143,"Tahun cahaya merupakan satuan
 A. waktu, yaitu lamanya cahaya Matahari sampai ke Bumi
 B. kecerahan bintang
@@ -1460,7 +1460,7 @@ D. jarak, yaitu jarak yang ditempuh cahaya dalam satu tahun","Apa arti dari isti
 A. Jalur Matahari di langit sepanjang satu tahun.
 B. Kemiringan aksial Bumi sepanjang satu tahun.
 C. Pergerakan bintang karena rotasi Bumi.
-D. Garis pusat melalui sumbu rotasi.",,
+D. Garis pusat melalui sumbu rotasi.",0,
 p0176,"René Descartes sampai pada pernyataan ""cogito ergo sum"" melalui metode
 A. fenomenologi
 B. keraguan metodis
@@ -1469,7 +1469,7 @@ D. induksi empiris","Antibiotik yang memengaruhi sel bakteri mengganggu semua ha
 A. sintesis peptidoglikan
 B. sintesis protein
 C. sintesis DNA
-D. transkriptase balik",,
+D. transkriptase balik",0,
 p0112,"Banyaknya baris pada tabel kebenaran untuk formula yang memuat 4 variabel proposisional berbeda adalah
 A. 4
 B. 32
@@ -1478,7 +1478,7 @@ D. 16","Jumlah cincin pada model Bohr suatu elemen ditentukan oleh?
 A. Nomor kolom pada tabel periodik.
 B. Massa atom.
 C. Nomor baris pada tabel periodik.
-D. Nomor atom.",,
+D. Nomor atom.",0,
 p0157,"PDB nominal sebuah negara Rp1.200 triliun, sedangkan PDB riil Rp1.000 triliun. Deflator PDB adalah
 A. 83,3
 B. 120
@@ -1487,7 +1487,7 @@ D. 20","Jika PDB nominal bernilai $5.000 dan PDB riil bernilai $4.000, Deflator 
 A. 125
 B. 1,25
 C. 800
-D. 0,8",,
+D. 0,8",0,
 p0042,"Menurut prinsip perbedaan (difference principle) John Rawls, ketimpangan sosial-ekonomi dapat dibenarkan jika
 A. memberi manfaat terbesar bagi pihak yang paling kurang beruntung
 B. dihasilkan melalui pasar bebas
@@ -1496,7 +1496,7 @@ D. meningkatkan total laba perusahaan","Menurut Rawls, istilah “keadilan yang 
 A. rasional
 B. buatan
 C. konstitusional
-D. adil",,
+D. adil",0,
 p0209,"Pengemudi memasang sabuk pengaman agar bunyi alarm di dasbor berhenti, sehingga perilaku memakai sabuk makin sering. Proses ini merupakan contoh
 A. hukuman positif
 B. penguatan positif
@@ -1505,7 +1505,7 @@ D. penguatan negatif","Menghukum anak selama dua minggu setelah anak tersebut be
 A. avoidant attachment (perilaku penghindaran)
 B. hukuman negatif
 C. pembelajaran kepatuhan
-D. penguatan negatif",,
+D. penguatan negatif",1,
 p0172,"Sokrates menuntun lawan bicaranya menemukan pengetahuan dengan serangkaian pertanyaan, ibarat bidan membantu kelahiran. Metode ini disebut
 A. fenomenologi
 B. dialektika Hegel
@@ -1514,7 +1514,7 @@ D. skeptisisme radikal","Bagi Sokrates, jiwa terluka karena tidak adanya _____.
 A. pengetahuan
 B. kekayaan
 C. komunitas
-D. keberanian",,
+D. keberanian",0,
 p0171,"Sokrates menuntun lawan bicaranya menemukan pengetahuan dengan serangkaian pertanyaan, ibarat bidan membantu kelahiran. Metode ini disebut
 A. fenomenologi
 B. dialektika Hegel
@@ -1523,7 +1523,7 @@ D. skeptisisme radikal","Penggunaan sistematis penalaran kritis untuk mencoba me
 A. metode argumentatif
 B. metode filosofis
 C. logika proporsional
-D. penalaran silogistik",,
+D. penalaran silogistik",1,
 p0153,"Rasio cadangan wajib perbankan 10%. Jika ada setoran baru Rp100 miliar dan bank meminjamkan seluruh kelebihan cadangannya, jumlah maksimum uang giral yang dapat tercipta adalah
 A. Rp100 miliar
 B. Rp10 miliar
@@ -1532,7 +1532,7 @@ D. Rp1.000 miliar","Asumsikan bank komersial tidak menyimpan kelebihan cadangan,
 A. $800
 B. $1,000
 C. $4,000
-D. $5,000",,
+D. $5,000",0,
 p0099,"Algoritma berikut yang termasuk kriptografi kunci publik (asimetris) adalah
 A. 3DES
 B. AES
@@ -1541,7 +1541,7 @@ D. RSA","Eksploitasi bug Heartbleed memungkinkan
 A. menimpa kunci kriptografi dalam memori
 B. sejenis injeksi kode
 C. membaca di luar batas buffer
-D. serangan string format",,
+D. serangan string format",0,
 p0109,"Unsur natrium (Z = 11) dalam sistem periodik terletak pada
 A. periode 3, golongan IA
 B. periode 1, golongan VIIIA
@@ -1550,7 +1550,7 @@ D. periode 3, golongan IIA","Manakah di antara berikut ini yang mencantumkan hid
 A. PbH4 < SnH4 < GeH4 < SiH4 < CH4
 B. PbH4 < SnH4 < CH4 < GeH4 < SiH4
 C. CH4 < SiH4 < GeH4 < SnH4 < PbH4
-D. CH4 < PbH4 < GeH4 < SnH4 < SiH4",,
+D. CH4 < PbH4 < GeH4 < SnH4 < SiH4",0,
 p0178,"René Descartes sampai pada pernyataan ""cogito ergo sum"" melalui metode
 A. fenomenologi
 B. keraguan metodis
@@ -1559,7 +1559,7 @@ D. induksi empiris","Metode-metode di bawah ini dapat membantu meningkatkan vali
 A. Triangulasi
 B. Audit
 C. Proses induksi
-D. Pemeriksaan anggota",,
+D. Pemeriksaan anggota",0,
 p0046,"Menurut Immanuel Kant, berbohong kepada pelanggan tetap salah meskipun menguntungkan, karena
 A. tidak mencerminkan watak yang berani
 B. tindakan itu tidak dapat diuniversalkan dan memperlakukan orang semata-mata sebagai alat
@@ -1568,7 +1568,7 @@ D. melanggar peraturan perlindungan konsumen","Bagi Kant, janji palsu adalah hal
 A. berbohong kepada orang-orang dapat merugikan mereka
 B. berbohong kepada orang-orang merugikan masyarakat
 C. Anda tidak dapat terus-menerus berkehendak bahwa semua orang harus membuat janji palsu
-D. sebagian besar orang-orang mengecam tindakan tersebut",,
+D. sebagian besar orang-orang mengecam tindakan tersebut",1,
 p0006,"Algoritma pengurutan berikut yang bersifat stabil dan memiliki kompleksitas kasus terburuk O(n log n) adalah
 A. Heap sort
 B. Quick sort
@@ -1577,7 +1577,7 @@ D. Merge sort","Manakah dari algoritma pengurutan berikut yang memiliki waktu pr
 A. Pengurutan gelembung
 B. Pengurutan penyisipan (Insertion sort)
 C. Pengurutan penggabungan (Merge sort)
-D. Quicksort",,
+D. Quicksort",0,
 p0102,"Sebanyak 4 gram NaOH (Mr = 40) dilarutkan dalam air hingga volume larutan 500 mL. Molaritas larutan adalah
 A. 0,2 M
 B. 0,008 M
@@ -1586,7 +1586,7 @@ D. 2 M","Di antara larutan berair 0,1 M berikut ini, larutan manakah yang mempun
 A. Na2CO3
 B. Na3PO4
 C. Na2S
-D. NaCl",,
+D. NaCl",0,
 p0243,"Perspektif yang menekankan bahwa individu bertindak berdasarkan makna yang muncul dari interaksi sosial, dengan tokoh George Herbert Mead dan Herbert Blumer, adalah
 A. fungsionalisme struktural
 B. interaksionisme simbolik
@@ -1595,7 +1595,7 @@ D. teori konflik","Dalam teori Interaksionis Simbolik, Mead mendefinisikan 'oran
 A. kelompok teori struktural masyarakat yang ditentangnya
 B. kesan keseluruhan tentang diri kita yang kita coba berikan kepada orang lain
 C. seorang tokoh penting di masa kanak-kanak yang mengajarkan kita nilai-nilai umum masyarakat
-D. gambaran tentang bagaimana orang-orang di masyarakat luas mungkin memandang perilaku kita",,
+D. gambaran tentang bagaimana orang-orang di masyarakat luas mungkin memandang perilaku kita",0,
 p0155,"Rasio cadangan wajib perbankan 10%. Jika ada setoran baru Rp100 miliar dan bank meminjamkan seluruh kelebihan cadangannya, jumlah maksimum uang giral yang dapat tercipta adalah
 A. Rp100 miliar
 B. Rp10 miliar
@@ -1604,7 +1604,7 @@ D. Rp1.000 miliar","Kemampuan sistem perbankan cadangan fraksional untuk mencipt
 A. rumah tangga yang meminjam menyetor kembali seluruh jumlah pinjamannya ke bank.
 B. bank memiliki kelebihan cadangan.
 C. bank meminjamkan seluruh kelebihan cadangan kepada nasabah yang meminjam.
-D. rumah tangga meningkatkan simpanan giro di bank.",,
+D. rumah tangga meningkatkan simpanan giro di bank.",1,
 p0147,"Gerhana bulan hanya dapat terjadi pada fase bulan
 A. purnama
 B. kuartal terakhir
@@ -1613,7 +1613,7 @@ D. bulan baru","Mengapa kita melihat wajah Bulan yang selalu sama?
 A. karena Bulan memiliki orbit yang hampir sirkular mengeliling Bumi
 B. karena Bulan tidak berotasi
 C. karena wajah yang lainnya menghadap ke arah kita hanya pada saat bulan baru ketika kita tidak dapat melihat Bulan
-D. karena periode rotasional dan orbital bulan sama",,
+D. karena periode rotasional dan orbital bulan sama",0,
 p0084,"Turunan dari f(x) = e^(3x²) adalah
 A. e^(3x²)
 B. 6x e^(3x²)
@@ -1622,7 +1622,7 @@ D. 6x e^(6x)","Kotak yang menginformasikan efek input pada sub sistem kendali di
 A. Kotak Data.
 B. Kotak Logika.
 C. Kotak Keputusan.
-D. Kotak Kondisi.",,
+D. Kotak Kondisi.",0,
 p0204,"Kasus Phineas Gage menunjukkan perubahan kepribadian dan kontrol diri setelah cedera otak. Bagian otak yang terutama rusak adalah
 A. batang otak
 B. serebelum
@@ -1631,7 +1631,7 @@ D. lobus frontal","Informasi dari saraf optik mula-mula diproses di bagian otak 
 A. lobus oksipital
 B. hipotalamus
 C. talamus
-D. hipokampus",,
+D. hipokampus",1,
 p0024,"Tegangan sinusoidal jala-jala PLN memiliki nilai puncak sekitar 311 V. Nilai rms tegangan tersebut kira-kira
 A. 311 V
 B. 220 V
@@ -1640,7 +1640,7 @@ D. 155 V","Sinyal sinusoidal adalah sinyal analog, karena
 A. dapat bernilai antara puncak negatif dan positif
 B. bernilai negatif untuk satu setengah siklus
 C. sinyalnya positif untuk satu setengah siklus
-D. bernilai positif, juga negatif",,
+D. bernilai positif, juga negatif",0,Sama-sama membahas karakteristik sinyal listrik sinusoidal/AC.
 p0187,"Seorang manajer mewakili perusahaan dalam perundingan kontrak dengan serikat pekerja. Menurut Mintzberg, peran ini termasuk kelompok peran
 A. teknis
 B. pengambilan keputusan (decisional)
@@ -1649,7 +1649,7 @@ D. informasional","Apa yang mendasari pengambilan keputusan intuitif?
 A. Tebak menebak
 B. Judi
 C. Insting
-D. Rasionalitas",,
+D. Rasionalitas",0,
 p0211,"Peneliti membagi mahasiswa menurut fakultas, lalu mengambil sampel acak secara proporsional dari tiap fakultas. Teknik ini disebut
 A. systematic sampling
 B. cluster sampling
@@ -1658,7 +1658,7 @@ D. convenience sampling","Manakah dari yang berikut ini yang mencegah overfittin
 A. Penggunaan sampling dengan penggantian sebagai teknik sampling
 B. Penggunaan pengklasifikasi lemah
 C. Penggunaan algoritma klasifikasi yang tidak rentan terhadap overfitting
-D. Praktik validasi yang dilakukan terhadap pengklasifikasi yang dilatih",,
+D. Praktik validasi yang dilakukan terhadap pengklasifikasi yang dilatih",1,
 p0108,"Unsur natrium (Z = 11) dalam sistem periodik terletak pada
 A. periode 3, golongan IA
 B. periode 1, golongan VIIIA
@@ -1667,7 +1667,7 @@ D. periode 3, golongan IIA","Keadaan oksidasi +1 lebih stabil dari keadaan oksid
 A. B
 B. Al
 C. In
-D. Tl",,
+D. Tl",0,
 p0248,"Pelanggan sebuah kedai kopi rata-rata berbelanja Rp200.000 per bulan dengan margin 25% dan bertahan selama 3 tahun. Tanpa memperhitungkan diskonto, nilai seumur hidup pelanggan (CLV) adalah
 A. Rp600.000
 B. Rp150.000
@@ -1676,7 +1676,7 @@ D. Rp7.200.000","Mesin pengisi menempatkan rata-rata empat ons kopi ke dalam sto
 A. 0,0057
 B. 0,0225
 C. 0,025
-D. 0,05",,
+D. 0,05",1,
 p0085,"Turunan dari f(x) = e^(3x²) adalah
 A. e^(3x²)
 B. 6x e^(3x²)
@@ -1685,7 +1685,7 @@ D. 6x e^(6x)","Apa nama bahan fluoresen yang menghasilkan pendar warna merah?
 A. Zinc silikat.
 B. Kalsium silikat.
 C. Zinc sulfida.
-D. Magnesium silikat.",,
+D. Magnesium silikat.",0,
 p0247,"Pelanggan sebuah kedai kopi rata-rata berbelanja Rp200.000 per bulan dengan margin 25% dan bertahan selama 3 tahun. Tanpa memperhitungkan diskonto, nilai seumur hidup pelanggan (CLV) adalah
 A. Rp600.000
 B. Rp150.000
@@ -1694,7 +1694,7 @@ D. Rp7.200.000","Selama tahun 1886 hingga 2000 terdapat rata-rata 8,7 siklon tro
 A. 0,313
 B. 0,345
 C. 0,586
-D. 0,658",,
+D. 0,658",0,
 p0146,"Gerhana bulan hanya dapat terjadi pada fase bulan
 A. purnama
 B. kuartal terakhir
@@ -1703,7 +1703,7 @@ D. bulan baru","Jika Anda tinggal di Venus, fase Bumi yang mana yang akan Anda l
 A. Baru Kuartal pertama Penuh Kuartal ketiga
 B. Sabit memudar Baru Sabit membesar
 C. Cembung awal Penuh Cembung memudar
-D. Baru saja",,
+D. Baru saja",0,
 p0173,"Sokrates menuntun lawan bicaranya menemukan pengetahuan dengan serangkaian pertanyaan, ibarat bidan membantu kelahiran. Metode ini disebut
 A. fenomenologi
 B. dialektika Hegel
@@ -1712,7 +1712,7 @@ D. skeptisisme radikal","Bagi Sokrates, hidup yang tidak dipertanyakan adalah tr
 A. negara
 B. sistem peradilan
 C. tubuh
-D. jiwa",,
+D. jiwa",0,
 p0019,"Sel darah merah dimasukkan ke dalam larutan hipotonik. Yang akan terjadi adalah
 A. sel menggembung dan dapat pecah (lisis) karena air masuk
 B. sel mengkerut karena air keluar
@@ -1721,7 +1721,7 @@ D. sel menyerap zat terlarut secara aktif","Manakah dari sel tanaman berikut yan
 A. Anggota tabung saringan floem
 B. Anggota pembuluh xilem
 C. Sel pelindung stomata
-D. Sel tudung akar",,
+D. Sel tudung akar",0,
 p0020,"Sel darah merah dimasukkan ke dalam larutan hipotonik. Yang akan terjadi adalah
 A. sel menggembung dan dapat pecah (lisis) karena air masuk
 B. sel mengkerut karena air keluar
@@ -1730,7 +1730,7 @@ D. sel menyerap zat terlarut secara aktif","Molekul fluoresens berukuran 1.000 d
 A. desmosom titik
 B. desmosom sabuk
 C. persimpangan celah
-D. persimpangan ketat",,
+D. persimpangan ketat",0,
 p0075,"Sengketa Pulau Sipadan dan Ligitan antara Indonesia dan Malaysia diputus ICJ pada 2002. Dasar kewenangan ICJ untuk mengadili sengketa tersebut adalah
 A. keanggotaan otomatis di ASEAN
 B. persetujuan kedua negara melalui perjanjian khusus (special agreement)
@@ -1739,7 +1739,7 @@ D. permintaan sepihak dari Malaysia tanpa persetujuan Indonesia","Apa makna keam
 A. Hak membela diri oleh lebih dari satu negara yang bertindak bersama-sama
 B. Hak sekutu dari seseorang untuk membela Negara Bagian korban
 C. Otorisasi angkatan bersenjata oleh Dewan Keamanan PBB
-D. Otorisasi misi penjaga perdamaian oleh Majelis Umum PBB",,
+D. Otorisasi misi penjaga perdamaian oleh Majelis Umum PBB",0,
 p0092,"Program jahat yang dapat menggandakan dan menyebarkan dirinya sendiri melalui jaringan tanpa perlu menempel pada berkas lain maupun interaksi pengguna disebut
 A. logic bomb
 B. trojan horse
@@ -1748,7 +1748,7 @@ D. worm","Dalam Desain Logika Digital, GAL merupakan singkatan
 A. General Advance Logic
 B. General Array Logic
 C. Generic Advance Logic
-D. Generic Array Logic",,
+D. Generic Array Logic",0,
 p0158,"PDB nominal sebuah negara Rp1.200 triliun, sedangkan PDB riil Rp1.000 triliun. Deflator PDB adalah
 A. 83,3
 B. 120
@@ -1757,7 +1757,7 @@ D. 20","Jika PDB nominal sama dengan $6.000 dan deflator PDB sama dengan 200, ma
 A. $30
 B. $3.000
 C. $12.000
-D. $1.200",,
+D. $1.200",1,
 p0080,"Asas bahwa setiap perjanjian yang berlaku mengikat para pihak dan harus dilaksanakan dengan itikad baik disebut
 A. rebus sic stantibus
 B. pacta sunt servanda
@@ -1766,7 +1766,7 @@ D. jus cogens","Apakah terdapat batasan penerapan pasal 103 Piagam PBB?
 A. Tidak, tidak ada batasan pasal 103
 B. Ya, Pasal 103 tidak dapat mengalahkan perjanjian multilateral
 C. Ya, pasal 103 Piagam PBB tidak dapat mengalahkan norma jus cogens
-D. Ya, apabila kasus diajukan ke ICJ, pasal 103 tidak lagi berlaku",,
+D. Ya, apabila kasus diajukan ke ICJ, pasal 103 tidak lagi berlaku",1,
 p0041,"Menurut prinsip perbedaan (difference principle) John Rawls, ketimpangan sosial-ekonomi dapat dibenarkan jika
 A. memberi manfaat terbesar bagi pihak yang paling kurang beruntung
 B. dihasilkan melalui pasar bebas
@@ -1775,7 +1775,7 @@ D. meningkatkan total laba perusahaan","Menurut Evan dan Freeman (1993), Prinsip
 A. Hak Perusahaan, Efek Perusahaan, Pemangku Kepentingan
 B. Penyangkalan perusahaan, Efek perusahaan, Pemangku kepentingan
 C. Hak Perusahaan, Tanggung Jawab Perusahaan, Pemangku Kepentingan
-D. Hak perusahaan, Efek perusahaan, Pemegang Saham",,
+D. Hak perusahaan, Efek perusahaan, Pemegang Saham",0,
 p0122,"Sebuah merek mi instan beriklan besar-besaran di televisi dan media sosial agar konsumen mencarinya di warung, sehingga warung terdorong menyediakan produk itu. Strategi ini disebut
 A. personal selling
 B. push strategy
@@ -1784,7 +1784,7 @@ D. pull strategy","Perubahan perilaku saat ini menunjukkan dengan jelas bahwa __
 A. Media sosial.
 B. Ponsel.
 C. Internet.
-D. Blog.",,
+D. Blog.",0,
 p0224,"Orde terkecil dari grup yang tidak abelian adalah
 A. 4
 B. 5
@@ -1793,7 +1793,7 @@ D. 6","Jika G melambangkan himpunan semua matriks nontunggal n x n yang memiliki
 A. subgrup
 B. grup abelian berhingga
 C. grup non-abelian, berhingga
-D. abelian, berhingga",,
+D. abelian, berhingga",0,
 p0242,"Perspektif yang menekankan bahwa individu bertindak berdasarkan makna yang muncul dari interaksi sosial, dengan tokoh George Herbert Mead dan Herbert Blumer, adalah
 A. fungsionalisme struktural
 B. interaksionisme simbolik
@@ -1802,7 +1802,7 @@ D. teori konflik","Manakah dari teori berikut yang berfokus pada bagaimana masya
 A. Fungsionalisme
 B. Interaksionisme
 C. Teori pilihan rasional
-D. Teori konflik",,
+D. Teori konflik",0,
 p0238,"Determinan matriks A = [[1, 2, 0], [0, 3, 1], [2, 0, 1]] adalah
 A. −1
 B. 3
@@ -1811,7 +1811,7 @@ D. 5","Jika I != A != -I, di mana I adalah matriks identitas dan A matriks riil 
 A. 2
 B. 1
 C. 0
-D. -1",,
+D. -1",0,
 p0030,"Resistor 6 Ω dan 3 Ω dirangkai paralel, lalu rangkaian itu diseri dengan resistor 4 Ω. Resistansi ekivalen totalnya adalah
 A. 9 Ω
 B. 13 Ω
@@ -1820,7 +1820,7 @@ D. 2 Ω","Osilator Colpitts juga dikenal sebagai
 A. Osilator rangkaian tangki
 B. Osilator LC
 C. Osilator rangkaian resonansi
-D. Semua jawaban benar",,
+D. Semua jawaban benar",1,
 p0167,"Harga sebuah barang naik 10% dan jumlah yang diminta turun 5%. Permintaan barang tersebut bersifat
 A. elastis dengan koefisien 2
 B. inelastis dengan koefisien 0,5
@@ -1829,7 +1829,7 @@ D. elastis uniter","Jika harga satu barang (A) naik dan kuantitas permintaan bar
 A. barang pengganti.
 B. barang pelengkap.
 C. barang inferior.
-D. barang normal.",,
+D. barang normal.",0,
 p0037,"Model regresi memiliki R² = 0,64. Artinya
 A. 64% variasi variabel dependen dijelaskan oleh variabel independen dalam model
 B. koefisien korelasi antara X dan Y adalah 0,64
@@ -1838,7 +1838,7 @@ D. model benar pada 64% observasi","Perhatikan kembali model VAR dari persamaan 
 A. Koefisien b dan d signifikan, koefisien a dan c tidak signifikan
 B. Koefisien a dan c signifikan, koefisien b dan d tidak signifikan
 C. Koefisien a dan c signifikan
-D. Koefisien b dan d signifikan",,
+D. Koefisien b dan d signifikan",1,
 p0097,"Algoritma berikut yang termasuk kriptografi kunci publik (asimetris) adalah
 A. 3DES
 B. AES
@@ -1847,7 +1847,7 @@ D. RSA","Untuk memverifikasi tanda tangan digital, kita memerlukan
 A. Kunci Pribadi Pengirim
 B. Kunci Publik Pengirim
 C. Kunci Pribadi Penerima
-D. Kunci Publik Penerima",,
+D. Kunci Publik Penerima",1,
 p0124,"Sebuah merek mi instan beriklan besar-besaran di televisi dan media sosial agar konsumen mencarinya di warung, sehingga warung terdorong menyediakan produk itu. Strategi ini disebut
 A. personal selling
 B. push strategy
@@ -1856,7 +1856,7 @@ D. pull strategy","Pernah disebut sebagai kebijakan multimerek, strategi pencitr
 A. Pencitraan merek individual.
 B. Merek perusahaan.
 C. Pencitraan merek keluarga.
-D. Co-branding.",,
+D. Co-branding.",1,
 p0038,"Model regresi memiliki R² = 0,64. Artinya
 A. 64% variasi variabel dependen dijelaskan oleh variabel independen dalam model
 B. koefisien korelasi antara X dan Y adalah 0,64
@@ -1865,7 +1865,7 @@ D. model benar pada 64% observasi","Berdasarkan notasi matriks untuk model regre
 A. T x k
 B. T x 1
 C. k x 1
-D. 1 x 1",,
+D. 1 x 1",1,Dimensi vektor galat merupakan bagian dari notasi model regresi linier yang sama.
 p0165,"Biaya tetap sebuah usaha Rp100 ribu dan biaya variabel Rp10 ribu per unit. Pada produksi 20 unit, biaya rata-rata total (ATC) adalah
 A. Rp10 ribu
 B. Rp15 ribu
@@ -1874,7 +1874,7 @@ D. Rp5 ribu","Biaya marjinal (marginal cost/MC) sama dengan biaya variabel rata-
 A. biaya marjinal (MC) bersinggungan dengan AVC dan ATC pada titik maksimal.
 B. ATC dan ATC bersinggungan dengan MC pada titik maksimalnya.
 C. MC bersinggungan dengan AVC dan ATC pada titik maksimalnya.
-D. ATC dan ATC bersinggungan dengan MC pada titik minimalnya.",,
+D. ATC dan ATC bersinggungan dengan MC pada titik minimalnya.",1,
 p0082,"Turunan dari f(x) = e^(3x²) adalah
 A. e^(3x²)
 B. 6x e^(3x²)
@@ -1883,7 +1883,7 @@ D. 6x e^(6x)","Dioda dianggap berfungsi jika memiliki
 A. Hambatan tinggi ketika bias maju atau mundur
 B. Hambatan rendah ketika bias maju, dan hambatan tinggi ketika bias mundur
 C. Hambatan tinggi ketika bias maju, dan hambatan rendah ketika bisa mundur
-D. Hambatan rendah ketika bias maju atau mundur",,
+D. Hambatan rendah ketika bias maju atau mundur",1,
 p0105,"Sebanyak 4 gram NaOH (Mr = 40) dilarutkan dalam air hingga volume larutan 500 mL. Molaritas larutan adalah
 A. 0,2 M
 B. 0,008 M
@@ -1892,7 +1892,7 @@ D. 2 M","Konstanta hukum Henry untuk CO2 yang dilarutkan dalam air pada suhu 25�
 A. 1,5 M
 B. 0,15 M
 C. 0,067 M
-D. 0,015 M",,
+D. 0,015 M",0,
 p0101,"Sebanyak 4 gram NaOH (Mr = 40) dilarutkan dalam air hingga volume larutan 500 mL. Molaritas larutan adalah
 A. 0,2 M
 B. 0,008 M
@@ -1901,7 +1901,7 @@ D. 2 M","Sampel HgO seberat 0,217 g (massa molar = 217 g) bereaksi dengan ion io
 A. 1,0 ml
 B. 10 ml air
 C. 20 ml air
-D. 50 ml air",,
+D. 50 ml air",1,
 p0003,"Tersedia koin bernilai 1, 3, dan 4 dalam jumlah tak terbatas. Algoritma greedy (selalu ambil koin terbesar) membutuhkan 3 koin untuk membentuk nilai 6. Jumlah koin minimum yang diperoleh dengan pemrograman dinamis untuk nilai 6 adalah
 A. 1
 B. 4
@@ -1910,7 +1910,7 @@ D. 2","Manakah dari hal berikut yang tidak termasuk dalam MI?
 A. Koin.
 B. Uang kertas.
 C. Cek perjalanan.
-D. Kartu kredit.",,
+D. Kartu kredit.",0,
 p0130,"Produsen pakaian olahraga membagi pasar berdasarkan gaya hidup aktif, minat petualangan, dan nilai kesehatan konsumen. Dasar segmentasi ini adalah
 A. psikografis
 B. perilaku penggunaan
@@ -1919,7 +1919,7 @@ D. geografis","Manakah dari berikut ini yang merupakan tiga kelompok besar krite
 A. Ukuran organisasi, jenis industri, dan gender.
 B. Kriteria psikografis, pembeli, dan perilaku.
 C. Ukuran organisasi, jenis industri, dan lokasi geografis.
-D. Bukan dari salah satu di atas.",,
+D. Bukan dari salah satu di atas.",1,
 p0144,"Tahun cahaya merupakan satuan
 A. waktu, yaitu lamanya cahaya Matahari sampai ke Bumi
 B. kecerahan bintang
@@ -1928,7 +1928,7 @@ D. jarak, yaitu jarak yang ditempuh cahaya dalam satu tahun","Satu tahun Mars di
 A. 1/2
 B. 1
 C. 2
-D. 4",,
+D. 4",1,
 p0087,"Turunan dari f(x) = x² sin x adalah
 A. x² cos x
 B. 2x sin x − x² cos x
@@ -1937,7 +1937,7 @@ D. 2x cos x","Manakah dari pernyataan berikut yang merupakan persamaan garis tan
 A. y = 2x + 1
 B. y = 2x
 C. y = x + 2
-D. y = x + 1",,
+D. y = x + 1",1,
 p0152,"Rasio cadangan wajib perbankan 10%. Jika ada setoran baru Rp100 miliar dan bank meminjamkan seluruh kelebihan cadangannya, jumlah maksimum uang giral yang dapat tercipta adalah
 A. Rp100 miliar
 B. Rp10 miliar
@@ -1946,7 +1946,7 @@ D. Rp1.000 miliar","Jika rasio cadangan adalah 10 persen dan nasabah baru menyet
 A. $500
 B. $4.500
 C. $5,000
-D. $50",,
+D. $50",0,
 p0009,"Algoritma pengurutan berikut yang bersifat stabil dan memiliki kompleksitas kasus terburuk O(n log n) adalah
 A. Heap sort
 B. Quick sort
@@ -1955,7 +1955,7 @@ D. Merge sort","Dari yang berikut ini, manakah yang memberikan batas atas terbai
 A. O(log N)
 B. O(N log N)
 C. O(log N) + 0(1)
-D. O((log N)^2)",,
+D. O((log N)^2)",1,
 p0216,"Simpangan baku sampel dari data 2, 4, 6 adalah
 A. 1,63
 B. 2,67
@@ -1964,7 +1964,7 @@ D. 4","Mengingat sampel memiliki simpangan baku sama dengan nol, manakah pernyat
 A. Simpangan baku populasi juga nol.
 B. Rata-rata sampel dan median sampel adalah sama.
 C. Sampel mungkin memiliki outlier.
-D. Populasinya memiliki sebaran yang simetris.",,
+D. Populasinya memiliki sebaran yang simetris.",1,
 p0116,"Kontraposisi dari pernyataan ""Jika hujan turun, maka jalan basah"" adalah
 A. Hujan turun dan jalan tidak basah
 B. Jika hujan tidak turun, maka jalan tidak basah
@@ -1973,7 +1973,7 @@ D. Jika jalan tidak basah, maka hujan tidak turun","Permukaan logam untuk pengel
 A. kasar.
 B. bersih.
 C. sedikit basah
-D. berwarna",,
+D. berwarna",0,
 p0010,"Algoritma pengurutan berikut yang bersifat stabil dan memiliki kompleksitas kasus terburuk O(n log n) adalah
 A. Heap sort
 B. Quick sort
@@ -1982,7 +1982,7 @@ D. Merge sort","Bob menuliskan angka antara 1 dan 1.000. Mary harus mengidentifi
 A. 1
 B. 999
 C. 500
-D. 10",,
+D. 10",0,
 p0119,"Kontraposisi dari pernyataan ""Jika hujan turun, maka jalan basah"" adalah
 A. Hujan turun dan jalan tidak basah
 B. Jika hujan tidak turun, maka jalan tidak basah
@@ -1991,7 +1991,7 @@ D. Jika jalan tidak basah, maka hujan tidak turun","Hambatan suatu konduktor den
 A. R Ω
 B. 2R Ω
 C. 4R Ω
-D. 8R Ω",,
+D. 8R Ω",0,
 p0083,"Turunan dari f(x) = e^(3x²) adalah
 A. e^(3x²)
 B. 6x e^(3x²)
@@ -2000,7 +2000,7 @@ D. 6x e^(6x)","Dalam sistem bilangan biner, digit (bit) pertama dari kanan ke ki
 A. LSB, Least Significant Bit (Bit Paling Tidak Signifikan)
 B. MSB, Most Significant Bit (Bit Paling Signifikan)
 C. Bit Pertama
-D. Bit Terakhir",,
+D. Bit Terakhir",0,
 p0121,"Sebuah merek mi instan beriklan besar-besaran di televisi dan media sosial agar konsumen mencarinya di warung, sehingga warung terdorong menyediakan produk itu. Strategi ini disebut
 A. personal selling
 B. push strategy
@@ -2009,7 +2009,7 @@ D. pull strategy","Biaya yang dibayarkan oleh pengiklan kepada perusahaan online
 A. Generasi pemimpin.
 B. Mencari.
 C. Media kaya.
-D. Pemasaran media sosial.",,
+D. Pemasaran media sosial.",0,
 p0148,"Gerhana bulan hanya dapat terjadi pada fase bulan
 A. purnama
 B. kuartal terakhir
@@ -2018,7 +2018,7 @@ D. bulan baru","Dua bulan Mars bernama ...
 A. Tritos dan Desmos
 B. Tritos dan Deimos
 C. Phobos dan Tritos
-D. Phobos dan Deimos",,
+D. Phobos dan Deimos",0,
 p0180,"René Descartes sampai pada pernyataan ""cogito ergo sum"" melalui metode
 A. fenomenologi
 B. keraguan metodis
@@ -2027,7 +2027,7 @@ D. induksi empiris","Pada mulanya Descartes beranggapan bahwa semua yang dilihat
 A. BENAR
 B. SALAH
 C. bagian dari dirinya
-D. tidak dapat disangkal",,
+D. tidak dapat disangkal",1,
 p0213,"Peneliti membagi mahasiswa menurut fakultas, lalu mengambil sampel acak secara proporsional dari tiap fakultas. Teknik ini disebut
 A. systematic sampling
 B. cluster sampling
@@ -2036,7 +2036,7 @@ D. convenience sampling","Apa yang dimaksud dengan distribusi sampling?
 A. Distribusi semua statistik yang dapat ditemukan dalam sampel tertentu
 B. Histogram, atau representasi visual lainnya, yang menunjukkan distribusi sampel
 C. Distribusi normal dari beberapa statistik
-D. Distribusi semua nilai yang diambil secara statistik dari semua kemungkinan sampel dengan ukuran tertentu",,
+D. Distribusi semua nilai yang diambil secara statistik dari semua kemungkinan sampel dengan ukuran tertentu",0,
 p0195,"Masuknya unsur musik Barat ke dalam musik dangdut tanpa menghilangkan ciri khas dangdut itu sendiri merupakan contoh
 A. amalgamasi
 B. asimilasi
@@ -2045,7 +2045,7 @@ D. segregasi","Seorang anak menggunakan sendok dengan cara yang sama seperti ana
 A. akomodasi
 B. asimilasi
 C. kemapanan respons
-D. pola aksi tetap",,
+D. pola aksi tetap",1,
 p0076,"Asas bahwa setiap perjanjian yang berlaku mengikat para pihak dan harus dilaksanakan dengan itikad baik disebut
 A. rebus sic stantibus
 B. pacta sunt servanda
@@ -2054,7 +2054,7 @@ D. jus cogens","Apa makna prinsip ‘pacta sunt servanda’?
 A. Para pihak dalam perjanjian harus mengetahui ketentuannya dan tidak salah menafsirkannya
 B. Para pihak dalam perjanjian harus menjaga objek dan tujuan perjanjian tersebut
 C. Para pihak dalam perjanjian harus mematuhi ketentuannya dengan iktikad baik
-D. Para pihak dalam perjanjian tidak boleh melanggar ketentuan paling penting dari perjanjian tersebut",,
+D. Para pihak dalam perjanjian tidak boleh melanggar ketentuan paling penting dari perjanjian tersebut",1,
 p0056,"Gaya mendatar 10 N bekerja pada balok 2 kg di atas lantai licin. Percepatan balok adalah
 A. 5 m/s²
 B. 12 m/s²
@@ -2063,7 +2063,7 @@ D. 20 m/s²","Gaya total F_A berlaku pada benda A dan gaya total F_B berlaku pad
 A. F_B = 1/4 F_A
 B. F_B = 1/2 F_A
 C. F_B = 2F_A
-D. F_B = 4F_A",,
+D. F_B = 4F_A",0,
 p0150,"Gerhana bulan hanya dapat terjadi pada fase bulan
 A. purnama
 B. kuartal terakhir
@@ -2072,7 +2072,7 @@ D. bulan baru","Bagaimana Erastosthenes memperkirakan ukuran Bumi pada tahun 240
 A. Dengan mengamati durasi gerhana matahari.
 B. Dengan mengukur bayangan Bumi di Bulan pada saat gerhana bulan.
 C. Dengan membandingkan ketinggian maksimum Matahari di dua kota di ketinggian yang berbeda pada waktu yang sama dan pada hari yang sama.
-D. Dengan mengirimkan armada kapal mengelilingi Bumi.",,
+D. Dengan mengirimkan armada kapal mengelilingi Bumi.",0,
 p0064,"Menurut Situational Crisis Communication Theory (Coombs), untuk krisis yang terjadi karena kelalaian organisasi yang sebenarnya dapat dicegah, strategi respons yang dianjurkan adalah
 A. deny, misalnya menyerang penuduh
 B. diam sepenuhnya
@@ -2081,7 +2081,7 @@ D. rebuild, misalnya permintaan maaf dan kompensasi","Misalnya k >= 2. Misalnya 
 A. k + 2
 B. 2k
 C. k log k
-D. k^2",,
+D. k^2",1,
 p0095,"Program jahat yang dapat menggandakan dan menyebarkan dirinya sendiri melalui jaringan tanpa perlu menempel pada berkas lain maupun interaksi pengguna disebut
 A. logic bomb
 B. trojan horse
@@ -2090,7 +2090,7 @@ D. worm","___________ adalah program yang mencuri informasi masuk & kata sandi A
 A. IM – Trojan
 B. Trojan Backdoor
 C. Pengunduh-Trojan
-D. Trojan Ransom",,
+D. Trojan Ransom",0,"Keduanya jenis malware, tetapi worm dan trojan memiliki cara kerja berbeda."
 p0179,"René Descartes sampai pada pernyataan ""cogito ergo sum"" melalui metode
 A. fenomenologi
 B. keraguan metodis
@@ -2099,7 +2099,7 @@ D. induksi empiris","Descartes menyatakan bahwa dia adalah _____.
 A. tubuh
 B. mimpi
 C. sesuatu yang berpikir
-D. sesuatu yang tidak mungkin ada",,
+D. sesuatu yang tidak mungkin ada",0,
 p0188,"Seorang manajer mewakili perusahaan dalam perundingan kontrak dengan serikat pekerja. Menurut Mintzberg, peran ini termasuk kelompok peran
 A. teknis
 B. pengambilan keputusan (decisional)
@@ -2108,7 +2108,7 @@ D. informasional","Apa istilah untuk serangkaian perilaku dan tugas yang diharap
 A. peran-peran grup
 B. kerja sama tim virtual
 C. Sinergi
-D. Pembuatan peran",,
+D. Pembuatan peran",0,
 p0032,"Menurut teorema Gauss–Markov, jika asumsi klasik terpenuhi maka estimator OLS bersifat
 A. selalu berdistribusi seragam
 B. konsisten hanya pada sampel kecil
@@ -2117,7 +2117,7 @@ D. bias tetapi efisien","Jika estimator disebut konsisten, maka disiratkan bahwa
 A. Rata-rata, perkiraan nilai koefisien akan sama dengan nilai sejati
 B. Estimator OLS tidak bias dan tidak ada estimator tidak bias lainnya yang memiliki varians yang lebih kecil
 C. Estimasi akan berkumpul dengan nilai sejati saat ukuran sampel bertambah
-D. Estimasi koefisien akan sedekat mungkin dengan nilai sejatinya untuk sampel yang kecil dan besar.",,
+D. Estimasi koefisien akan sedekat mungkin dengan nilai sejatinya untuk sampel yang kecil dan besar.",0,
 p0051,"Benda diletakkan 15 cm di depan lensa cembung berjarak fokus 10 cm. Jarak bayangan dari lensa adalah
 A. 5 cm
 B. 25 cm
@@ -2126,7 +2126,7 @@ D. 6 cm","Teleskop bias terdiri dari dua lensa konvergen yang dipisahkan oleh ja
 A. 4
 B. 5
 C. 6
-D. 20",,
+D. 20",0,
 p0088,"Turunan dari f(x) = x² sin x adalah
 A. x² cos x
 B. 2x sin x − x² cos x
@@ -2135,7 +2135,7 @@ D. 2x cos x","Ada berapa bilangan positif x yang memenuhi persamaan cos(97x) = x
 A. 1
 B. 15
 C. 31
-D. 49",,
+D. 49",1,
 p0117,"Kontraposisi dari pernyataan ""Jika hujan turun, maka jalan basah"" adalah
 A. Hujan turun dan jalan tidak basah
 B. Jika hujan tidak turun, maka jalan tidak basah
@@ -2144,7 +2144,7 @@ D. Jika jalan tidak basah, maka hujan tidak turun","Jika arus penahan thyristor 
 A. 0,01 A.
 B. 0,002 A.
 C. 0,009 A.
-D. 0,004 A.",,
+D. 0,004 A.",1,
 p0184,"Dalam sebuah perusahaan konsultan, seorang analis melapor kepada kepala departemen keuangan sekaligus kepada manajer proyek. Struktur ini disebut
 A. struktur fungsional murni
 B. struktur sederhana
@@ -2153,7 +2153,7 @@ D. struktur divisional","Mana yang bukan merupakan komponen dari organisasi yang
 A. Fokus dan posisi pasar
 B. Sumber daya manusia: multi-keterampilan
 C. Struktur organisasi
-D. Budaya berbasis proyek",,
+D. Budaya berbasis proyek",0,
 p0140,"Hasil confusion matrix sebuah classifier: TP = 40, FP = 10, FN = 20, TN = 30. Nilai precision classifier tersebut adalah
 A. 0,67
 B. 0,73
@@ -2162,7 +2162,7 @@ D. 0,70","Sebuah step-up chopper mempunyai tegangan input 110 V dan tegangan out
 A. 0,32.
 B. 0,67.
 C. 0,45.
-D. 0,27",,
+D. 0,27",1,
 p0141,"Tahun cahaya merupakan satuan
 A. waktu, yaitu lamanya cahaya Matahari sampai ke Bumi
 B. kecerahan bintang
@@ -2171,7 +2171,7 @@ D. jarak, yaitu jarak yang ditempuh cahaya dalam satu tahun","Satuan astonomi pa
 A. Jarak di mana satu unit astonomis mengukur satu arkdetik dari Bumi.
 B. Jarak orbital sistem tata surya mengelilingi pusat Bima Sakti dalam satu tahun.
 C. Jarak efektif angin matahari (yaitu radius heliosfer).
-D. Jarak historis ke bintang paling terang, Sirius.",,
+D. Jarak historis ke bintang paling terang, Sirius.",1,
 p0035,"Menurut teorema Gauss–Markov, jika asumsi klasik terpenuhi maka estimator OLS bersifat
 A. selalu berdistribusi seragam
 B. konsisten hanya pada sampel kecil
@@ -2180,7 +2180,7 @@ D. bias tetapi efisien","Lalu apa konsekuensinya bagi penduga OLS apabila hetero
 A. Itu akan bias
 B. Ini akan menjadi tidak konsisten
 C. Ini akan menjadi tidak efisien
-D. Semua (a), (b) dan (c) akan benar.",,
+D. Semua (a), (b) dan (c) akan benar.",0,
 p0142,"Tahun cahaya merupakan satuan
 A. waktu, yaitu lamanya cahaya Matahari sampai ke Bumi
 B. kecerahan bintang
@@ -2189,7 +2189,7 @@ D. jarak, yaitu jarak yang ditempuh cahaya dalam satu tahun","Kira-kira seberapa
 A. 1,7 juta tahun cahaya
 B. 2,1 juta tahun cahaya
 C. 2,5 juta tahun cahaya
-D. 3,2 juta tahun cahaya",,
+D. 3,2 juta tahun cahaya",1,
 p0050,"Menurut Immanuel Kant, berbohong kepada pelanggan tetap salah meskipun menguntungkan, karena
 A. tidak mencerminkan watak yang berani
 B. tindakan itu tidak dapat diuniversalkan dan memperlakukan orang semata-mata sebagai alat
@@ -2198,7 +2198,7 @@ D. melanggar peraturan perlindungan konsumen","Cicero menyatakan bahwa terkadang
 A. melakukan tindakan yang tidak adil.
 B. mengingkari janji.
 C. mencuri.
-D. tidak ada jawaban yang benar.",,
+D. tidak ada jawaban yang benar.",1,
 p0081,"Turunan dari f(x) = e^(3x²) adalah
 A. e^(3x²)
 B. 6x e^(3x²)
@@ -2207,7 +2207,7 @@ D. 6x e^(6x)","Efek Piezoelektrik dilakukan di
 A. filter komposit
 B. filter kristal.
 C. turunan m.
-D. prototipe konstan k.",,
+D. prototipe konstan k.",0,
 p0174,"Sokrates menuntun lawan bicaranya menemukan pengetahuan dengan serangkaian pertanyaan, ibarat bidan membantu kelahiran. Metode ini disebut
 A. fenomenologi
 B. dialektika Hegel
@@ -2216,7 +2216,7 @@ D. skeptisisme radikal","Pernyataan Plato bahwa pengetahuan bersifat bawaan dan 
 A. bagaimana seseorang dapat mengingat apa pun tentang dunia Wujud setelah terkejut dilahirkan ke dunia ini.
 B. bagaimana pengetahuan Wujud dapat menjadi segala hal selain generalisasi pengalaman.
 C. bagaimana siapa pun dapat mengetahui jawaban yang tepat atas pertanyaan tanpa telah mengetahui jawabannya.
-D. bagaimana konsep terikat dengan dunia perwujudan memiliki makna hanya ketika berkaitan dengan dunia Aktualisasi.",,
+D. bagaimana konsep terikat dengan dunia perwujudan memiliki makna hanya ketika berkaitan dengan dunia Aktualisasi.",0,
 p0027,"Resistor 6 Ω dan 3 Ω dirangkai paralel, lalu rangkaian itu diseri dengan resistor 4 Ω. Resistansi ekivalen totalnya adalah
 A. 9 Ω
 B. 13 Ω
@@ -2225,7 +2225,7 @@ D. 2 Ω","Pada mesin dc lilitan kutub 2, resistansi satu konduktor adalah 2Ω da
 A. 200Ω
 B. 100Ω
 C. 50Ω
-D. 10Ω",,
+D. 10Ω",1,
 p0013,"Inhibitor kompetitif menurunkan laju reaksi enzim dengan cara
 A. merusak struktur primer enzim secara permanen
 B. bersaing dengan substrat untuk menempati sisi aktif, sehingga pengaruhnya dapat dikurangi dengan menambah konsentrasi substrat
@@ -2234,7 +2234,7 @@ D. berikatan di sisi alosterik sehingga pengaruhnya tidak dapat diatasi dengan s
 A. Enzim meningkatkan suhu campuran reaksi, oleh karena itu mempercepat konversi pereaksi menjadi produk.
 B. Enzim mengubah konstanta kesetimbangan reaksi (K_eq) sehingga lebih banyak pereaksi yang bisa dikonversi menjadi produk.
 C. Enzim meningkatkan laju maksimal reaksi kimia (V_maks).
-D. Enzim menurunkan energi aktivasi sehingga mempercepat konversi pereaksi menjadi produk.",,
+D. Enzim menurunkan energi aktivasi sehingga mempercepat konversi pereaksi menjadi produk.",0,
 p0156,"PDB nominal sebuah negara Rp1.200 triliun, sedangkan PDB riil Rp1.000 triliun. Deflator PDB adalah
 A. 83,3
 B. 120
@@ -2243,7 +2243,7 @@ D. 20","Untuk menurunkan produk domestik bruto (PDB) nominal, Anda perlu
 A. membagi PDB nominal dengan deflator PDB.
 B. mengalikan PDB riil dengan deflator PDB.
 C. membagi PDB riil dengan deflator PDB.
-D. mengalikan PDB nominal dengan deflator PDB.",,
+D. mengalikan PDB nominal dengan deflator PDB.",0,
 p0198,"Seorang pedagang memilih lokasi berjualan setelah menghitung jumlah pengunjung dan biaya sewa untuk memaksimalkan keuntungan. Menurut Max Weber, ini termasuk tindakan
 A. rasional instrumental
 B. tradisional
@@ -2252,7 +2252,7 @@ D. rasional nilai","Ketika perusahaan monopolistik telah memaksimalkan keuntunga
 A. harga ditetapkan sama dengan biaya marginal, menghasilkan nol keuntungan ekonomis.
 B. output ditetapkan ketika harga sama dengan biaya total rata-rata.
 C. harga ditetapkan di atas biaya marginal, menghasilkan inefisiensi alokatif.
-D. setiap keuntungan jangka pendek akan hilang dengan masuknya perusahaan baru dalam jangka panjang.",,
+D. setiap keuntungan jangka pendek akan hilang dengan masuknya perusahaan baru dalam jangka panjang.",1,
 p0022,"Tegangan sinusoidal jala-jala PLN memiliki nilai puncak sekitar 311 V. Nilai rms tegangan tersebut kira-kira
 A. 311 V
 B. 220 V
@@ -2261,4 +2261,4 @@ D. 155 V","Dalam kondisi tegangan berlebih, impedans yang dihasilkan alat pembat
 A. tinggi.
 B. rendah.
 C. sedang.
-D. tak terbatas.",,
+D. tak terbatas.",0,

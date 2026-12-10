@@ -1,0 +1,907 @@
+pair_id,soal_kueri,soal_kandidat,skor,catatan
+p0061,"Menurut Situational Crisis Communication Theory (Coombs), untuk krisis yang terjadi karena kelalaian organisasi yang sebenarnya dapat dicegah, strategi respons yang dianjurkan adalah
+A. deny, misalnya menyerang penuduh
+B. diam sepenuhnya
+C. diminish, misalnya menyalahkan cuaca
+D. rebuild, misalnya permintaan maaf dan kompensasi","Bagian ________ dari kampanye PR mencakup perencanaan strategi respons secara proaktif, menerapkan strategi tersebut jika terjadi krisis, mengevaluasi respons krisis, dan merevisi strategi respons awal dalam upaya memperbaiki krisis di masa depan.
+A. masalah publik
+B. manajemen krisis
+C. hubungan konsumen
+D. hubungan masyarakat",,
+p0034,"Menurut teorema Gauss–Markov, jika asumsi klasik terpenuhi maka estimator OLS bersifat
+A. selalu berdistribusi seragam
+B. konsisten hanya pada sampel kecil
+C. BLUE (Best Linear Unbiased Estimator)
+D. bias tetapi efisien","Termasuk nilai tertunda yang relevan pada variabel dependen pada sisi kanan persamaan regresi dapat menyebabkan yang mana dari berikut ini?
+A. Estimasi koefisien yang bias tetapi konsisten
+B. Estimasi koefisien yang bias dan tidak konsisten
+C. Estimasi koefisien yang tidak bias tetapi tidak konsisten
+D. Estimasi koefisien yang tidak bias dan konsisten tetapi tidak efisien.",,
+p0238,"Determinan matriks A = [[1, 2, 0], [0, 3, 1], [2, 0, 1]] adalah
+A. −1
+B. 3
+C. 7
+D. 5","Jika I != A != -I, di mana I adalah matriks identitas dan A matriks riil 2 x 2. Jika A = A^(-1), maka jejak A adalah
+A. 2
+B. 1
+C. 0
+D. -1",,
+p0130,"Produsen pakaian olahraga membagi pasar berdasarkan gaya hidup aktif, minat petualangan, dan nilai kesehatan konsumen. Dasar segmentasi ini adalah
+A. psikografis
+B. perilaku penggunaan
+C. demografis
+D. geografis","Manakah dari berikut ini yang merupakan tiga kelompok besar kriteria segmentasi karakteristik organisasi?
+A. Ukuran organisasi, jenis industri, dan gender.
+B. Kriteria psikografis, pembeli, dan perilaku.
+C. Ukuran organisasi, jenis industri, dan lokasi geografis.
+D. Bukan dari salah satu di atas.",,
+p0086,"Turunan dari f(x) = x² sin x adalah
+A. x² cos x
+B. 2x sin x − x² cos x
+C. 2x sin x + x² cos x
+D. 2x cos x","Kurva y = (sin x + cos x)^4 dan y = (sin x - cos x)^4 bersinggungan dengan x = 0. Jika a adalah nilai positif terkecil dari x yang menjadi tempat persinggungan berikutnya dari kurva-kurva ini, tentukan area di antara kurva-kurva ini dari x = 0 to x = a.
+A. 2
+B. π
+C. 4
+D. 3π/2",,
+p0025,"Tegangan sinusoidal jala-jala PLN memiliki nilai puncak sekitar 311 V. Nilai rms tegangan tersebut kira-kira
+A. 311 V
+B. 220 V
+C. 440 V
+D. 155 V","Besaran analog listrik untuk elemen pegas (K) dalam analogi gaya-tegangan adalah
+A. L
+B. R
+C. 1/C
+D. C",,
+p0087,"Turunan dari f(x) = x² sin x adalah
+A. x² cos x
+B. 2x sin x − x² cos x
+C. 2x sin x + x² cos x
+D. 2x cos x","Manakah dari pernyataan berikut yang merupakan persamaan garis tangen pada grafik y = x + e^x at x = 0 ?
+A. y = 2x + 1
+B. y = 2x
+C. y = x + 2
+D. y = x + 1",,
+p0232,"Penambahan salt acak pada setiap kata sandi sebelum di-hash bertujuan utama untuk
+A. mempercepat proses verifikasi login
+B. menggagalkan serangan rainbow table dan membuat hash kata sandi yang sama menjadi berbeda
+C. menggantikan kebutuhan fungsi hash kriptografis
+D. memungkinkan kata sandi didekripsi kembali oleh admin","Misalkan HH adalah fungsi hash Merkle-Damgard berupa H:X^{\leq L} \to TH:X^≤L  →T. Buat MAC dari HH ini sebagai berikut: \ \ S(k,m) = H(k \| m)  S(k,m)=H(k∥m). Mac ini tidak aman karena:
+A. Dengan H(k \| m)H(k∥m), siapa saja dapat menghitung H(w \| k \| m \| \text{PB})H(w∥k∥m∥PB) untuk ww apa pun
+B. Dengan H(k \| m)H(k∥m), siapa saja dapat menghitung H(k \| m \| w)H(k∥m∥w) untuk ww apa pun
+C. Dengan H(k \| m)H(k∥m), siapa saja dapat menghitung H(k \| m \| \text{PB} \| w)H(k∥m∥PB∥w) untuk ww apa pun
+D. Siapa saja dapat menghitung H( k \| m )H(k∥m) untuk mm apa pun",,
+p0068,"Model PR yang menggunakan riset untuk memahami publik dan bertujuan mencapai saling pengertian, sehingga organisasi pun bersedia berubah, adalah
+A. two-way asymmetrical
+B. two-way symmetrical
+C. public information
+D. press agentry/publicity","Segmentasi populasi ke dalam psikografis, demografi, dan geodemografi sangat penting dalam spesialisasi hubungan masyarakat yang mana?
+A. Manajemen masalah
+B. Hubungan investor
+C. Public affair
+D. Komunikasi pemasaran",,
+p0245,"Perspektif yang menekankan bahwa individu bertindak berdasarkan makna yang muncul dari interaksi sosial, dengan tokoh George Herbert Mead dan Herbert Blumer, adalah
+A. fungsionalisme struktural
+B. interaksionisme simbolik
+C. strukturalisme
+D. teori konflik","Teori keseimbangan perubahan sosial menekankan
+A. globalisasi 
+B. stabilitas dan struktur masyarakat
+C. sekularisme dan mekanisasi
+D. industrialisasi",,
+p0236,"Determinan matriks A = [[1, 2, 0], [0, 3, 1], [2, 0, 1]] adalah
+A. −1
+B. 3
+C. 7
+D. 5","Misalkan A adalah matriks 2x2 riil. Pernyataan berikut manakah yang harus benar? 
+I. Semua entri A^2 adalah nonnegatif. 
+II. Determinan A^2 adalah nonnegatif. 
+III. Jika A memiliki dua nilai eigen yang berbeda, maka A^2 memiliki dua nilai eigen yang berbeda.
+A. Aku hanya
+B. II hanya
+C. Hanya III
+D. Hanya II dan III",,
+p0024,"Tegangan sinusoidal jala-jala PLN memiliki nilai puncak sekitar 311 V. Nilai rms tegangan tersebut kira-kira
+A. 311 V
+B. 220 V
+C. 440 V
+D. 155 V","Sinyal sinusoidal adalah sinyal analog, karena
+A. dapat bernilai antara puncak negatif dan positif
+B. bernilai negatif untuk satu setengah siklus
+C. sinyalnya positif untuk satu setengah siklus
+D. bernilai positif, juga negatif",,
+p0070,"Model PR yang menggunakan riset untuk memahami publik dan bertujuan mencapai saling pengertian, sehingga organisasi pun bersedia berubah, adalah
+A. two-way asymmetrical
+B. two-way symmetrical
+C. public information
+D. press agentry/publicity","Dalam bidang humas manakah yang mungkin melibatkan lobi?
+A. Perusahaan
+B. Hubungan keuangan
+C. Public affair
+D. Bisnis ke bisnis",,
+p0196,"Seorang pedagang memilih lokasi berjualan setelah menghitung jumlah pengunjung dan biaya sewa untuk memaksimalkan keuntungan. Menurut Max Weber, ini termasuk tindakan
+A. rasional instrumental
+B. tradisional
+C. afektif
+D. rasional nilai","Penulis mana yang paling diasosiasikan dengan struktur birokrasi?
+A. Henry Fayol
+B. Max Weber
+C. Adam Smith
+D. Mary Parker Follett",,
+p0226,"Orde elemen 8 dalam grup Z₁₂ terhadap penjumlahan modulo 12 adalah
+A. 4
+B. 8
+C. 3
+D. 12","Unsur (4, 2) dari Z_12 x Z_8 mempunyai orde
+A. 4
+B. 8
+C. 12
+D. 6",,
+p0135,"Pada regresi logistik, jika nilai w·x + b untuk suatu sampel sama dengan 0, probabilitas sampel tersebut masuk kelas positif adalah
+A. 0
+B. 0,5
+C. 0,73
+D. 1","Pernyataan mana yang salah tentang sampel acak sederhana?
+A. Sampel harus berukuran besar secara wajar agar dianggap sebagai sampel acak sederhana.
+B. Inspeksi sampel tidak memberikan indikasi apakah hal tersebut merupakan sampel acak sederhana atau bukan.
+C. Atribut sampel acak sederhana dapat sangat berbeda dari atribut populasi.
+D. Setiap elemen populasi memiliki peluang yang sama untuk dipilih.",,
+p0065,"Menurut Situational Crisis Communication Theory (Coombs), untuk krisis yang terjadi karena kelalaian organisasi yang sebenarnya dapat dicegah, strategi respons yang dianjurkan adalah
+A. deny, misalnya menyerang penuduh
+B. diam sepenuhnya
+C. diminish, misalnya menyalahkan cuaca
+D. rebuild, misalnya permintaan maaf dan kompensasi","Apa itu peretasan etis?
+A. “Peretasan” etika sehingga mereka membenarkan perilaku egois yang tidak diinginkan
+B. Peretasan sistem (misalnya, selama pengujian penetrasi) untuk mengungkap kerentanan sehingga dapat diperbaiki, daripada dieksploitasi
+C. Meretas sistem yang dijalankan oleh orang-orang yang etikanya tidak Anda setujui
+D. Istilah slang untuk pengembangan perangkat lunak yang cepat, misalnya sebagai bagian dari hackathon",,
+p0088,"Turunan dari f(x) = x² sin x adalah
+A. x² cos x
+B. 2x sin x − x² cos x
+C. 2x sin x + x² cos x
+D. 2x cos x","Ada berapa bilangan positif x yang memenuhi persamaan cos(97x) = x?
+A. 1
+B. 15
+C. 31
+D. 49",,
+p0089,"Turunan dari f(x) = x² sin x adalah
+A. x² cos x
+B. 2x sin x − x² cos x
+C. 2x sin x + x² cos x
+D. 2x cos x","Ada berapa akar riil yang dimiliki polinomial 2x^5 + 8x - 7?
+A. Tidak ada
+B. Satu
+C. Dua
+D. Tiga",,
+p0022,"Tegangan sinusoidal jala-jala PLN memiliki nilai puncak sekitar 311 V. Nilai rms tegangan tersebut kira-kira
+A. 311 V
+B. 220 V
+C. 440 V
+D. 155 V","Dalam kondisi tegangan berlebih, impedans yang dihasilkan alat pembatas tegangan adalah
+A. tinggi.
+B. rendah.
+C. sedang.
+D. tak terbatas.",,
+p0041,"Menurut prinsip perbedaan (difference principle) John Rawls, ketimpangan sosial-ekonomi dapat dibenarkan jika
+A. memberi manfaat terbesar bagi pihak yang paling kurang beruntung
+B. dihasilkan melalui pasar bebas
+C. disetujui mayoritas pemegang saham
+D. meningkatkan total laba perusahaan","Menurut Evan dan Freeman (1993), Prinsip ________ dan Prinsip _______ dapat digunakan dalam situasi tertentu untuk menentukan siapa yang termasuk dalam _______.
+A. Hak Perusahaan, Efek Perusahaan, Pemangku Kepentingan
+B. Penyangkalan perusahaan, Efek perusahaan, Pemangku kepentingan
+C. Hak Perusahaan, Tanggung Jawab Perusahaan, Pemangku Kepentingan
+D. Hak perusahaan, Efek perusahaan, Pemegang Saham",,
+p0019,"Sel darah merah dimasukkan ke dalam larutan hipotonik. Yang akan terjadi adalah
+A. sel menggembung dan dapat pecah (lisis) karena air masuk
+B. sel mengkerut karena air keluar
+C. sel tidak berubah karena tekanan seimbang
+D. sel menyerap zat terlarut secara aktif","Manakah dari sel tanaman berikut yang mengalami kematian sel terprogram agar dapat berfungsi?
+A. Anggota tabung saringan floem
+B. Anggota pembuluh xilem
+C. Sel pelindung stomata
+D. Sel tudung akar",,
+p0162,"Biaya tetap sebuah usaha Rp100 ribu dan biaya variabel Rp10 ribu per unit. Pada produksi 20 unit, biaya rata-rata total (ATC) adalah
+A. Rp10 ribu
+B. Rp15 ribu
+C. Rp300 ribu
+D. Rp5 ribu","Dalam jangka pendek, sebuah perusahaan menggunakan tenaga kerja dan modal untuk memproduksi gadget. Jika harga modal tahunan meningkat, apa yang akan terjadi pada kurva biaya jangka pendek?
+A. Kurva biaya marginal dan biaya variabel rata-rata akan bergeser ke atas.
+B. Kurva biaya tetap rata-rata dan biaya total rata-rata akan bergeser ke atas.
+C. Kurva biaya marginal dan biaya tetap rata-rata akan bergeser ke atas.
+D. Kurva biaya marginal, biaya tetap rata-rata, biaya variabel rata-rata, dan biaya total rata-rata semuanya akan bergeser ke atas.",,
+p0042,"Menurut prinsip perbedaan (difference principle) John Rawls, ketimpangan sosial-ekonomi dapat dibenarkan jika
+A. memberi manfaat terbesar bagi pihak yang paling kurang beruntung
+B. dihasilkan melalui pasar bebas
+C. disetujui mayoritas pemegang saham
+D. meningkatkan total laba perusahaan","Menurut Rawls, istilah “keadilan yang adil” menunjukkan gagasan bahwa prinsip keadilan disetujui dalam posisi awal yang _____.
+A. rasional
+B. buatan
+C. konstitusional
+D. adil",,
+p0018,"Sel darah merah dimasukkan ke dalam larutan hipotonik. Yang akan terjadi adalah
+A. sel menggembung dan dapat pecah (lisis) karena air masuk
+B. sel mengkerut karena air keluar
+C. sel tidak berubah karena tekanan seimbang
+D. sel menyerap zat terlarut secara aktif","Dua jenis sel tumbuhan xilem yang menyediakan dukungan dan menghantarkan air dan mineral adalah
+A. kolenkim dan sklerenkim
+B. anggota tabung saringan dan sel-sel pendamping
+C. trakeid dan elemen-elemen pembuluh
+D. elemen-elemen pembuluh dan sel-sel pendamping",,
+p0090,"Turunan dari f(x) = x² sin x adalah
+A. x² cos x
+B. 2x sin x − x² cos x
+C. 2x sin x + x² cos x
+D. 2x cos x","Dalam ruang xyz, koordinat titik manakah pada bidang 2x + y + 3z = 3 yang paling dekat dengan aslinya?
+A. (0, 0, 1)
+B. (3/7, 3/14, 9/14)
+C. (7/15, 8/15, 1/15)
+D. (5/6, 1/3, 1/3)",,
+p0152,"Rasio cadangan wajib perbankan 10%. Jika ada setoran baru Rp100 miliar dan bank meminjamkan seluruh kelebihan cadangannya, jumlah maksimum uang giral yang dapat tercipta adalah
+A. Rp100 miliar
+B. Rp10 miliar
+C. Rp110 miliar
+D. Rp1.000 miliar","Jika rasio cadangan adalah 10 persen dan nasabah baru menyetor $500, berapakah jumlah maksimum uang yang tercipta?
+A. $500
+B. $4.500
+C. $5,000
+D. $50",,
+p0200,"Seorang pedagang memilih lokasi berjualan setelah menghitung jumlah pengunjung dan biaya sewa untuk memaksimalkan keuntungan. Menurut Max Weber, ini termasuk tindakan
+A. rasional instrumental
+B. tradisional
+C. afektif
+D. rasional nilai","Bagi perusahaan persaingan sempurna, keputusan untuk menutup pasar guna memaksimalkan keuntungan dibuat ketika harga
+A. berada di bawah biaya total rata-rata minimum.
+B. lebih besar dari biaya variabel rata-rata minimum, tetapi lebih rendah dari biaya total rata-rata minimum.
+C. berada di bawah biaya variabel rata-rata minimum.
+D. sama dengan biaya total rata-rata minimum.",,
+p0153,"Rasio cadangan wajib perbankan 10%. Jika ada setoran baru Rp100 miliar dan bank meminjamkan seluruh kelebihan cadangannya, jumlah maksimum uang giral yang dapat tercipta adalah
+A. Rp100 miliar
+B. Rp10 miliar
+C. Rp110 miliar
+D. Rp1.000 miliar","Asumsikan bank komersial tidak menyimpan kelebihan cadangan, dan cadangan wajib adalah 20%. Berapa banyak uang yang diciptakan dalam bentuk pinjaman baru dari semua bank setelah bank tersebut menerima setoran sebesar $1.000?
+A. $800
+B. $1,000
+C. $4,000
+D. $5,000",,
+p0079,"Asas bahwa setiap perjanjian yang berlaku mengikat para pihak dan harus dilaksanakan dengan itikad baik disebut
+A. rebus sic stantibus
+B. pacta sunt servanda
+C. res judicata
+D. jus cogens","Apa yang dimaksud dengan perjanjian yang dilaksanakan sendiri?
+A. Perjanjian yang dilaksanakan sendiri hanya digunakan pihak eksekutif
+B. Perjanjian yang dilaksanakan sendiri cukup jelas dan tepat sehingga tidak memerlukan tindakan penerapan lebih lanjut
+C. Dilaksanakan sendiri bergantung pada penerapan langkah yang ditetapkan dalam perjanjian itu sendiri
+D. Perjanjian yang dilaksanakan sendiri mengikuti doktrin transformasi",,
+p0098,"Algoritma berikut yang termasuk kriptografi kunci publik (asimetris) adalah
+A. 3DES
+B. AES
+C. DES
+D. RSA","Tanda tangan digital memerlukan
+A. Sistem kunci pribadi
+B. Sistem kunci bersama
+C. Sistem kunci publik
+D. Semua jawaban benar",,
+p0100,"Algoritma berikut yang termasuk kriptografi kunci publik (asimetris) adalah
+A. 3DES
+B. AES
+C. DES
+D. RSA","Bentuk enkripsi apa yang digunakan WPA?
+A. Kunci bersama
+B. LEAP
+C. TKIP
+D. AES",,
+p0155,"Rasio cadangan wajib perbankan 10%. Jika ada setoran baru Rp100 miliar dan bank meminjamkan seluruh kelebihan cadangannya, jumlah maksimum uang giral yang dapat tercipta adalah
+A. Rp100 miliar
+B. Rp10 miliar
+C. Rp110 miliar
+D. Rp1.000 miliar","Kemampuan sistem perbankan cadangan fraksional untuk menciptakan uang akan berkurang jika
+A. rumah tangga yang meminjam menyetor kembali seluruh jumlah pinjamannya ke bank.
+B. bank memiliki kelebihan cadangan.
+C. bank meminjamkan seluruh kelebihan cadangan kepada nasabah yang meminjam.
+D. rumah tangga meningkatkan simpanan giro di bank.",,
+p0228,"Orde elemen 8 dalam grup Z₁₂ terhadap penjumlahan modulo 12 adalah
+A. 4
+B. 8
+C. 3
+D. 12","Himpunan bilangan bulat Z dengan operasi biner ""*"" didefinisikan sebagai a*b =a +b+ 1 untuk a, b dalam Z, adalah grup. Unsur identitas grup ini adalah
+A. 0
+B. 1
+C. -1
+D. 12",,
+p0243,"Perspektif yang menekankan bahwa individu bertindak berdasarkan makna yang muncul dari interaksi sosial, dengan tokoh George Herbert Mead dan Herbert Blumer, adalah
+A. fungsionalisme struktural
+B. interaksionisme simbolik
+C. strukturalisme
+D. teori konflik","Dalam teori Interaksionis Simbolik, Mead mendefinisikan 'orang lain yang digeneralisasikan' sebagai:
+A. kelompok teori struktural masyarakat yang ditentangnya
+B. kesan keseluruhan tentang diri kita yang kita coba berikan kepada orang lain
+C. seorang tokoh penting di masa kanak-kanak yang mengajarkan kita nilai-nilai umum masyarakat
+D. gambaran tentang bagaimana orang-orang di masyarakat luas mungkin memandang perilaku kita",,
+p0043,"Menurut prinsip perbedaan (difference principle) John Rawls, ketimpangan sosial-ekonomi dapat dibenarkan jika
+A. memberi manfaat terbesar bagi pihak yang paling kurang beruntung
+B. dihasilkan melalui pasar bebas
+C. disetujui mayoritas pemegang saham
+D. meningkatkan total laba perusahaan","Manajer dipercayakan untuk menjalankan perusahaan demi kepentingan terbaik ________. Secara khusus, mereka mempunyai kewajiban untuk bertindak demi kepentingan perusahaan, serta kewajiban ________ dan _______.
+A. Pemegang Saham, Kepedulian dan Keterampilan, Ketekunan
+B. Pemangku Kepentingan, Kepedulian dan Keterampilan, Ketekunan
+C. Pemegang Saham, Kepentingan Pribadi, Ketekunan
+D. Pemangku kepentingan, Kepedulian dan keterampilan, Kepentingan pribadi",,
+p0099,"Algoritma berikut yang termasuk kriptografi kunci publik (asimetris) adalah
+A. 3DES
+B. AES
+C. DES
+D. RSA","Eksploitasi bug Heartbleed memungkinkan
+A. menimpa kunci kriptografi dalam memori
+B. sejenis injeksi kode
+C. membaca di luar batas buffer
+D. serangan string format",,
+p0230,"Orde elemen 8 dalam grup Z₁₂ terhadap penjumlahan modulo 12 adalah
+A. 4
+B. 8
+C. 3
+D. 12","Pernyataan 1 | Jika suatu grup mempunyai unsur dengan orde 15, grup tersebut harus mempunyai minimal 8 unsur dengan orde 15. Pernyataan 2 | Jika suatu grup mempunyai lebih dari 8 unsur dengan orde 15, grup tersebut harus mempunyai minimal 16 unsur dengan orde 15.
+A. Benar, Benar
+B. Salah, Salah
+C. Benar, Salah
+D. Salah, Benar",,
+p0066,"Model PR yang menggunakan riset untuk memahami publik dan bertujuan mencapai saling pengertian, sehingga organisasi pun bersedia berubah, adalah
+A. two-way asymmetrical
+B. two-way symmetrical
+C. public information
+D. press agentry/publicity","Bidang hubungan masyarakat manakah yang menangani isu-isu yang muncul dan potensi dampaknya terhadap suatu organisasi?
+A. Opini publik
+B. Manajemen masalah
+C. Public affair
+D. Pelobian",,
+p0067,"Model PR yang menggunakan riset untuk memahami publik dan bertujuan mencapai saling pengertian, sehingga organisasi pun bersedia berubah, adalah
+A. two-way asymmetrical
+B. two-way symmetrical
+C. public information
+D. press agentry/publicity","Manakah pernyataan yang benar tentang model hubungan masyarakat sistem terbuka dalam suatu organisasi?
+A. Model ini beradaptasi dengan perubahan lingkungan organisasi.
+B. Model ini mengadopsi kebijakan transparansi untuk membangun kepercayaan publik.
+C. Model ini berfokus pada menghilangkan hambatan komunikasi antar divisi bisnisnya.
+D. Model ini sering berkomunikasi dengan publiknya untuk melakukan perubahan di luar organisasi.",,
+p0189,"Seorang manajer mewakili perusahaan dalam perundingan kontrak dengan serikat pekerja. Menurut Mintzberg, peran ini termasuk kelompok peran
+A. teknis
+B. pengambilan keputusan (decisional)
+C. antarpribadi (interpersonal)
+D. informasional","Manakah yang tidak menjadi bagian dari aliran utama yang diidentifikasi oleh March (1988) dalam pengambilan keputusan di lingkungan yang sangat ambigu?
+A. Ekspektasi
+B. Peluang pilihan
+C. Masalah
+D. Solusi",,
+p0233,"Penambahan salt acak pada setiap kata sandi sebelum di-hash bertujuan utama untuk
+A. mempercepat proses verifikasi login
+B. menggagalkan serangan rainbow table dan membuat hash kata sandi yang sama menjadi berbeda
+C. menggantikan kebutuhan fungsi hash kriptografis
+D. memungkinkan kata sandi didekripsi kembali oleh admin","Dalam makalah Brumley dan Boneh tentang serangan saluran sisi, mengapa blinding mencegah keberhasilan serangan pengaturan waktu?
+A. Blinding mencegah server menggunakan optimasi CRT, yang penting untuk serangan pengaturan waktu.
+B. Blinding mengubah bilangan prima p dan q yang digunakan, sehingga oknum tidak dapat mengetahui nilai p dan q server yang sebenarnya.
+C. Blinding mengacak ciphertext yang sedang didekripsi, sehingga mengaburkan korelasi antara input oknum dan perbedaan waktu.
+D. Blinding menambah jumlah waktu acak pada dekripsi karena perkalian dan pembagian dengan nilai acak blinding r, sehingga mengaburkan perbedaan waktu yang digunakan dalam serangan.",,
+p0163,"Biaya tetap sebuah usaha Rp100 ribu dan biaya variabel Rp10 ribu per unit. Pada produksi 20 unit, biaya rata-rata total (ATC) adalah
+A. Rp10 ribu
+B. Rp15 ribu
+C. Rp300 ribu
+D. Rp5 ribu","Manakah dari pernyataan berikut yang tidak benar tentang skala ekonomi?
+A. Skala ekonomi dikaitkan dengan peningkatan output produksi.
+B. Skala ekonomi dikaitkan dengan kenaikan atau peningkatan porsi kurva biaya total rata-rata (ATC).
+C. Skala ekonomi dikaitkan dengan menurun atau mengecilnya bagian kurva ATC.
+D. Skala ekonomi menghasilkan penurunan biaya rata-rata per unit.",,
+p0134,"Pada regresi logistik, jika nilai w·x + b untuk suatu sampel sama dengan 0, probabilitas sampel tersebut masuk kelas positif adalah
+A. 0
+B. 0,5
+C. 0,73
+D. 1","Dua kelas mengikuti ujian yang sama. Misalkan suatu nilai tertentu berada pada persentil ke-40 untuk kelas pertama dan pada persentil ke-80 untuk kelas kedua. Manakah dari kesimpulan berikut yang paling masuk akal?
+A. Siswa di kelas pertama umumnya mendapat nilai lebih tinggi daripada siswa di kelas kedua.
+B. Siswa di kelas kedua umumnya mendapat nilai lebih tinggi daripada siswa di kelas pertama.
+C. Nilai pada persentil ke-20 untuk kelas pertama berada pada persentil ke-40 untuk kelas kedua.
+D. Nilai pada persentil ke-50 untuk kelas pertama berada pada persentil ke-90 untuk kelas kedua.",,
+p0227,"Orde elemen 8 dalam grup Z₁₂ terhadap penjumlahan modulo 12 adalah
+A. 4
+B. 8
+C. 3
+D. 12","Pernyataan 1 | Setiap elemen dari suatu grup menghasilkan subgrup siklik dari grup tersebut. Pernyataan 2 | Grup simetri S_10 memiliki 10 elemen.
+A. Itu benar
+B. Salah, Salah
+C. Benar, Salah
+D. Salah, Benar",,
+p0020,"Sel darah merah dimasukkan ke dalam larutan hipotonik. Yang akan terjadi adalah
+A. sel menggembung dan dapat pecah (lisis) karena air masuk
+B. sel mengkerut karena air keluar
+C. sel tidak berubah karena tekanan seimbang
+D. sel menyerap zat terlarut secara aktif","Molekul fluoresens berukuran 1.000 dalton yang disuntikkan ke dalam satu sel teramati memasuki sel di dekatnya dengan melewati
+A. desmosom titik
+B. desmosom sabuk
+C. persimpangan celah
+D. persimpangan ketat",,
+p0128,"Produsen pakaian olahraga membagi pasar berdasarkan gaya hidup aktif, minat petualangan, dan nilai kesehatan konsumen. Dasar segmentasi ini adalah
+A. psikografis
+B. perilaku penggunaan
+C. demografis
+D. geografis","Siklus kehidupan keluarga:
+A. Merupakan cara untuk menerapkan segmentasi psikografis.
+B. Merupakan proses pembentukan dan pembubaran keluarga.
+C. Memberikan gambaran mengenai hubungan antara usia, pekerjaan, pendapatan, dan tempat tinggal.
+D. Terdiri dari 11 tahap pertumbuhan pribadi dari bayi hingga pensiun.",,
+p0198,"Seorang pedagang memilih lokasi berjualan setelah menghitung jumlah pengunjung dan biaya sewa untuk memaksimalkan keuntungan. Menurut Max Weber, ini termasuk tindakan
+A. rasional instrumental
+B. tradisional
+C. afektif
+D. rasional nilai","Ketika perusahaan monopolistik telah memaksimalkan keuntungan,
+A. harga ditetapkan sama dengan biaya marginal, menghasilkan nol keuntungan ekonomis.
+B. output ditetapkan ketika harga sama dengan biaya total rata-rata.
+C. harga ditetapkan di atas biaya marginal, menghasilkan inefisiensi alokatif.
+D. setiap keuntungan jangka pendek akan hilang dengan masuknya perusahaan baru dalam jangka panjang.",,
+p0076,"Asas bahwa setiap perjanjian yang berlaku mengikat para pihak dan harus dilaksanakan dengan itikad baik disebut
+A. rebus sic stantibus
+B. pacta sunt servanda
+C. res judicata
+D. jus cogens","Apa makna prinsip ‘pacta sunt servanda’?
+A. Para pihak dalam perjanjian harus mengetahui ketentuannya dan tidak salah menafsirkannya
+B. Para pihak dalam perjanjian harus menjaga objek dan tujuan perjanjian tersebut
+C. Para pihak dalam perjanjian harus mematuhi ketentuannya dengan iktikad baik
+D. Para pihak dalam perjanjian tidak boleh melanggar ketentuan paling penting dari perjanjian tersebut",,
+p0151,"Rasio cadangan wajib perbankan 10%. Jika ada setoran baru Rp100 miliar dan bank meminjamkan seluruh kelebihan cadangannya, jumlah maksimum uang giral yang dapat tercipta adalah
+A. Rp100 miliar
+B. Rp10 miliar
+C. Rp110 miliar
+D. Rp1.000 miliar","Jika PDB Riil = $200 miliar dan indeks harga = 200, maka PDB Nominal adalah
+A. $4 miliar
+B. $400 miliar
+C. $200 miliar
+D. $2 miliar",,
+p0187,"Seorang manajer mewakili perusahaan dalam perundingan kontrak dengan serikat pekerja. Menurut Mintzberg, peran ini termasuk kelompok peran
+A. teknis
+B. pengambilan keputusan (decisional)
+C. antarpribadi (interpersonal)
+D. informasional","Apa yang mendasari pengambilan keputusan intuitif?
+A. Tebak menebak
+B. Judi
+C. Insting
+D. Rasionalitas",,
+p0237,"Determinan matriks A = [[1, 2, 0], [0, 3, 1], [2, 0, 1]] adalah
+A. −1
+B. 3
+C. 7
+D. 5","Misalkan A adalah matriks 3 × 3 sehingga det(A − λI) = −λ^3 + 3λ^2 + λ − 3, di mana I adalah matriks identitas 3 × 3. Manakah dari berikut ini yang BENAR tentang A?
+I. Jejak A adalah 3.
+II. Penentu A adalah −3.
+III. Matriks A memiliki nilai eigen −3 dan 1.
+A. I saja
+B. II saja
+C. III saja
+D. I dan II saja",,
+p0032,"Menurut teorema Gauss–Markov, jika asumsi klasik terpenuhi maka estimator OLS bersifat
+A. selalu berdistribusi seragam
+B. konsisten hanya pada sampel kecil
+C. BLUE (Best Linear Unbiased Estimator)
+D. bias tetapi efisien","Jika estimator disebut konsisten, maka disiratkan bahwa
+A. Rata-rata, perkiraan nilai koefisien akan sama dengan nilai sejati
+B. Estimator OLS tidak bias dan tidak ada estimator tidak bias lainnya yang memiliki varians yang lebih kecil
+C. Estimasi akan berkumpul dengan nilai sejati saat ukuran sampel bertambah
+D. Estimasi koefisien akan sedekat mungkin dengan nilai sejatinya untuk sampel yang kecil dan besar.",,
+p0017,"Sel darah merah dimasukkan ke dalam larutan hipotonik. Yang akan terjadi adalah
+A. sel menggembung dan dapat pecah (lisis) karena air masuk
+B. sel mengkerut karena air keluar
+C. sel tidak berubah karena tekanan seimbang
+D. sel menyerap zat terlarut secara aktif","Sel-sel kanker yang dibiakkan dalam kultur serupa dengan sel-sel normal yang dibiakkan dalam kultur yaitu
+A. membelah dalam jumlah tidak terbatas
+B. tidak menunjukkan inhibisi kontak
+C. memerlukan permukaan perlekatan agar dapat tumbuh
+D. berproliferasi dengan kerapatan sel yang sama",,
+p0069,"Model PR yang menggunakan riset untuk memahami publik dan bertujuan mencapai saling pengertian, sehingga organisasi pun bersedia berubah, adalah
+A. two-way asymmetrical
+B. two-way symmetrical
+C. public information
+D. press agentry/publicity","Pernyataan mana yang TIDAK benar untuk manajemen masalah dan manajemen krisis?
+A. Keduanya memerlukan pemantauan riset.
+B. Keduanya menghadapi risiko akut.
+C. Praktik organisasi baru dikembangkan sebagai hasil dari masing-masing hal.
+D. Keduanya berpotensi merusak reputasi organisasi.",,
+p0062,"Menurut Situational Crisis Communication Theory (Coombs), untuk krisis yang terjadi karena kelalaian organisasi yang sebenarnya dapat dicegah, strategi respons yang dianjurkan adalah
+A. deny, misalnya menyerang penuduh
+B. diam sepenuhnya
+C. diminish, misalnya menyalahkan cuaca
+D. rebuild, misalnya permintaan maaf dan kompensasi","Misalnya A adalah himpunan terbatas dengan m elemen, dan misalnya B adalah himpunan terbatas dengan n elemen. Jumlah fungsi berbeda yang memetakan A ke B adalah
+A. n^m
+B. n!/(n - m)!
+C. n!
+D. n!/(m!(n - m)!)",,
+p0096,"Algoritma berikut yang termasuk kriptografi kunci publik (asimetris) adalah
+A. 3DES
+B. AES
+C. DES
+D. RSA","Enkripsi kunci publik lebih menguntungkan dibandingkan Kriptografi kunci Simetris karena
+A. Cepat
+B. Penyimpanan
+C. Pertukaran kunci
+D. Panjang kunci",,
+p0080,"Asas bahwa setiap perjanjian yang berlaku mengikat para pihak dan harus dilaksanakan dengan itikad baik disebut
+A. rebus sic stantibus
+B. pacta sunt servanda
+C. res judicata
+D. jus cogens","Apakah terdapat batasan penerapan pasal 103 Piagam PBB?
+A. Tidak, tidak ada batasan pasal 103
+B. Ya, Pasal 103 tidak dapat mengalahkan perjanjian multilateral
+C. Ya, pasal 103 Piagam PBB tidak dapat mengalahkan norma jus cogens
+D. Ya, apabila kasus diajukan ke ICJ, pasal 103 tidak lagi berlaku",,
+p0077,"Asas bahwa setiap perjanjian yang berlaku mengikat para pihak dan harus dilaksanakan dengan itikad baik disebut
+A. rebus sic stantibus
+B. pacta sunt servanda
+C. res judicata
+D. jus cogens","Apakah tindakan sementara yang dikeluarkan ICJ mengikat para pihak?
+A. Tidak, menurut penafsiran literal dari ketentuan Negara Bagian yang terkait, tindakan sementara tersebut tidak mengikat
+B. Tidak, kecuali jika para pihak telah menyetujuinya sebelumnya
+C. Bergantung pada Pengadilan apakah tindakan sementara tersebut akan mengikat
+D. Ya, telah dimiliki secara konsisten oleh Pengadilan sejak kasus La Grand (2001) bahwa tindakan tersebut bersifat mengikat",,
+p0016,"Sel darah merah dimasukkan ke dalam larutan hipotonik. Yang akan terjadi adalah
+A. sel menggembung dan dapat pecah (lisis) karena air masuk
+B. sel mengkerut karena air keluar
+C. sel tidak berubah karena tekanan seimbang
+D. sel menyerap zat terlarut secara aktif","Manakah dari pernyataan berikut ini yang tepat terkait teori kohesi-tegangan untuk naiknya air di dalam xilem?
+A. Penguapan air dari sel-sel mesofil daun menghasilkan tegangan dalam kolom air.
+B. Air bergerak dari daerah sumber dengan tekanan hidrostatis tinggi ke daerah pengendapan dengan tekanan hidrostatis rendah.
+C. Kohesi molekul-molekul air bertanggung jawab terhadap pembentukan emboli (gelembung udara) di dalam kolom air.
+D. Sel-sel hidup pada xilem menyediakan saluran utama untuk naiknya air.",,
+p0242,"Perspektif yang menekankan bahwa individu bertindak berdasarkan makna yang muncul dari interaksi sosial, dengan tokoh George Herbert Mead dan Herbert Blumer, adalah
+A. fungsionalisme struktural
+B. interaksionisme simbolik
+C. strukturalisme
+D. teori konflik","Manakah dari teori berikut yang berfokus pada bagaimana masyarakat mengatur kegiatan yang diperlukan untuk menjaga ketertiban dan stabilitas?
+A. Fungsionalisme
+B. Interaksionisme
+C. Teori pilihan rasional
+D. Teori konflik",,
+p0240,"Determinan matriks A = [[1, 2, 0], [0, 3, 1], [2, 0, 1]] adalah
+A. −1
+B. 3
+C. 7
+D. 5","Jika A adalah matrik 2 kali 2 yang (i, j) entrinya sama dengan i + j, dan B adalah matriks 3 kali 3 yang (i, j) entrinya sama dengan i + j, temukan nilai jumlah detA + detB.
+A. -2
+B. -1
+C. 0
+D. 2",,
+p0210,"Pengemudi memasang sabuk pengaman agar bunyi alarm di dasbor berhenti, sehingga perilaku memakai sabuk makin sering. Proses ini merupakan contoh
+A. hukuman positif
+B. penguatan positif
+C. hukuman negatif
+D. penguatan negatif","Karena Jake, andalan tim, terlambat berlatih bola basket, Pelatih Peterson mencadangkannya untuk kuarter babak pertama pertandingan berikutnya. Jake pun tepat waktu untuk sisa musim ini. Pelatih Peterson telah menggunakan
+A. hukuman positif.
+B. penguatan negatif.
+C. pemodelan.
+D. omission training.",,
+p0190,"Seorang manajer mewakili perusahaan dalam perundingan kontrak dengan serikat pekerja. Menurut Mintzberg, peran ini termasuk kelompok peran
+A. teknis
+B. pengambilan keputusan (decisional)
+C. antarpribadi (interpersonal)
+D. informasional","Menurut Belbin (1981) seseorang yang ekstrovert dan antusias cocok dengan peran apa?
+A. Koordinator
+B. Pembentuk
+C. Penyelidik sumber daya
+D. Pelaksana",,
+p0044,"Menurut prinsip perbedaan (difference principle) John Rawls, ketimpangan sosial-ekonomi dapat dibenarkan jika
+A. memberi manfaat terbesar bagi pihak yang paling kurang beruntung
+B. dihasilkan melalui pasar bebas
+C. disetujui mayoritas pemegang saham
+D. meningkatkan total laba perusahaan","Manakah dari berikut ini yang bukan merupakan alasan untuk mengembangkan inisiatif CSR?
+A. Perusahaan memiliki tanggung jawab besar daripada sekedar memproduksi penawaran demi mendapatkan profit.
+B. Perusahaan memiliki konstituen pemangku kepentingan yang lebih luas katimbang konstituen pemegang saham saja.
+C. Dampak perusahaan hanya terbatas pada transaksi pasar yang sederhana.
+D. Perusahaan melayani nilai kemanusiaan yang lebih luas, tidak semata-mata berfokus pada nilai ekonomi.",,
+p0199,"Seorang pedagang memilih lokasi berjualan setelah menghitung jumlah pengunjung dan biaya sewa untuk memaksimalkan keuntungan. Menurut Max Weber, ini termasuk tindakan
+A. rasional instrumental
+B. tradisional
+C. afektif
+D. rasional nilai","Perusahaan dengan struktur pasar berikut memaksimalkan keuntungan dengan produksi di mana biaya marginal sama dengan pendapatan marginal, jika memungkinkan. I. Persaingan sempurna II. Oligopoli. III. Monopoli IV. Persaingan monopolistik
+A. Hanya I
+B. I dan II saja
+C. I dan III saja
+D. I, II, III dan IV",,
+p0235,"Penambahan salt acak pada setiap kata sandi sebelum di-hash bertujuan utama untuk
+A. mempercepat proses verifikasi login
+B. menggagalkan serangan rainbow table dan membuat hash kata sandi yang sama menjadi berbeda
+C. menggantikan kebutuhan fungsi hash kriptografis
+D. memungkinkan kata sandi didekripsi kembali oleh admin","Misalkan kotak pencarian suatu aplikasi dapat memuat maksimal 200 kata, dan Anda telah memasukkan lebih dari 200 kata dan menekan tombol pencarian; sistemnya crash. Biasanya, hal ini karena __________ terbatas
+A. buffer
+B. penyimpanan eksternal
+C. daya pemrosesan
+D. penyimpanan lokal",,
+p0164,"Biaya tetap sebuah usaha Rp100 ribu dan biaya variabel Rp10 ribu per unit. Pada produksi 20 unit, biaya rata-rata total (ATC) adalah
+A. Rp10 ribu
+B. Rp15 ribu
+C. Rp300 ribu
+D. Rp5 ribu","Biaya marginal selalu bersinggungan dengan biaya variabel rata-rata pada
+A. kuantitas yang memaksimalkan keuntungan
+B. minimum biaya marginal
+C. maksimum biaya variabel rata-rata
+D. minimum biaya variabel rata-rata",,
+p0165,"Biaya tetap sebuah usaha Rp100 ribu dan biaya variabel Rp10 ribu per unit. Pada produksi 20 unit, biaya rata-rata total (ATC) adalah
+A. Rp10 ribu
+B. Rp15 ribu
+C. Rp300 ribu
+D. Rp5 ribu","Biaya marjinal (marginal cost/MC) sama dengan biaya variabel rata-rata (average variable cost/AVC) dan rata-rata total biaya (average total cost/ATC) ketika:
+A. biaya marjinal (MC) bersinggungan dengan AVC dan ATC pada titik maksimal.
+B. ATC dan ATC bersinggungan dengan MC pada titik maksimalnya.
+C. MC bersinggungan dengan AVC dan ATC pada titik maksimalnya.
+D. ATC dan ATC bersinggungan dengan MC pada titik minimalnya.",,
+p0126,"Produsen pakaian olahraga membagi pasar berdasarkan gaya hidup aktif, minat petualangan, dan nilai kesehatan konsumen. Dasar segmentasi ini adalah
+A. psikografis
+B. perilaku penggunaan
+C. demografis
+D. geografis","Segmentasi psikografis didasarkan pada:
+A. Sisi kuantitatif analisis demografi konsumen.
+B. Sisi kuantitatif analisis geografi konsumen.
+C. Pola tempat tinggal individu dan preferensi siklus hidup.
+D. Orang berkelompok menurut karakteristik, nilai, dan gaya hidup psikologis mereka.",,
+p0234,"Penambahan salt acak pada setiap kata sandi sebelum di-hash bertujuan utama untuk
+A. mempercepat proses verifikasi login
+B. menggagalkan serangan rainbow table dan membuat hash kata sandi yang sama menjadi berbeda
+C. menggantikan kebutuhan fungsi hash kriptografis
+D. memungkinkan kata sandi didekripsi kembali oleh admin","Pesan harus dienkripsi di situs pengirim dan didekripsi di
+A. Situs Pengirim
+B. Situs
+C. Situs Penerima
+D. Konferensi",,
+p0063,"Menurut Situational Crisis Communication Theory (Coombs), untuk krisis yang terjadi karena kelalaian organisasi yang sebenarnya dapat dicegah, strategi respons yang dianjurkan adalah
+A. deny, misalnya menyerang penuduh
+B. diam sepenuhnya
+C. diminish, misalnya menyalahkan cuaca
+D. rebuild, misalnya permintaan maaf dan kompensasi","Apa yang dimaksud dengan ""diam-diam"" selama tes penetrasi?
+A. Menjalankan tes dari lokasi yang dirahasiakan
+B. Menggunakan enkripsi selama pengujian untuk membuat sumber serangan tidak dapat ditentukan
+C. Melakukan pengujian penetrasi tanpa sepengetahuan organisasi target
+D. Berhati-hati untuk menghindari yang mungkin menarik perhatian selama aktivitas uji penetrasi, misalnya oleh operator atau layanan IDS",,
+p0206,"Pengemudi memasang sabuk pengaman agar bunyi alarm di dasbor berhenti, sehingga perilaku memakai sabuk makin sering. Proses ini merupakan contoh
+A. hukuman positif
+B. penguatan positif
+C. hukuman negatif
+D. penguatan negatif","Dalam pengasuhan time-out, seorang anak pengganggu yang ingin tetap mengikuti kelasnya dikeluarkan dari kelas. Ini memberi contoh
+A. penguatan positif
+B. penguatan negatif
+C. hukuman negatif
+D. pelatihan kelalaian",,
+p0031,"Menurut teorema Gauss–Markov, jika asumsi klasik terpenuhi maka estimator OLS bersifat
+A. selalu berdistribusi seragam
+B. konsisten hanya pada sampel kecil
+C. BLUE (Best Linear Unbiased Estimator)
+D. bias tetapi efisien","Akan seperti apa properti estimator OLS jika terdapat multikolinieritas?
+A. Properti akan konsisten, tidak bias dan efisien
+B. Properti akan konsisten dan tidak bias tetapi tidak efisien
+C. Properti akan konsisten tetapi tidak tidak bias
+D. Properti tidak akan konsisten",,
+p0231,"Penambahan salt acak pada setiap kata sandi sebelum di-hash bertujuan utama untuk
+A. mempercepat proses verifikasi login
+B. menggagalkan serangan rainbow table dan membuat hash kata sandi yang sama menjadi berbeda
+C. menggantikan kebutuhan fungsi hash kriptografis
+D. memungkinkan kata sandi didekripsi kembali oleh admin","Digest yang dibuat oleh fungsi hash biasanya disebut
+A. Modication detection code (MDC)
+B. Ubah koneksi autentikasi
+C. Kontrol autentikasi pesan
+D. Cipher autentikasi pesan",,
+p0078,"Asas bahwa setiap perjanjian yang berlaku mengikat para pihak dan harus dilaksanakan dengan itikad baik disebut
+A. rebus sic stantibus
+B. pacta sunt servanda
+C. res judicata
+D. jus cogens","Kapan reservasi dianggap tidak sah berdasarkan hukum perjanjian?
+A. Reservasi tidak sah apabila mayoritas para pihak Negara Bagian menolaknya
+B. Reservasi tidak sah hanya apabila pengadilan internasional mengatakan demikian
+C. Reservasi tidak sah hanya apabila tidak sesuai dengan norma hukum internasional yang harus ditaati (jus cogens)
+D. Reservasi tidak sah apabila tidak sesuai dengan objek dan tujuan perjanjian",,
+p0127,"Produsen pakaian olahraga membagi pasar berdasarkan gaya hidup aktif, minat petualangan, dan nilai kesehatan konsumen. Dasar segmentasi ini adalah
+A. psikografis
+B. perilaku penggunaan
+C. demografis
+D. geografis","Manakah dari berikut ini yang bukan merupakan dasar yang berguna untuk melakukan segmentasi karakteristik organisasi?
+A. Berdasarkan omset.
+B. Berdasarkan lokasi geografis.
+C. Berdasarkan ukuran organisasi.
+D. Berdasarkan jenis industri.",,
+p0154,"Rasio cadangan wajib perbankan 10%. Jika ada setoran baru Rp100 miliar dan bank meminjamkan seluruh kelebihan cadangannya, jumlah maksimum uang giral yang dapat tercipta adalah
+A. Rp100 miliar
+B. Rp10 miliar
+C. Rp110 miliar
+D. Rp1.000 miliar","Misalkan rasio cadangan adalah 0,1. Jika sebuah bank mendapatkan deposito $200, berapakah jumlah maksimum yang dapat dipinjamkan?
+A. $20
+B. $180
+C. $2.000
+D. Lebih besar dari $200 tetapi kurang dari $500",,
+p0045,"Menurut prinsip perbedaan (difference principle) John Rawls, ketimpangan sosial-ekonomi dapat dibenarkan jika
+A. memberi manfaat terbesar bagi pihak yang paling kurang beruntung
+B. dihasilkan melalui pasar bebas
+C. disetujui mayoritas pemegang saham
+D. meningkatkan total laba perusahaan","Apa istilah untuk proses yang memungkinkan organisasi untuk menilai dan menunjukkan manfaat dan batasan sosial, ekonomi, dan lingkungannya?
+A. Rencana sosial
+B. Strategi sosial
+C. Audit sosial
+D. Akun sosial",,
+p0035,"Menurut teorema Gauss–Markov, jika asumsi klasik terpenuhi maka estimator OLS bersifat
+A. selalu berdistribusi seragam
+B. konsisten hanya pada sampel kecil
+C. BLUE (Best Linear Unbiased Estimator)
+D. bias tetapi efisien","Lalu apa konsekuensinya bagi penduga OLS apabila heteroskedastisitas hadir dalam model regresi tetapi diabaikan?
+A. Itu akan bias
+B. Ini akan menjadi tidak konsisten
+C. Ini akan menjadi tidak efisien
+D. Semua (a), (b) dan (c) akan benar.",,
+p0023,"Tegangan sinusoidal jala-jala PLN memiliki nilai puncak sekitar 311 V. Nilai rms tegangan tersebut kira-kira
+A. 311 V
+B. 220 V
+C. 440 V
+D. 155 V","Manakah dari berikut ini yang merupakan elemen aktif?
+A. Sumber tegangan
+B. Sumber arus
+C. Keduanya
+D. Tidak ada jawaban yang benar.",,
+p0131,"Pada regresi logistik, jika nilai w·x + b untuk suatu sampel sama dengan 0, probabilitas sampel tersebut masuk kelas positif adalah
+A. 0
+B. 0,5
+C. 0,73
+D. 1","Mengingat sampel memiliki simpangan baku sama dengan nol, manakah pernyataan berikut yang benar?
+A. Simpangan baku populasi juga nol.
+B. Rata-rata sampel dan median sampel adalah sama.
+C. Sampel mungkin memiliki outlier.
+D. Populasinya memiliki sebaran yang simetris.",,
+p0207,"Pengemudi memasang sabuk pengaman agar bunyi alarm di dasbor berhenti, sehingga perilaku memakai sabuk makin sering. Proses ini merupakan contoh
+A. hukuman positif
+B. penguatan positif
+C. hukuman negatif
+D. penguatan negatif","Ketidakberdayaan yang dipelajari adalah contoh dari kekuatan
+A. ekspektasi
+B. penguatan positif
+C. penguatan negatif
+D. Pengondisian klasik",,
+p0229,"Orde elemen 8 dalam grup Z₁₂ terhadap penjumlahan modulo 12 adalah
+A. 4
+B. 8
+C. 3
+D. 12","Pernyataan 1 | Jika aH merupakan elemen dari grup faktor, maka |aH| membagi |a|. Pernyataan 2 | Jika H dan K merupakan subgrup dari G, maka HK merupakan subgrup dari G.
+A. Itu benar
+B. Salah, Salah
+C. Benar, Salah
+D. Salah, Benar",,
+p0186,"Seorang manajer mewakili perusahaan dalam perundingan kontrak dengan serikat pekerja. Menurut Mintzberg, peran ini termasuk kelompok peran
+A. teknis
+B. pengambilan keputusan (decisional)
+C. antarpribadi (interpersonal)
+D. informasional","Oonomi pekerja dalam pengambilan keputusan merupakan contoh dari apa?
+A. kebebasan pekerja
+B. Negosiasi pekerja yang lebih luas
+C. Pemberdayaan pekerja
+D. Peningkatan daya pekerja",,
+p0161,"Biaya tetap sebuah usaha Rp100 ribu dan biaya variabel Rp10 ribu per unit. Pada produksi 20 unit, biaya rata-rata total (ATC) adalah
+A. Rp10 ribu
+B. Rp15 ribu
+C. Rp300 ribu
+D. Rp5 ribu","Manakah dari hal-hal berikut ini yang benar?
+A. Biaya total rata-rata = total biaya tetap dibagi jumlah unit yang diproduksi.
+B. Biaya total rata-rata = biaya variabel rata-rata dibagi dengan jumlah unit yang diproduksi.
+C. Biaya total rata-rata = biaya variabel rata-rata ditambah biaya marginal.
+D. Biaya total rata-rata = biaya variabel rata-rata ditambah biaya tetap rata-rata.",,
+p0129,"Produsen pakaian olahraga membagi pasar berdasarkan gaya hidup aktif, minat petualangan, dan nilai kesehatan konsumen. Dasar segmentasi ini adalah
+A. psikografis
+B. perilaku penggunaan
+C. demografis
+D. geografis","Agar efektif, proses segmentasi pasar harus memenuhi persyaratan dasar berikut yang mana?
+A. Perusahaan harus menghindari pemfokusan pada non-variabel, misalnya profitabilitas dan volume.
+B. Segmen pasar harus memiliki daya dan ukuran pembelian yang dapat diukur.
+C. Perusahaan harus memperluas kemampuannya melampaui kapabilitas pemasarannya untuk menangkap pasar yang semakin tumbuh.
+D. Segmen pasar harus mencerminkan perubahan sikap dan gaya hidup masyarakat.",,
+p0188,"Seorang manajer mewakili perusahaan dalam perundingan kontrak dengan serikat pekerja. Menurut Mintzberg, peran ini termasuk kelompok peran
+A. teknis
+B. pengambilan keputusan (decisional)
+C. antarpribadi (interpersonal)
+D. informasional","Apa istilah untuk serangkaian perilaku dan tugas yang diharapkan dilakukan oleh seorang anggota kelompok karena dia adalah anggota kelompok?
+A. peran-peran grup
+B. kerja sama tim virtual
+C. Sinergi
+D. Pembuatan peran",,
+p0021,"Tegangan sinusoidal jala-jala PLN memiliki nilai puncak sekitar 311 V. Nilai rms tegangan tersebut kira-kira
+A. 311 V
+B. 220 V
+C. 440 V
+D. 155 V","Sebuah step-up chopper mempunyai tegangan input 110 V dan tegangan output 150 V. Nilai siklus pakainya adalah
+A. 0,32.
+B. 0,67.
+C. 0,45.
+D. 0,27",,
+p0033,"Menurut teorema Gauss–Markov, jika asumsi klasik terpenuhi maka estimator OLS bersifat
+A. selalu berdistribusi seragam
+B. konsisten hanya pada sampel kecil
+C. BLUE (Best Linear Unbiased Estimator)
+D. bias tetapi efisien","Jika estimator disebut memiliki varians minimum, manakah dari pernyataan berikut yang TIDAK tersirat?
+A. Probabilitas bahwa estimasi sangat jauh dari nilainya yang benar diminimalkan
+B. Estimator efisien
+C. Estimator tersebut akan disebut “terbaik”
+D. Estimator tersebut akan selalu tidak bias",,
+p0097,"Algoritma berikut yang termasuk kriptografi kunci publik (asimetris) adalah
+A. 3DES
+B. AES
+C. DES
+D. RSA","Untuk memverifikasi tanda tangan digital, kita memerlukan
+A. Kunci Pribadi Pengirim
+B. Kunci Publik Pengirim
+C. Kunci Pribadi Penerima
+D. Kunci Publik Penerima",,
+p0241,"Perspektif yang menekankan bahwa individu bertindak berdasarkan makna yang muncul dari interaksi sosial, dengan tokoh George Herbert Mead dan Herbert Blumer, adalah
+A. fungsionalisme struktural
+B. interaksionisme simbolik
+C. strukturalisme
+D. teori konflik","Manakah dari perspektif sosiologi berikut yang memandang masyarakat sebagai suatu sistem yang terdiri dari bagian-bagian yang saling bergantung dan terkoordinasi?
+A. Fungsionalisme
+B. Teori konflik
+C. Interaksionisme simbolik
+D. Teori peran",,
+p0239,"Determinan matriks A = [[1, 2, 0], [0, 3, 1], [2, 0, 1]] adalah
+A. −1
+B. 3
+C. 7
+D. 5","Misalkan A dan B adalah matriks tidak dapat dibalikkan n x n, di mana n > 1, dan I adalah matriks identitas n x n. Jika A dan B adalah matriks yang serupa, manakah dari pernyataan di bawah yang pasti benar?	I. A - 2I dan B - 2I adalah matriks yang serupa. II. A dan B memiliki jejak yang sama.	 III. A^-1 dan B^-1 adalah matriks serupa.
+A. I saja
+B. II saja
+C. III saja
+D. I, II, dan III",,
+p0133,"Pada regresi logistik, jika nilai w·x + b untuk suatu sampel sama dengan 0, probabilitas sampel tersebut masuk kelas positif adalah
+A. 0
+B. 0,5
+C. 0,73
+D. 1","""Uji hipotesis menghasilkan nilai P 0,20."" Manakah dari berikut ini yang paling menggambarkan maksud pernyataan ini?
+A. Probabilitas mendapatkan temuan yang setidaknya sama ekstremnya dengan temuan yang diperoleh secara kebetulan jika hipotesis nihilnya benar adalah 0,20.
+B. Probabilitas mendapatkan temuan yang setidaknya sama ekstremnya dengan temuan yang diperoleh secara kebetulan dari pengambilan sampel acak berulang adalah 0,20.
+C. Probabilitas adalah 0,20 bahwa temuan kita signifikan.
+D. Probabilitas mendapatkan temuan ini adalah 0,20.",,
+p0244,"Perspektif yang menekankan bahwa individu bertindak berdasarkan makna yang muncul dari interaksi sosial, dengan tokoh George Herbert Mead dan Herbert Blumer, adalah
+A. fungsionalisme struktural
+B. interaksionisme simbolik
+C. strukturalisme
+D. teori konflik","Kaum Struktural-Fungsionalis menggambarkan masyarakat sebagai:
+A. jaringan interaksi yang kompleks pada tingkat mikro
+B. sumber konflik, kesenjangan, dan keterasingan
+C. struktur hubungan sosial yang tidak stabil
+D. kerangka normatif peran dan institusi",,
+p0064,"Menurut Situational Crisis Communication Theory (Coombs), untuk krisis yang terjadi karena kelalaian organisasi yang sebenarnya dapat dicegah, strategi respons yang dianjurkan adalah
+A. deny, misalnya menyerang penuduh
+B. diam sepenuhnya
+C. diminish, misalnya menyalahkan cuaca
+D. rebuild, misalnya permintaan maaf dan kompensasi","Misalnya k >= 2. Misalnya L adalah himpunan string dalam {0, 1}^* sehingga x \dalam L jika dan hanya jika jumlah 0 dalam x dapat dibagi oleh k dan jumlah 1 dalam x adalah ganjil. Jumlah minimum keadaan dalam automasi terbatas deterministik (DFA) yang mengenali L adalah
+A. k + 2
+B. 2k
+C. k log k
+D. k^2",,
+p0208,"Pengemudi memasang sabuk pengaman agar bunyi alarm di dasbor berhenti, sehingga perilaku memakai sabuk makin sering. Proses ini merupakan contoh
+A. hukuman positif
+B. penguatan positif
+C. hukuman negatif
+D. penguatan negatif","Apa perbedaan utama antara penguatan negatif dan hukuman?
+A. Hukuman digunakan pada hewan bukan manusia, dan penguatan negatif digunakan pada manusia.
+B. Penguatan negatif digunakan dalam pengondisian klasik, dan hukuman digunakan dalam pengondisian operan.
+C. Hukuman terutama digunakan ketika melatih organisme untuk melakukan suatu perilaku dan penguatan negatif digunakan untuk melatih organisme agar berhenti melakukan suatu perilaku.
+D. Hukuman mengurangi frekuensi suatu perilaku dan penguatan negatif meningkatkan frekuensi suatu perilaku.",,
+p0132,"Pada regresi logistik, jika nilai w·x + b untuk suatu sampel sama dengan 0, probabilitas sampel tersebut masuk kelas positif adalah
+A. 0
+B. 0,5
+C. 0,73
+D. 1","Manakah dari hal-hal berikut yang menggambarkan teorema limit pusat? I. Rerata distribusi sampel x- sama dengan rerata populasi. II. Simpangan baku distribusi sampel x- sama dengan simpangan baku x- dibagi akar kuadrat ukuran sampel. III. Jika ukuran sampel besar, bentuk distribusi sampel x- kurang lebih normal.
+A. I saja
+B. I & II saja
+C. II saja
+D. III saja",,
+p0209,"Pengemudi memasang sabuk pengaman agar bunyi alarm di dasbor berhenti, sehingga perilaku memakai sabuk makin sering. Proses ini merupakan contoh
+A. hukuman positif
+B. penguatan positif
+C. hukuman negatif
+D. penguatan negatif","Menghukum anak selama dua minggu setelah anak tersebut berperilaku buruk adalah salah satu contoh dari
+A. avoidant attachment (perilaku penghindaran)
+B. hukuman negatif
+C. pembelajaran kepatuhan
+D. penguatan negatif",,
+p0197,"Seorang pedagang memilih lokasi berjualan setelah menghitung jumlah pengunjung dan biaya sewa untuk memaksimalkan keuntungan. Menurut Max Weber, ini termasuk tindakan
+A. rasional instrumental
+B. tradisional
+C. afektif
+D. rasional nilai","Biaya marginal selalu bersinggungan dengan biaya variabel rata-rata pada
+A. kuantitas yang memaksimalkan keuntungan
+B. minimum biaya marginal
+C. maksimum biaya variabel rata-rata
+D. minimum biaya variabel rata-rata",,
