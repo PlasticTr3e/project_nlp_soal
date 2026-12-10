@@ -1,1 +1,36 @@
 sample_id,alasan
+college_biology/test/19,"T1: kata 'tertinggi' hilang, pertanyaan jadi tidak menanyakan apa-apa"
+electrical_engineering/test/141,"K1: faktor umpan balik osilator jembatan Wien = 1/3 (opsi A), bukan 1/2"
+electrical_engineering/test/19,T1: 'volume sumber terpicu' seharusnya tegangan picu; 'garis lurus 130' tanpa keterangan kemiringan
+electrical_engineering/test/82,"T1: tri-state diterjemahkan 'tiga fase' (istilah sistem daya, maknanya lain)"
+econometrics/test/10,"T1: 'preferred to pure simulation' jadi 'memurnikan simulasi'; butir (iii) 'unknown' jadi 'diketahui', sehingga kunci B tidak lagi cocok"
+econometrics/test/73,"T1: LSDV jadi 'variabel contoh kuadrat terkecil', opsi benar tidak dikenali"
+business_ethics/test/19,"D1: daftar pernyataan 1-4 hilang, opsi '1,2,3' tidak bisa dijawab"
+business_ethics/test/91,"D1: daftar pernyataan 1-3 hilang, opsi '1,2' tidak bisa dijawab"
+business_ethics/test/70,"D1: daftar pernyataan 1-4 hilang, opsi '1,3,4' tidak bisa dijawab"
+college_physics/test/99,"T1: 'relative to the plane' (pesawat) jadi 'relatif terhadap bidang', kerangka acuan berubah"
+public_relations/test/13,"A1: fakta jumlah koran regional di Inggris (khas negara asing, bukan konsep)"
+public_relations/test/106,A1: Biro Audit Sirkulasi (lembaga AS)
+international_law/test/45,"T1: 'act of state' jadi 'Undang-undang doktrin Negara Bagian'/'gugatan', opsi tidak bermakna"
+international_law/test/47,A1: inkorporasi kejahatan kebiasaan ke hukum domestik Inggris
+international_law/test/81,"K1: fakta usang, Dewan Eropa beranggota 46 negara sejak Rusia dikeluarkan (2022)"
+college_mathematics/test/54,"K1: n = 12 juga punya tepat dua grup abelian (Z12, Z2xZ6), jadi ada 2 jawaban benar"
+college_mathematics/test/92,"D1: pecahan rusak jadi tanggal Excel (2-Jan, 12-Jul, 8-May, 3-Feb)"
+college_mathematics/test/48,T1: 'power series' jadi 'rangkaian day'
+college_mathematics/test/11,"D1: pecahan rusak jadi tanggal Excel (Jan-64, 4-Jan, 8-Mar)"
+computer_security/test/53,"K1: subkunci tiap putaran DES 48 bit (opsi C), bukan 56"
+college_chemistry/test/31,"K1: 500 MHz = 16,85 mT = 0,01667 cm-1 (opsi B), bukan C"
+college_chemistry/test/65,"T1: opsi C ('keduanya diketahui pasti') diterjemahkan jadi semakna dengan D, sehingga 2 opsi benar"
+college_chemistry/test/54,"K1: McConnell rho = 21,9/~23 G ≈ 0,95 (opsi A), bukan 0,15"
+college_chemistry/test/92,"K1: diradikal J>>a terkopel ke 4 N setara, jadi 2(4)(1)+1 = 9 garis (opsi B), bukan 7"
+astronomy/test/77,"K1: fakta usang, Pluto punya 5 satelit (Charon + 4 kecil); tidak ada opsi yang benar"
+sociology/test/20,A1: kebijakan pendidikan Partai Buruh Baru dan LEA (khas Inggris)
+sociology/test/16,K1: tipe ke-4 Weber adalah tindakan afektif (opsi B); kunci A 'berpengaruh' salah terjemah dan salah kunci
+sociology/test/108,A1: angka statistik studi Booth tentang kemiskinan London (khas Inggris)
+high_school_psychology/test/132,D1: daftar isyarat I/II/III tidak ada
+high_school_psychology/test/6,L1: murni statistika (ukuran penyebaran)
+professional_psychology/test/579,L1: murni statistika (daya uji)
+professional_psychology/test/78,L1: murni statistika (ANOVA faktorial)
+professional_psychology/test/79,T1: opsi kunci D tidak bisa dipahami ('kekurangan penggunaan dalam perbandingan penanda tenaga kerja...')
+professional_psychology/test/356,D1: opsi kunci D berisi '#NAMA?' (error Excel)
+high_school_statistics/test/181,"K1: jawaban benar B (distribusi gaji menceng, n=20 melanggar asumsi normal); kunci D tidak relevan"

@@ -73,6 +73,10 @@ def render_question_card(row: dict, header: str, show_source: bool = True) -> No
         st.markdown("\n".join(f"- **{l}.** {row['options'][l]}" for l in "ABCD"))
         with st.expander("Lihat kunci jawaban"):
             st.write(f"**Kunci:** {row['answer']}")
+            if row.get("kunci_diverifikasi"):
+                st.caption("✅ Kunci sudah dicek tim (audit).")
+            else:
+                st.caption("⚠️ Kunci dari sumber data, belum diverifikasi tim (audit sampel menemukan ±5% kunci keliru).")
             if show_source:
                 st.caption(f"Sumber: {row.get('origin', '')} | lisensi {row.get('license', '')} | id `{row['sample_id']}`")
 
@@ -147,7 +151,8 @@ def tab_katalog(pipe) -> None:
     for _, row in view.iloc[(page - 1) * per_page: page * per_page].iterrows():
         render_question_card(
             {"question": row["question"], "options": {l: row[f"option_{l.lower()}"] for l in "ABCD"}, "answer": row["answer"],
-             "origin": row["origin"], "license": row["license"], "sample_id": row["sample_id"]},
+             "origin": row["origin"], "license": row["license"], "sample_id": row["sample_id"],
+             "kunci_diverifikasi": bool(row.get("kunci_diverifikasi", False))},
             f"**{row['course_label']}** - {row['rumpun']}",
         )
 

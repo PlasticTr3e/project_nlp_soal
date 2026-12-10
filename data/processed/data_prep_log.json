@@ -2,10 +2,16 @@
   "gmmlu_rows_all_subjects": 14327,
   "gmmlu_rows_25_subjects": 4864,
   "dropped_culturally_sensitive": 190,
-  "dropped_audit": 0,
-  "audit_status": "BELUM DIAUDIT (audit_buang.csv kosong)",
-  "dropped_exact_duplicates": 28,
-  "dropped_near_duplicates": 52,
+  "dropped_audit": 35,
+  "audit_status": "audit_buang.csv diterapkan",
+  "audited_kept_verified": 215,
+  "dropped_auto_detected": 19,
+  "dropped_auto_detected_by_reason": {
+    "D1-auto: daftar pernyataan 1-4 hilang": 11,
+    "D1-auto: pecahan berubah jadi tanggal Excel": 8
+  },
+  "dropped_exact_duplicates": 27,
+  "dropped_near_duplicates": 51,
   "near_duplicates_cross_course": 0,
   "ood_pool_size": 1500,
   "ood_pool_per_subject": {
@@ -19,9 +25,11 @@
   },
   "ood_val": 115,
   "ood_test": 116,
-  "test_asli": "belum ada (data/manual/test_asli.csv)",
-  "train": 3215,
-  "val": 689,
-  "test_terj": 690,
-  "catalog": 4594
+  "test_asli": 230,
+  "test_asli_flagged_mirip": 0,
+  "test_asli_courses_below_10": {},
+  "train": 3179,
+  "val": 681,
+  "test_terj": 682,
+  "catalog": 4542
 }

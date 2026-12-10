@@ -348,6 +348,7 @@ class QuestionRetriever:
                         "D": str(row["option_d"]),
                     },
                     "answer": str(row["answer"]),
+                    "kunci_diverifikasi": bool(row.get("kunci_diverifikasi", False)),
                 }
             )
             if len(results) >= top_k:

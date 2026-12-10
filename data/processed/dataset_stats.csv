@@ -1,25 +1,25 @@
-rumpun,course_label,test_terj,train,val,TOTAL
-Ekonomi & Bisnis,Ekonometrika,18,83,18,119
-Ekonomi & Bisnis,Etika Bisnis,14,68,15,97
-Ekonomi & Bisnis,Manajemen Pemasaran,35,164,35,234
-Ekonomi & Bisnis,Pengantar Ekonomi Makro,58,270,57,385
-Ekonomi & Bisnis,Pengantar Ekonomi Mikro,37,169,36,242
-Ekonomi & Bisnis,Pengantar Manajemen,15,69,15,99
-Informatika,Algoritma & Struktur Data,15,73,16,104
-Informatika,Keamanan Komputer,15,73,16,104
-Informatika,Logika,35,160,34,229
-Informatika,Pembelajaran Mesin,18,81,17,116
-Matematika & Statistika,Kalkulus & Aljabar Linear,16,73,15,104
-Matematika & Statistika,Statistika Dasar,33,152,32,217
-Matematika & Statistika,Struktur Aljabar,15,71,16,102
-Psikologi,Psikologi Umum,169,786,169,1124
-Sains,Biologi Umum,22,104,22,148
-Sains,Fisika Dasar,13,62,14,89
-Sains,Kimia Dasar,15,72,16,103
-Sains,Pengantar Astronomi,24,109,23,156
-Sosial & Humaniora,Hubungan Masyarakat,15,74,16,105
-Sosial & Humaniora,Hukum Internasional,17,78,17,112
-Sosial & Humaniora,Pengantar Filsafat,41,193,41,275
-Sosial & Humaniora,Pengantar Sosiologi,28,127,27,182
-Teknik Elektro,Dasar Teknik Elektro,22,104,22,148
-TOTAL,,690,3215,689,4594
+rumpun,course_label,test_asli,test_terj,train,val,TOTAL
+Ekonomi & Bisnis,Ekonometrika,10,17,82,18,127
+Ekonomi & Bisnis,Etika Bisnis,10,12,58,13,93
+Ekonomi & Bisnis,Manajemen Pemasaran,10,35,164,35,244
+Ekonomi & Bisnis,Pengantar Ekonomi Makro,10,58,270,57,395
+Ekonomi & Bisnis,Pengantar Ekonomi Mikro,10,37,169,36,252
+Ekonomi & Bisnis,Pengantar Manajemen,10,15,69,15,109
+Informatika,Algoritma & Struktur Data,10,15,71,16,112
+Informatika,Keamanan Komputer,10,15,72,16,113
+Informatika,Logika,10,35,160,34,239
+Informatika,Pembelajaran Mesin,10,18,81,17,126
+Matematika & Statistika,Kalkulus & Aljabar Linear,10,14,66,14,104
+Matematika & Statistika,Statistika Dasar,10,33,151,32,226
+Matematika & Statistika,Struktur Aljabar,10,15,71,16,112
+Psikologi,Psikologi Umum,10,169,782,167,1128
+Sains,Biologi Umum,10,22,103,22,157
+Sains,Fisika Dasar,10,13,62,13,98
+Sains,Kimia Dasar,10,15,70,15,110
+Sains,Pengantar Astronomi,10,23,109,23,165
+Sosial & Humaniora,Hubungan Masyarakat,10,15,73,16,114
+Sosial & Humaniora,Hukum Internasional,10,16,76,17,119
+Sosial & Humaniora,Pengantar Filsafat,10,41,193,41,285
+Sosial & Humaniora,Pengantar Sosiologi,10,27,125,27,189
+Teknik Elektro,Dasar Teknik Elektro,10,22,102,21,155
+TOTAL,,230,682,3179,681,4772

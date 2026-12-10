@@ -1,24 +1,24 @@
 course,rumpun,top_features
-Algoritma & Struktur Data,Informatika,"1,  | tring | n)  | strin | node |  stri | hasa  | omput | nod |  log  | 0000 |  node |  log | ompu | kompu"
-Biologi Umum,Sains,sel  |  sel  | dna |  dna |  dn | sel |  spes | dna  | anama | esie | esies | sies | pesie |  dna  | spesi
-Dasar Teknik Elektro,Teknik Elektro, arus |  aru |  dc | itan |  ar |  digi | digi | digit | igi | igit |  gerb | gerb | gerba | lator | ale
-Ekonometrika,Ekonomi & Bisnis,nol  | odel  | del  |  nol  | odel | model | del |  mode | mode |  nol | nol | enguj | guj | nguj | ol 
-Etika Bisnis,Ekonomi & Bisnis," eti |  etik |  et | an,  | an, | ____  | ___  | __  | l,  | 2,3 | n,  |  ___ |  ____ |  __ | _____"
-Fisika Dasar,Sains," 0, |  hz  | tor  |  atom |  ato |  hz | atom  | erm | tom  | ektr | tor | ebuah | ebua | sebua |  sebu"
-Hubungan Masyarakat,Sosial & Humaniora,mpany | ulisa | pany | lisan | ampa | kampa | panye |  publ |  pub | 200 | edia  |  kamp | ampan | anye | isan 
-Hukum Internasional,Sosial & Humaniora, hak | hak |  hak  | hak  | pasal | negar | egara | egar | asal  | gara | gara  | sal  | rnasi | ernas | neg
-Kalkulus & Aljabar Linear,Matematika & Statistika, +  |  x  |  =  |  rii |  riil | riil | iil | rii |  3  |  v  |  y  | <=  |  <=  |  <= | ruang
-Keamanan Komputer,Informatika,kunci | kunc |  kunc | guna  | una  | unci | unci  |  kun | wpa |  wp |  wpa | nci  | kode  | ci  | ver 
-Kimia Dasar,Sains, mt |  io | ida  | hz  | mt  |  mt  |  sp |  lar |  ion |  laru | dikal | laru | larut | arut | radik
-Logika,Informatika, ⊃  |  ∨  |  •  | liru | kelir | eliru | irua | iruan | elir | kekel | lirua | ruan  |  ajak | ekeli |  aja
-Manajemen Pemasaran,Ekonomi & Bisnis,an. | an.  | n.  | masar | asara | emasa | pemas | asar | i:  | saran | emas | pema | masa | _____ | i. 
-Pembelajaran Mesin,Informatika," p( | 2|  |  2|  |  2| |  1|  | 1|  |  1| |  sv | klas | lasif | asifi | latih | atih | set  | [1,"
-Pengantar Astronomi,Sains,umi | intan |  bum |  bumi | bumi | bum | bint |  bint | binta | bumi  | umi  | batu |  ast |  .. |  ...
-Pengantar Ekonomi Makro,Ekonomi & Bisnis,pdb |  pd |  pdb |  uang |  uan |  ua |  hal  | uang | pdb  |  pdb  | db  | egat  |  akan | agreg | regat
-Pengantar Ekonomi Mikro,Ekonomi & Bisnis,iaya  | upah |  upah | hal-h | al-ha | hal- |  hal- | al-h | -hal | l-h | -hal  | l-hal | l-ha | aya  | -ha
-Pengantar Filsafat,Sosial & Humaniora,__.  | __. | ___. | ____. | ___.  | _.  | mora | moral | oral | urut  | nurut | sen | rut  |  mora | urut
-Pengantar Manajemen,Ekonomi & Bisnis, apa |  apa  |  ap | apa  | pa  | apa | n?  | ima | si? | si?  | akui | al? | al?  | str |  rant
-Pengantar Sosiologi,Sosial & Humaniora,a:  | ues | elas  | hwa:  | wa:  | wa: | ahwa: | hwa: | las  | eja | miski | misk | iski | iskin | atas 
-Psikologi Umum,Psikologi, tes  |  tes | tes  | kor | tes | skor |  skor |  sko |  tera | ia  | ingat | psiko |  sk |  ps |  sele
-Statistika Dasar,Matematika & Statistika," 0, |  =  | acak |  uji | aca |  uj |  baku | baku |  sim | baku  | simpa | 5,  |  simp | simp |  bak"
-Struktur Aljabar,Matematika & Statistika, z_ |  |  |  2  |  1  | grup  | rup  | grup | gru |  temu |  grup |  z  |  gru | temuk | temu |  tem
+Algoritma & Struktur Data,Informatika,2n | pembagi | prosesor | cache | string | node | misalnya | disk | memiliki | notasi | operasi | file | protokol | tautan | log
+Biologi Umum,Sains,dna | sel | tanaman | spesies | konsentrasi | protein | pertumbuhan | enzim | hewan | organisme | kecuali | cleavage | udara | tumbuhan | alel
+Dasar Teknik Elektro,Teknik Elektro,arus | digit | jawaban | lampu | konduktor | dc | instrumen | nand | besaran | keduanya | loop | carrier | belitan | kv | mikroprosesor
+Ekonometrika,Ekonomi & Bisnis,hat | model | iv | stasioner | nol | perhatikan | regresi | ols | persamaan | pengujian | estimator | mean | logit | nilai | kecocokan
+Etika Bisnis,Ekonomi & Bisnis,_______ | ________ | ______ | _________ | etika | berbagai | penentuan | kepentingan | tanggung | perusahaan | integritas | kedekatan | isu | sosial | beralasan
+Fisika Dasar,Sains,suhu | hz | elektron | sebuah | kecepatan | keadaan | konstanta | nm | atom | diam | sebesar | semikonduktor | boson | fluks | energi
+Hubungan Masyarakat,Sosial & Humaniora,kampanye | publik | humas | manakah | penulisan | masyarakat | media | survei | organisasi | audiens | berita | berorientasi | dampak | taktik | hubungan
+Hukum Internasional,Sosial & Humaniora,hak | internasional | negara | perjanjian | pasal | yurisdiksi | pengadilan | icj | pengakuan | bagian | kekebalan | hakim | kemanusiaan | hukum | reparasi
+Kalkulus & Aljabar Linear,Matematika & Statistika,jika | titik | berkelanjutan | misalkan | 32i | riil | 2b | entrinya | peta | kuadran | axa | ada | _p | diekspresikan | pekarangan
+Keamanan Komputer,Informatika,kunci | buffer | autentikasi | trojan | serangan | kueri | keamanan | server | nirkabel | port | overflow | pengirim | aplikasi | kerentanan | lapisan
+Kimia Dasar,Sains,spin | molekul | senyawa | δu | titrasi | kesetimbangan | larutan | silikon | campuran | regang | aq | berapakah | det | infra | mci
+Logika,Informatika,kekeliruan | predikat | ajakan | pilih | terjemahan | pl | silogisme | terbaik | logika | kesimpulan | argumen | tentukan | ekuivokasi | premis | berargumen
+Manajemen Pemasaran,Ekonomi & Bisnis,pemasaran | pelanggan | segmentasi | riset | pembelian | khalayak | merek | ranah | konsumen | pembeli | ini | pencarian | ancaman | layanan | apabila
+Pembelajaran Mesin,Informatika,boolean | klasterisasi | overfitting | linear | dataset | pengklasifikasi | gambar | salah | pelatihan | jaringan | pilihan | pembelajaran | parameter | set | gaussian
+Pengantar Astronomi,Sains,matahari | bintang | bumi | teleskop | lubang | kg | mars | venus | luminositas | kawah | kecerahan | kelvin | planet | juta | astronomi
+Pengantar Ekonomi Makro,Ekonomi & Bisnis,pdb | agregat | uang | as | inflasi | ekonomi | cadangan | phillips | cpi | tabungan | domestik | pengangguran | neraca | bunga | keseimbangan
+Pengantar Ekonomi Mikro,Ekonomi & Bisnis,permintaan | marginal | marjinal | monopoli | batas | ekuilibrium | pasar | mc | total | kompetitif | biaya | barang | kurva | persediaan | nanas
+Pengantar Filsafat,Sosial & Humaniora,_____ | menurut | mengeklaim | jawaban | bahwa | stevenson | kita | moral | mengklaim | hobbes | alam | kant | kebajikan | diderita | menyatakan
+Pengantar Manajemen,Ekonomi & Bisnis,apa | istilah | kontingensi | karakteristik | penulis | perencanaan | strategis | dimaksud | transformasional | pekerja | merupakan | kepemimpinan | rantai | bukan | rasionalitas
+Pengantar Sosiologi,Sosial & Humaniora,masyarakat | kuesioner | triangulasi | kota | kelas | meningkatnya | kesejahteraan | melalui | sosiologi | question | buku | kemiskinan | sosial | mobilitas | menekankan
+Psikologi Umum,Psikologi,tes | psikolog | terutama | klien | skor | psikologi | gangguan | penelitian | terapi | perilaku | paling | stimulus | seleksi | kognitif | mengingat
+Statistika Dasar,Matematika & Statistika,sampel | simpangan | baku | uji | 40 | h0 | acak | korelasinya | survei | eksklusif | saling | perlakuan | poin | terdistribusi | menit
+Struktur Aljabar,Matematika & Statistika,temukan | grup | perkalian | z_2 | simetris | unsur | setiap | salah | gelanggang | 12 | homomorfisme | injektif | direduksi | 19 | z_3

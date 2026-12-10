@@ -1,9 +1,9 @@
 {
   "config": {
-    "analyzer": "char_wb",
+    "analyzer": "word",
     "ngram_range": [
-      3,
-      5
+      1,
+      1
     ],
     "min_df": 1,
     "C": 10.0
@@ -36,36 +36,36 @@
   "baselines_val": [
     {
       "model": "Baseline: kelas terbanyak",
-      "macro_f1": 0.017127799736495388,
-      "accuracy": 0.24528301886792453,
-      "rumpun_accuracy": 0.24528301886792453
+      "macro_f1": 0.017124692370795735,
+      "accuracy": 0.24522760646108663,
+      "rumpun_accuracy": 0.24522760646108663
     },
     {
       "model": "Baseline: TF-IDF + Complement NB",
-      "macro_f1": 0.7569513537035073,
-      "accuracy": 0.7982583454281568,
-      "rumpun_accuracy": 0.8388969521044993
+      "macro_f1": 0.7853753244656165,
+      "accuracy": 0.8252569750367107,
+      "rumpun_accuracy": 0.8781204111600588
     }
   ],
   "svm_val": {
-    "macro_f1": 0.8419929532449717,
-    "accuracy": 0.8606676342525399,
-    "rumpun_accuracy": 0.895500725689405
+    "macro_f1": 0.8412306180204974,
+    "accuracy": 0.8604992657856094,
+    "rumpun_accuracy": 0.920704845814978
   },
   "tau": {
-    "tau_course": 0.5,
-    "tau_rumpun": 0.55,
-    "sim_gate": 0.19677507298178298
+    "tau_course": 0.51,
+    "tau_rumpun": 0.51,
+    "sim_gate": 0.17867264300102023
   },
   "val_status_distribution": {
-    "mata_kuliah": 0.865,
-    "ditolak": 0.103,
-    "rumpun": 0.0319
+    "mata_kuliah": 0.859,
+    "ditolak": 0.0984,
+    "rumpun": 0.0426
   },
-  "latency_ms_per_query_cpu": 5.548,
-  "vocab_size": 78646,
-  "n_train": 3215,
-  "n_val": 689,
-  "split_fingerprint": "5a39d65d601328bc",
+  "latency_ms_per_query_cpu": 3.212,
+  "vocab_size": 11292,
+  "n_train": 3179,
+  "n_val": 681,
+  "split_fingerprint": "81ebe7ba06419eee",
   "sklearn_version": "1.10.0"
 }

@@ -47,6 +47,7 @@ from src.config import (
     OOD_SUBJECTS,
     OOD_TEST_PATH,
     OOD_VAL_PATH,
+    PROCESSED_DIR,
     RANDOM_STATE,
     RUMPUN_LABELS,
     RUMPUN_TO_COURSES,
@@ -65,7 +66,7 @@ from src.features import build_full_text, normalize_text
 COLUMNS = [
     "sample_id", "dataset_source", "origin", "license", "author", "source_split", "split",
     "subject", "course_label", "rumpun", "label_id",
-    "question", "option_a", "option_b", "option_c", "option_d", "answer", "full_text",
+    "question", "option_a", "option_b", "option_c", "option_d", "answer", "full_text", "kunci_diverifikasi",
 ]
 OPTION_COLS = ["option_a", "option_b", "option_c", "option_d"]
 AUDIT_PER_SUBJECT = 10
@@ -118,6 +119,7 @@ def load_global_mmlu() -> tuple[pd.DataFrame, dict]:
         for q, a, b, c, d in zip(df["question"], df["option_a"], df["option_b"], df["option_c"], df["option_d"])
     ]
     df["split"] = ""
+    df["kunci_diverifikasi"] = False
     return df.reset_index(drop=True), log
 
 
@@ -150,7 +152,35 @@ def apply_audit_drops(df: pd.DataFrame, log: dict) -> pd.DataFrame:
     mask = df["sample_id"].isin(ids)
     log["dropped_audit"] = int(mask.sum())
     log["audit_status"] = "audit_buang.csv diterapkan" if ids else "BELUM DIAUDIT (audit_buang.csv kosong)"
+    if ids and AUDIT_SAMPLE_CSV.exists():
+        audited = set(pd.read_csv(AUDIT_SAMPLE_CSV, dtype=str)["sample_id"])
+        df.loc[df["sample_id"].isin(audited) & ~mask, "kunci_diverifikasi"] = True
+        log["audited_kept_verified"] = int(df["kunci_diverifikasi"].sum())
     return df[~mask].copy()
+
+
+# Systematic corruptions found during the manual audit, now detected in ALL items:
+_MON = r"(?:jan|feb|mar|apr|mei|may|jun|jul|agu|aug|agt|sep|okt|oct|nov|des|dec)"
+_EXCEL_DATE = re.compile(rf"(?<![\w/])(?:\d{{1,2}}-{_MON}|{_MON}-\d{{1,2}})(?!\w)", re.I)   # fractions turned into dates
+_EXCEL_ERR = re.compile(r"#(?:nama|name|value|nilai|ref|n/a|div/0|num|null)[?!]?", re.I)       # spreadsheet error strings
+_COMBO = re.compile(r"^\s*(?:[1-4]|I{1,3}|IV)(?:\s*(?:,|dan|&)\s*(?:[1-4]|I{1,3}|IV))+\s*(?:saja)?\s*$")
+_ENUM = re.compile(r"(?:^|\s|\n)(?:\(?(?:1|I|i)[\.\)]|\(1\))")
+
+
+def drop_auto_detected(df: pd.DataFrame, log: dict) -> pd.DataFrame:
+    """Rule-based filters for the corruption types the audit revealed (D1). Logged to data/processed/auto_buang.csv."""
+    opts = df[OPTION_COLS].astype(str)
+    text = df["question"].astype(str) + " " + opts.agg(" ".join, axis=1)
+    reasons = pd.Series("", index=df.index)
+    reasons[text.str.contains(_EXCEL_DATE)] = "D1-auto: pecahan berubah jadi tanggal Excel"
+    reasons[text.str.contains(_EXCEL_ERR)] = "D1-auto: error spreadsheet (#NAME?)"
+    combo_opts = opts.apply(lambda c: c.str.strip().str.match(_COMBO)).sum(axis=1) >= 2
+    reasons[combo_opts & ~df["question"].astype(str).str.contains(_ENUM)] = "D1-auto: daftar pernyataan 1-4 hilang"
+    hit = reasons != ""
+    df.loc[hit, ["sample_id", "subject"]].assign(alasan=reasons[hit]).to_csv(PROCESSED_DIR / "auto_buang.csv", index=False)
+    log["dropped_auto_detected"] = int(hit.sum())
+    log["dropped_auto_detected_by_reason"] = reasons[hit].value_counts().to_dict()
+    return df[~hit].copy()
 
 
 def deduplicate(df: pd.DataFrame, log: dict) -> pd.DataFrame:
@@ -236,6 +266,7 @@ def load_ood() -> tuple[pd.DataFrame, pd.DataFrame, dict]:
             "label_id": -1, "question": q, "option_a": four[0][0], "option_b": four[1][0],
             "option_c": four[2][0], "option_d": four[3][0], "answer": ans,
             "full_text": build_full_text(q, four[0][0], four[1][0], four[2][0], four[3][0]),
+            "kunci_diverifikasi": False,
         })
     ood = pd.DataFrame(rows).drop_duplicates("full_text")
     n = min(OOD_N_TOTAL, len(ood))
@@ -286,6 +317,7 @@ def load_test_asli(gmmlu_all: pd.DataFrame) -> tuple[pd.DataFrame | None, dict]:
         "option_c": raw["option_c"], "option_d": raw["option_d"], "answer": raw["answer"],
     })
     df["full_text"] = [build_full_text(*row) for row in df[["question", *OPTION_COLS]].itertuples(index=False)]
+    df["kunci_diverifikasi"] = True   # written and peer-reviewed by the team
 
     # Leakage check: a native item that is (almost) a copy of a Global-MMLU item is not a fair test item.
     vec = TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True).fit(gmmlu_all["full_text"])
@@ -315,6 +347,7 @@ def run_data_prep() -> dict:
     gm, log = load_global_mmlu()
     write_audit_sample(gm)
     gm = apply_audit_drops(gm, log)
+    gm = drop_auto_detected(gm, log)
     gm = deduplicate(gm, log)
     train, val, test_terj = split_gmmlu(gm)
     ood_val, ood_test, ood_log = load_ood()
@@ -336,8 +369,8 @@ def run_data_prep() -> dict:
     everything = pd.concat([p for p in (train, val, test_terj, test_asli, ood_val, ood_test) if p is not None])
     bank = everything.rename(columns={"sample_id": "id", "course_label": "course", "full_text": "text",
                                       "dataset_source": "source"})
-    bank[["id", "question", *OPTION_COLS, "answer", "course", "rumpun", "subject", "origin", "source",
-          "license", "author", "split", "text"]].to_csv(BANK_SOAL_CSV, index=False)
+    bank[["id", "question", *OPTION_COLS, "answer", "kunci_diverifikasi", "course", "rumpun", "subject", "origin",
+          "source", "license", "author", "split", "text"]].to_csv(BANK_SOAL_CSV, index=False)
 
     in_scope = everything[everything["label_id"] >= 0]
     stats = pd.crosstab([in_scope["rumpun"], in_scope["course_label"]], in_scope["split"], margins=True, margins_name="TOTAL")

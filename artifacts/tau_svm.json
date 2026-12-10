@@ -1,26 +1,26 @@
 {
-  "tau_course": 0.5,
-  "tau_rumpun": 0.55,
-  "sim_gate": 0.19677507298178298,
+  "tau_course": 0.51,
+  "tau_rumpun": 0.51,
+  "sim_gate": 0.17867264300102023,
   "detail": {
     "course": {
-      "tau": 0.5,
-      "coverage": 0.9071117561683599,
-      "selective_acc": 0.9072,
+      "tau": 0.51,
+      "coverage": 0.9016152716593245,
+      "selective_acc": 0.9006514657980456,
       "rule": "acc>=0.9"
     },
     "rumpun": {
-      "tau": 0.55,
-      "coverage": 0.34375,
-      "selective_acc": 0.9090909090909091,
+      "tau": 0.51,
+      "coverage": 0.44776119402985076,
+      "selective_acc": 0.9,
       "rule": "acc>=0.9",
-      "n_tier2_val": 64
+      "n_tier2_val": 67
     },
-    "sim_gate_candidate": 0.19677507298178298,
+    "sim_gate_candidate": 0.17867264300102023,
     "sim_gate_enabled": true,
-    "ood_val_reject_without_gate": 0.5739130434782609,
-    "ood_val_reject_with_gate": 0.808695652173913,
-    "val_in_scope_kept_by_gate": 0.9492017416545718
+    "ood_val_reject_without_gate": 0.4956521739130435,
+    "ood_val_reject_with_gate": 0.6521739130434783,
+    "val_in_scope_kept_by_gate": 0.9486049926578561
   },
   "chosen_on": "val + ood_val (never test)"
 }
