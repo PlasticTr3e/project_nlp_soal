@@ -1,194 +1,85 @@
+"""Inference pipeline used by the app: calibrated SVM + two-tier decision + TF-IDF cosine retrieval.
+
+No IndoBERT, no torch: IndoBERT is a paper-only comparator (see train_indobert.py / evaluate.py).
+"""
+import json
 import sys
 import time
 from pathlib import Path
 
 import joblib
 import numpy as np
-import torch
-from transformers import AutoModelForSequenceClassification, AutoTokenizer
+from scipy.sparse import load_npz
 
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from src.config import (
     BANK_MATRIX_PATH,
-    DEFAULT_THRESHOLD,
-    ID2LABEL,
-    INDOBERT_MODEL_DIR,
-    LOW_SIM_DENSE_THRESHOLD,
-    LOW_SIM_SPARSE_THRESHOLD,
-    SOFT_FILTER_THRESHOLD,
+    CATALOG_PATH,
+    COURSE_TO_RUMPUN,
+    RUMPUN_LABELS,
     SVM_MODEL_PATH,
-    TRAIN_REF_PATH,
+    SVM_TRAIN_MATRIX_PATH,
+    TAU_SVM_PATH,
+    TOP_K,
     VECTORIZER_PATH,
 )
+from src.decision import STATUS_COURSE, STATUS_RUMPUN, putuskan, rumpun_proba
+from src.features import normalize_text
 from src.retriever import QuestionRetriever
+
+APP_RETRIEVAL_MODE = "tfidf_tuned"   # TF-IDF (stopword-aware, fit on catalog) + cosine
 
 
 class ExamQuestionPipeline:
-
-    def __init__(
-        self,
-        vectorizer_path: Path = VECTORIZER_PATH,
-        svm_model_path: Path = SVM_MODEL_PATH,
-        matrix_path: Path = BANK_MATRIX_PATH,
-        metadata_path: Path = TRAIN_REF_PATH,
-        indobert_dir: Path = INDOBERT_MODEL_DIR,
-        device: str | None = None,
-        load_dense: bool = True,
-    ) -> None:
-        self.vectorizer = joblib.load(vectorizer_path)
-        self.svm_model = joblib.load(svm_model_path)
-
-        if device is None:
-            self.device = "cuda" if torch.cuda.is_available() else "cpu"
-        else:
-            self.device = device
-
+    def __init__(self) -> None:
+        self.vectorizer = joblib.load(VECTORIZER_PATH)
+        self.svm_model = joblib.load(SVM_MODEL_PATH)
+        self.classes = np.asarray(self.svm_model.classes_)
+        self.tau = json.loads(TAU_SVM_PATH.read_text())
+        self.train_matrix = load_npz(SVM_TRAIN_MATRIX_PATH).tocsr()
         self.retriever = QuestionRetriever.from_artifacts(
-            matrix_path=matrix_path,
-            vectorizer_path=vectorizer_path,
-            metadata_path=metadata_path,
-            load_v2_indices=True,
-            load_dense=load_dense,
-            device=self.device,
+            matrix_path=BANK_MATRIX_PATH, vectorizer_path=VECTORIZER_PATH,
+            metadata_path=CATALOG_PATH, load_v2_indices=True, load_dense=False,
         )
+        self.catalog = self.retriever.metadata_df
 
-        self.indobert_tokenizer = AutoTokenizer.from_pretrained(str(indobert_dir))
-        self.indobert_model = AutoModelForSequenceClassification.from_pretrained(str(indobert_dir))
-        self.indobert_model.to(self.device)
-        self.indobert_model.eval()
-
-    def _resolve_id2label(self, pred_id: int) -> str:
-        config_map = getattr(self.indobert_model.config, "id2label", None) or {}
-        if pred_id in config_map:
-            return str(config_map[pred_id])
-        if str(pred_id) in config_map:
-            return str(config_map[str(pred_id)])
-        return ID2LABEL[pred_id]
-
-    def warmup(self) -> None:
-        dummy_text = "Contoh pemanasan pipeline algoritma struktur data A. O(1) B. O(n) C. O(log n) D. O(n^2)"
-        self.predict_svm(dummy_text)
-        self.predict_indobert(dummy_text)
-        self.retriever.warmup_dense()
-        self.retriever.search(dummy_text, top_k=1, mode="tfidf_raw")
-
-    def predict_svm_proba(self, question_text: str) -> tuple[str, float, dict[str, float], float]:
+    def classify(self, question_text: str) -> dict:
         t0 = time.perf_counter()
-        X_query = self.vectorizer.transform([question_text])
-        probs = self.svm_model.predict_proba(X_query)[0]
-        best_idx = int(np.argmax(probs))
-        label = str(self.svm_model.classes_[best_idx])
-        confidence = float(probs[best_idx])
-        proba_dict = {str(c): float(p) for c, p in zip(self.svm_model.classes_, probs)}
-        latency_ms = (time.perf_counter() - t0) * 1000.0
-        return label, confidence, proba_dict, latency_ms
+        text = normalize_text(question_text)
+        X = self.vectorizer.transform([text])
+        proba = self.svm_model.predict_proba(X)
+        max_sim = np.asarray((X @ self.train_matrix.T).max(axis=1).todense()).ravel()
+        decision = putuskan(proba, self.classes, self.tau["tau_course"], self.tau["tau_rumpun"],
+                            max_sim, self.tau.get("sim_gate"))[0]
+        rp = rumpun_proba(proba, self.classes)[0]
+        order = np.argsort(-proba[0])[:3]
+        decision.update({
+            "top3_courses": [{"course": str(self.classes[i]), "rumpun": COURSE_TO_RUMPUN[str(self.classes[i])],
+                              "probability": float(proba[0, i])} for i in order],
+            "rumpun_probabilities": {r: float(p) for r, p in sorted(zip(RUMPUN_LABELS, rp), key=lambda x: -x[1])},
+            "max_similarity_to_train": float(max_sim[0]),
+            "latency_ms": (time.perf_counter() - t0) * 1000.0,
+        })
+        return decision
 
-    def predict_svm(self, question_text: str) -> tuple[str, float, float]:
-        label, confidence, _, latency_ms = self.predict_svm_proba(question_text)
-        return label, confidence, latency_ms
+    def similar(self, question_text: str, course: str | None = None, rumpun: str | None = None,
+                top_k: int = TOP_K, exclude_ids: set[str] | None = None) -> list[dict]:
+        return self.retriever.search(
+            normalize_text(question_text), subject_filter=course, rumpun_filter=rumpun,
+            top_k=top_k, mode=APP_RETRIEVAL_MODE, exclude_ids=exclude_ids,
+        )
 
-    def predict_indobert_proba(self, question_text: str) -> tuple[str, float, dict[str, float], float]:
-        if self.device.startswith("cuda") and torch.cuda.is_available():
-            torch.cuda.synchronize()
+    def predict_and_retrieve(self, question_text: str, top_k: int = TOP_K) -> dict:
+        dec = self.classify(question_text)
         t0 = time.perf_counter()
-
-        inputs = self.indobert_tokenizer(
-            question_text,
-            max_length=256,
-            truncation=True,
-            return_tensors="pt",
-        )
-        inputs = {k: v.to(self.device) for k, v in inputs.items()}
-
-        with torch.no_grad():
-            logits = self.indobert_model(**inputs).logits
-            probs = torch.softmax(logits, dim=-1)[0].detach().cpu().numpy()
-
-        if self.device.startswith("cuda") and torch.cuda.is_available():
-            torch.cuda.synchronize()
-        latency_ms = (time.perf_counter() - t0) * 1000.0
-
-        best_idx = int(np.argmax(probs))
-        label = self._resolve_id2label(best_idx)
-        confidence = float(probs[best_idx])
-        proba_dict = {self._resolve_id2label(i): float(p) for i, p in enumerate(probs)}
-        return label, confidence, proba_dict, latency_ms
-
-    def predict_indobert(self, question_text: str) -> tuple[str, float, float]:
-        label, confidence, _, latency_ms = self.predict_indobert_proba(question_text)
-        return label, confidence, latency_ms
-
-    def predict_and_retrieve(
-        self,
-        question_text: str,
-        top_k: int = 3,
-        threshold: float = DEFAULT_THRESHOLD,
-        retrieval_mode: str = "hybrid",
-        soft_filter_threshold: float = SOFT_FILTER_THRESHOLD,
-    ) -> dict:
-        svm_label, svm_conf, svm_proba, svm_latency_ms = self.predict_svm_proba(question_text)
-
-        if svm_conf >= threshold:
-            predicted_label = svm_label
-            confidence = svm_conf
-            proba_dict = svm_proba
-            model_used = "LinearSVM"
-            cls_latency_ms = svm_latency_ms
+        if dec["status"] == STATUS_COURSE:
+            hits = self.similar(question_text, course=dec["course"], top_k=top_k)
+        elif dec["status"] == STATUS_RUMPUN:
+            hits = self.similar(question_text, rumpun=dec["rumpun"], top_k=top_k)
         else:
-            bert_label, bert_conf, bert_proba, bert_latency_ms = self.predict_indobert_proba(question_text)
-            predicted_label = bert_label
-            confidence = bert_conf
-            proba_dict = bert_proba
-            model_used = "IndoBERT_Fallback"
-            cls_latency_ms = svm_latency_ms + bert_latency_ms
-
-        top2 = sorted(proba_dict.items(), key=lambda item: item[1], reverse=True)[:2]
-
-        if confidence >= soft_filter_threshold or len(top2) < 2:
-            subject_filter = predicted_label
-            course_weights = None
-            filter_mode = "hard_top1"
-        else:
-            denom = max(1e-9, top2[0][1] + top2[1][1])
-            course_weights = {c: p / denom for c, p in top2}
-            subject_filter = None
-            filter_mode = "soft_top2"
-
-        t_ret0 = time.perf_counter()
-        similar_questions = self.retriever.search(
-            question_text,
-            subject_filter=subject_filter,
-            course_weights=course_weights,
-            top_k=top_k,
-            mode=retrieval_mode,
-        )
-        ret_latency_ms = (time.perf_counter() - t_ret0) * 1000.0
-
-        if not similar_questions:
-            low_similarity_warning = True
-        else:
-            top1 = similar_questions[0]
-            if retrieval_mode in {"hybrid", "dense"} and top1.get("dense_score") is not None:
-                low_similarity_warning = (
-                    float(top1["sparse_score"]) < LOW_SIM_SPARSE_THRESHOLD
-                    and float(top1["dense_score"]) < LOW_SIM_DENSE_THRESHOLD
-                )
-            else:
-                low_similarity_warning = float(top1["similarity_score"]) < LOW_SIM_SPARSE_THRESHOLD
-
-        return {
-            "predicted_course": predicted_label,
-            "confidence": round(float(confidence), 4),
-            "model_used": model_used,
-            "retrieval_mode": retrieval_mode,
-            "filter_mode": filter_mode,
-            "top2_courses": [
-                {"course": c, "probability": round(float(p), 4)} for c, p in top2
-            ],
-            "low_similarity_warning": bool(low_similarity_warning),
-            "classification_latency_ms": round(float(cls_latency_ms), 3),
-            "retrieval_latency_ms": round(float(ret_latency_ms), 3),
-            "similar_questions": similar_questions,
-        }
+            hits = self.similar(question_text, top_k=top_k)
+        dec["similar_questions"] = hits
+        dec["retrieval_latency_ms"] = (time.perf_counter() - t0) * 1000.0
+        return dec

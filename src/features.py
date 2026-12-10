@@ -1,4 +1,6 @@
+import re
 import sys
+import unicodedata
 from pathlib import Path
 from typing import Iterable
 
@@ -91,12 +93,36 @@ INDONESIAN_EXAM_STOPWORDS: list[str] = sorted(
 )
 
 
-def build_tfidf_vectorizer() -> TfidfVectorizer:
+def normalize_text(text: str) -> str:
+    """Same normalization everywhere (train, eval, app): NFKC, lowercase, collapse whitespace.
+    No stemming and no stopword removal for the classifier (the SVM learns which tokens matter)."""
+    text = unicodedata.normalize("NFKC", str(text)).lower()
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def build_full_text(question: str, a: str, b: str, c: str, d: str) -> str:
+    """Model input = question stem + the four options (domain terms often live in the options)."""
+    parts = [str(question).strip()]
+    for letter, opt in zip("ABCD", (a, b, c, d)):
+        opt = "" if opt is None else str(opt).strip()
+        if opt and opt.lower() != "nan":
+            parts.append(f"{letter}. {opt}")
+    return normalize_text("\n".join(parts))
+
+
+def build_tfidf_vectorizer(
+    analyzer: str = "word",
+    ngram_range: tuple[int, int] = (1, 2),
+    min_df: int = 1,
+) -> TfidfVectorizer:
+    """Classifier vectorizer. analyzer/ngram/min_df are chosen on the validation set (train_svm.py)."""
     return TfidfVectorizer(
-        ngram_range=(1, 2),
+        analyzer=analyzer,
+        ngram_range=tuple(ngram_range),
+        min_df=min_df,
         sublinear_tf=True,
-        max_features=15000,
         strip_accents="unicode",
+        lowercase=True,
     )
 
 

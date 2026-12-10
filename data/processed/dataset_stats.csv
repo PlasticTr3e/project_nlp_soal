@@ -1,0 +1,25 @@
+rumpun,course_label,test_terj,train,val,TOTAL
+Ekonomi & Bisnis,Ekonometrika,18,83,18,119
+Ekonomi & Bisnis,Etika Bisnis,14,68,15,97
+Ekonomi & Bisnis,Manajemen Pemasaran,35,164,35,234
+Ekonomi & Bisnis,Pengantar Ekonomi Makro,58,270,57,385
+Ekonomi & Bisnis,Pengantar Ekonomi Mikro,37,169,36,242
+Ekonomi & Bisnis,Pengantar Manajemen,15,69,15,99
+Informatika,Algoritma & Struktur Data,15,73,16,104
+Informatika,Keamanan Komputer,15,73,16,104
+Informatika,Logika,35,160,34,229
+Informatika,Pembelajaran Mesin,18,81,17,116
+Matematika & Statistika,Kalkulus & Aljabar Linear,16,73,15,104
+Matematika & Statistika,Statistika Dasar,33,152,32,217
+Matematika & Statistika,Struktur Aljabar,15,71,16,102
+Psikologi,Psikologi Umum,169,786,169,1124
+Sains,Biologi Umum,22,104,22,148
+Sains,Fisika Dasar,13,62,14,89
+Sains,Kimia Dasar,15,72,16,103
+Sains,Pengantar Astronomi,24,109,23,156
+Sosial & Humaniora,Hubungan Masyarakat,15,74,16,105
+Sosial & Humaniora,Hukum Internasional,17,78,17,112
+Sosial & Humaniora,Pengantar Filsafat,41,193,41,275
+Sosial & Humaniora,Pengantar Sosiologi,28,127,27,182
+Teknik Elektro,Dasar Teknik Elektro,22,104,22,148
+TOTAL,,690,3215,689,4594

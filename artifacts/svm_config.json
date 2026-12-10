@@ -1,0 +1,71 @@
+{
+  "config": {
+    "analyzer": "char_wb",
+    "ngram_range": [
+      3,
+      5
+    ],
+    "min_df": 1,
+    "C": 10.0
+  },
+  "classes": [
+    "Algoritma & Struktur Data",
+    "Biologi Umum",
+    "Dasar Teknik Elektro",
+    "Ekonometrika",
+    "Etika Bisnis",
+    "Fisika Dasar",
+    "Hubungan Masyarakat",
+    "Hukum Internasional",
+    "Kalkulus & Aljabar Linear",
+    "Keamanan Komputer",
+    "Kimia Dasar",
+    "Logika",
+    "Manajemen Pemasaran",
+    "Pembelajaran Mesin",
+    "Pengantar Astronomi",
+    "Pengantar Ekonomi Makro",
+    "Pengantar Ekonomi Mikro",
+    "Pengantar Filsafat",
+    "Pengantar Manajemen",
+    "Pengantar Sosiologi",
+    "Psikologi Umum",
+    "Statistika Dasar",
+    "Struktur Aljabar"
+  ],
+  "baselines_val": [
+    {
+      "model": "Baseline: kelas terbanyak",
+      "macro_f1": 0.017127799736495388,
+      "accuracy": 0.24528301886792453,
+      "rumpun_accuracy": 0.24528301886792453
+    },
+    {
+      "model": "Baseline: TF-IDF + Complement NB",
+      "macro_f1": 0.7569513537035073,
+      "accuracy": 0.7982583454281568,
+      "rumpun_accuracy": 0.8388969521044993
+    }
+  ],
+  "svm_val": {
+    "macro_f1": 0.8419929532449717,
+    "accuracy": 0.8606676342525399,
+    "rumpun_accuracy": 0.895500725689405
+  },
+  "tau": {
+    "tau_course": 0.5,
+    "tau_rumpun": 0.55,
+    "sim_gate": 0.19677507298178298
+  },
+  "val_status_distribution": {
+    "mata_kuliah": 0.865,
+    "ditolak": 0.103,
+    "rumpun": 0.0319
+  },
+  "latency_ms_per_query_cpu": 5.548,
+  "vocab_size": 78646,
+  "n_train": 3215,
+  "n_val": 689,
+  "split_fingerprint": "5a39d65d601328bc",
+  "sklearn_version": "1.10.0"
+}
