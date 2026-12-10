@@ -16,8 +16,8 @@
   "ood_pool_size": 1500,
   "ood_pool_per_subject": {
     "Sejarah": 498,
-    "Agama Islam": 300,
     "PPKN": 300,
+    "Agama Islam": 300,
     "Kesenian": 201,
     "Agama Kristen": 102,
     "Penjaskes": 50,

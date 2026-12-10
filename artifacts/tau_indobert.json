@@ -1,0 +1,14 @@
+{
+  "13": {
+    "tau_course": 0.54,
+    "tau_rumpun": 0.61
+  },
+  "42": {
+    "tau_course": 0.46,
+    "tau_rumpun": 0.89
+  },
+  "2026": {
+    "tau_course": 0.47,
+    "tau_rumpun": 0.74
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "backbone": "indobenchmark/indobert-base-p1",
+  "max_len": 126,
+  "fast_smoke": false,
+  "seeds": [
+    {
+      "seed": 13,
+      "runtime_sec": 170.7,
+      "best_checkpoint": "/content/project_nlp_soal/artifacts/indobert_checkpoints/s13/checkpoint-995",
+      "val_macro_f1": 0.8460141962006668,
+      "val_accuracy": 0.8751835535976505,
+      "val_rumpun_accuracy": 0.920704845814978
+    },
+    {
+      "seed": 42,
+      "runtime_sec": 204.1,
+      "best_checkpoint": "/content/project_nlp_soal/artifacts/indobert_checkpoints/s42/checkpoint-796",
+      "val_macro_f1": 0.870292537292518,
+      "val_accuracy": 0.8898678414096917,
+      "val_rumpun_accuracy": 0.9265785609397944
+    },
+    {
+      "seed": 2026,
+      "runtime_sec": 303.0,
+      "best_checkpoint": "/content/project_nlp_soal/artifacts/indobert_checkpoints/s2026/checkpoint-995",
+      "val_macro_f1": 0.8532675823921823,
+      "val_accuracy": 0.882525697503671,
+      "val_rumpun_accuracy": 0.9265785609397944
+    }
+  ],
+  "val_macro_f1_mean": 0.856524771961789,
+  "val_macro_f1_std": 0.01017567113142369,
+  "median_seed": 2026,
+  "note": "median_seed (by val macro-F1) is the single IndoBERT used for McNemar; chosen on val, not test."
+}

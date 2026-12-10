@@ -62,7 +62,7 @@
     "ditolak": 0.0984,
     "rumpun": 0.0426
   },
-  "latency_ms_per_query_cpu": 3.212,
+  "latency_ms_per_query_cpu": 2.858,
   "vocab_size": 11292,
   "n_train": 3179,
   "n_val": 681,
