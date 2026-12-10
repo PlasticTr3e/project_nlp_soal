@@ -26,17 +26,17 @@ from src.config import (
 from src.decision import STATUS_COURSE, STATUS_RUMPUN
 
 DEMO_EXAMPLES: dict[str, str] = {
-    "1. Soal jelas - Kimia (entalpi)": (
-        "Berapakah perubahan entalpi pembakaran 1 mol metana jika diketahui entalpi pembentukan CO2, H2O, dan CH4? "
-        "A. -890 kJ B. +890 kJ C. -445 kJ D. 0 kJ"
+    "1. Soal jelas - Kimia (ikatan ion)": (
+        "Ikatan apakah yang terbentuk antara atom natrium dan atom klorin dalam senyawa NaCl? "
+        "A. ikatan kovalen B. ikatan ion C. ikatan logam D. ikatan hidrogen"
     ),
     "2. Soal jelas - Algoritma (pencarian biner)": (
         "Berapa kompleksitas waktu terburuk pencarian biner pada larik terurut berukuran n? "
         "A. O(1) B. O(log n) C. O(n) D. O(n log n)"
     ),
-    "3. Soal lintas mata kuliah - Ekonomi & Bisnis (berhenti di rumpun)": (
-        "Sebuah perusahaan ingin meningkatkan kepuasan karyawan dan pelanggan sekaligus. Strategi apa yang paling "
-        "sesuai? A. pemotongan gaji B. program pelatihan layanan C. menaikkan harga D. mengurangi produk"
+    "3. Soal lintas mata kuliah - Ekonomi Mikro/Makro (berhenti di rumpun)": (
+        "Apa dampak kenaikan biaya produksi terhadap keputusan perusahaan dan kesejahteraan konsumen? "
+        "A. harga naik B. harga turun C. output naik D. tidak berpengaruh"
     ),
     "4. Di luar cakupan - Sejarah SMA (harus ditolak)": (
         "Siapakah tokoh yang membacakan teks proklamasi kemerdekaan Indonesia pada 17 Agustus 1945? "
@@ -45,6 +45,10 @@ DEMO_EXAMPLES: dict[str, str] = {
     "5. Bidang non-Informatika - Psikologi": (
         "Menurut teori perkembangan kognitif Piaget, pada tahap apakah anak mulai memahami konsep konservasi? "
         "A. sensorimotor B. praoperasional C. operasional konkret D. operasional formal"
+    ),
+    "6. Keterbatasan - soal hitungan pendek (Kimia, ditolak walau model yakin)": (
+        "Berapakah perubahan entalpi pembakaran 1 mol metana jika diketahui entalpi pembentukan CO2, H2O, dan CH4? "
+        "A. -890 kJ B. +890 kJ C. -445 kJ D. 0 kJ"
     ),
 }
 
