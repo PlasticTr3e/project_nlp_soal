@@ -1,6 +1,13 @@
+"""Bank Soal Cerdas Indonesia - Streamlit demo (V3).
+
+Run:  pip install -r requirements-app.txt  &&  streamlit run app.py
+Needs the artifacts produced by `python run_all.py --mode dev` (no IndoBERT / torch required).
+"""
+import json
 import sys
 from pathlib import Path
 
+import pandas as pd
 import streamlit as st
 
 PROJECT_ROOT = Path(__file__).resolve().parent
@@ -8,346 +15,194 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.config import (
-    BANK_MATRIX_PATH,
-    COURSE_LABELS,
-    DEFAULT_THRESHOLD,
-    INDOBERT_MODEL_DIR,
-    SOFT_FILTER_THRESHOLD,
+    CATALOG_PATH,
+    RESULTS_CSV,
+    RUMPUN_TO_COURSES,
+    SVM_CONFIG_PATH,
     SVM_MODEL_PATH,
-    TRAIN_REF_PATH,
+    TAU_SVM_PATH,
     VECTORIZER_PATH,
 )
-from src.pipeline import ExamQuestionPipeline
+from src.decision import STATUS_COURSE, STATUS_RUMPUN
 
 DEMO_EXAMPLES: dict[str, str] = {
-    "Algoritma dan Struktur Data — Kompleksitas Dijkstra": (
-        "Dalam implementasi algoritma Dijkstra untuk mencari lintasan terpendek pada graf berbobot non-negatif "
-        "dengan V simpul dan E sisi menggunakan Binary Min-Heap sebagai priority queue, "
-        "berapakah kompleksitas waktu asimtotiknya? "
-        "A. O(V^2) "
-        "B. O((V + E) log V) "
-        "C. O(V * E) "
-        "D. O(E log E + V^2)"
+    "1. Soal jelas - Kimia (ikatan ion)": (
+        "Ikatan apakah yang terbentuk antara atom natrium dan atom klorin dalam senyawa NaCl? "
+        "A. ikatan kovalen B. ikatan ion C. ikatan logam D. ikatan hidrogen"
     ),
-    "Keamanan Siber dan Jaringan — Handshake TLS dan MITM": (
-        "Protokol TLS menggunakan kombinasi kriptografi asimetris dan simetris pada fase handshake. "
-        "Mekanisme apa yang paling efektif untuk mencegah serangan Man-in-the-Middle (MITM) pada pertukaran kunci publik server? "
-        "A. Menggunakan mode ECB pada AES "
-        "B. Memverifikasi sertifikat digital X.509 yang ditandatangani oleh Certificate Authority (CA) terpercaya "
-        "C. Memperbesar ukuran buffer TCP window "
-        "D. Menonaktifkan DNSSEC dan menggunakan HTTP biasa"
+    "2. Soal jelas - Algoritma (pencarian biner)": (
+        "Berapa kompleksitas waktu terburuk pencarian biner pada larik terurut berukuran n? "
+        "A. O(1) B. O(log n) C. O(n) D. O(n log n)"
     ),
-    "Kecerdasan Buatan dan Machine Learning — Regularisasi Regresi Linier": (
-        "Ketika melatih model regresi linier dengan banyak fitur yang saling berkorelasi tinggi, "
-        "kita ingin menekan koefisien agar tidak meledak sekaligus melakukan seleksi fitur otomatis menjadi nol. "
-        "Teknik regularisasi manakah yang paling sesuai? "
-        "A. Regularisasi L1 (Lasso) "
-        "B. Regularisasi L2 (Ridge) "
-        "C. Batch Normalization saja "
-        "D. K-Means Clustering"
+    "3. Soal lintas mata kuliah - Ekonomi Mikro/Makro (berhenti di rumpun)": (
+        "Apa dampak kenaikan biaya produksi terhadap keputusan perusahaan dan kesejahteraan konsumen? "
+        "A. harga naik B. harga turun C. output naik D. tidak berpengaruh"
     ),
-    "Matematika Diskrit dan Logika — Teori Grup Modulo 7": (
-        "Diberikan himpunan bilangan bulat modulo 7 tanpa nol, yaitu Z_7^* = {1, 2, 3, 4, 5, 6}, "
-        "dengan operasi perkalian modulo 7. Manakah pernyataan yang benar mengenai struktur aljabar (Z_7^*, x)? "
-        "A. Bukan merupakan grup karena tidak memiliki elemen identitas "
-        "B. Merupakan grup siklik berorde 6 dengan generator 3 "
-        "C. Tidak memenuhi sifat asosiatif "
-        "D. Elemen 2 tidak memiliki invers perkalian modulo 7"
+    "4. Di luar cakupan - Sejarah SMA (harus ditolak)": (
+        "Siapakah tokoh yang membacakan teks proklamasi kemerdekaan Indonesia pada 17 Agustus 1945? "
+        "A. Soekarno B. Mohammad Hatta C. Sutan Sjahrir D. Tan Malaka"
     ),
-    "Sistem Digital dan Arsitektur Komputer — Flip-Flop JK dan Gerbang NAND": (
-        "Dalam perancangan rangkaian logika sekuensial sinkron, sebuah flip-flop JK diberi masukan J = 1 dan K = 1 "
-        "pada saat pulsa clock aktif bekerja. Kondisi keluaran Q berikutnya serta fungsi gerbang NAND sebagai "
-        "komponen pembangun rangkaian tersebut adalah: "
-        "A. Keluaran Q menjadi 0 (reset) dan NAND hanya membentuk gerbang OR "
-        "B. Keluaran Q mengalami toggle (berubah ke komplemennya Q') dan gerbang NAND bersifat universal "
-        "C. Keluaran Q berada dalam kondisi terlarang (invalid) seperti kait SR berbasis NOR "
-        "D. Keluaran Q tetap bertahan (no change) dan rangkaian menjadi penguat operasional"
+    "5. Bidang non-Informatika - Psikologi": (
+        "Menurut teori perkembangan kognitif Piaget, pada tahap apakah anak mulai memahami konsep konservasi? "
+        "A. sensorimotor B. praoperasional C. operasional konkret D. operasional formal"
     ),
-    "Parafrase Pendek — Binary Search vs Quicksort": (
-        "Bagaimana kecepatan eksekusi pencarian biner dibandingkan pengurutan cepat saat data sudah terurut?"
-    ),
-    "Parafrase Pendek — Overfitting Jaringan Saraf": (
-        "Mengapa model jaringan saraf tiruan terlalu menghafal data latih namun gagal saat diuji pada data baru?"
+    "6. Keterbatasan - soal hitungan pendek (Kimia, ditolak walau model yakin)": (
+        "Berapakah perubahan entalpi pembakaran 1 mol metana jika diketahui entalpi pembentukan CO2, H2O, dan CH4? "
+        "A. -890 kJ B. +890 kJ C. -445 kJ D. 0 kJ"
     ),
 }
 
 
-def _validate_required_artifacts() -> None:
-    required_paths = [
-        VECTORIZER_PATH,
-        SVM_MODEL_PATH,
-        BANK_MATRIX_PATH,
-        TRAIN_REF_PATH,
-        INDOBERT_MODEL_DIR,
-    ]
-    missing = [str(p.relative_to(PROJECT_ROOT)) for p in required_paths if not p.exists()]
-    if missing:
-        raise FileNotFoundError(
-            "Artefak model/indeks berikut belum tersedia: "
-            + ", ".join(missing)
-            + ". Jalankan `python run_all.py` terlebih dahulu."
-        )
+def _artifacts_ready() -> list[str]:
+    need = [VECTORIZER_PATH, SVM_MODEL_PATH, TAU_SVM_PATH, CATALOG_PATH]
+    return [str(p.relative_to(PROJECT_ROOT)) for p in need if not p.exists()]
 
 
-@st.cache_resource(show_spinner="Memuat model klasifikasi dan indeks retrieval...")
-def load_pipeline(load_dense: bool) -> tuple[ExamQuestionPipeline, bool, str | None]:
-    _validate_required_artifacts()
-    try:
-        pipeline = ExamQuestionPipeline(load_dense=load_dense)
-        pipeline.warmup()
-        return pipeline, load_dense, None
-    except Exception as exc:
-        if not load_dense:
-            raise
-        pipeline = ExamQuestionPipeline(load_dense=False)
-        pipeline.warmup()
-        return pipeline, False, str(exc)
+@st.cache_resource(show_spinner="Memuat model dan bank soal...")
+def load_pipeline():
+    from src.pipeline import ExamQuestionPipeline
+
+    return ExamQuestionPipeline()
 
 
-def compose_query_text(
-    question: str,
-    opt_a: str,
-    opt_b: str,
-    opt_c: str,
-    opt_d: str,
-) -> str:
-    q = question.strip()
-    options = [
-        ("A", opt_a.strip()),
-        ("B", opt_b.strip()),
-        ("C", opt_c.strip()),
-        ("D", opt_d.strip()),
-    ]
-    filled = [f"{letter}. {text}" for letter, text in options if text]
-    if not filled:
-        return q
-    return f"{q} {' '.join(filled)}".strip()
+def compose_query(question: str, opts: list[str]) -> str:
+    filled = [f"{l}. {t.strip()}" for l, t in zip("ABCD", opts) if t.strip()]
+    return " ".join([question.strip(), *filled]).strip()
 
 
-def _load_selected_example() -> None:
-    title = st.session_state.get("selected_example")
-    if title in DEMO_EXAMPLES:
-        st.session_state["question_input"] = DEMO_EXAMPLES[title]
-        for key in ("opt_a", "opt_b", "opt_c", "opt_d"):
-            st.session_state[key] = ""
-
-
-def _render_classification_result(result: dict) -> None:
-    st.subheader("1. Hasil Klasifikasi Mata Kuliah")
+def render_question_card(row: dict, header: str, show_source: bool = True) -> None:
     with st.container(border=True):
-        st.caption("Mata Kuliah Terprediksi")
-        st.subheader(result["predicted_course"])
-
-        model_display = (
-            "Linear SVM"
-            if result["model_used"] == "LinearSVM"
-            else "IndoBERT (Fallback)"
-        )
-        filter_display = (
-            "Hard Top-1"
-            if result["filter_mode"] == "hard_top1"
-            else "Soft Top-2"
-        )
-        cls_ms = float(result["classification_latency_ms"])
-        ret_ms = float(result["retrieval_latency_ms"])
-        total_ms = cls_ms + ret_ms
-
-        col1, col2, col3, col4 = st.columns(4)
-        col1.metric("Confidence", f"{result['confidence'] * 100:.1f}%")
-        col2.metric("Model Digunakan", model_display)
-        col3.metric("Filter Retrieval", filter_display)
-        col4.metric("Total Latensi", f"{total_ms:.1f} ms")
-
-        st.caption(
-            f"Rincian latensi — Klasifikasi: {cls_ms:.1f} ms | "
-            f"Retrieval ({result['retrieval_mode']}): {ret_ms:.1f} ms"
-        )
-
-    st.markdown("**Probabilitas Mata Kuliah**")
-    for item in result.get("top2_courses", []):
-        prob = float(item["probability"])
-        c_name, c_pct = st.columns([4, 1])
-        c_name.write(item["course"])
-        c_pct.write(f"**{prob * 100:.1f}%**")
-        st.progress(min(max(prob, 0.0), 1.0))
+        st.markdown(header)
+        st.markdown(row["question"])
+        st.markdown("\n".join(f"- **{l}.** {row['options'][l]}" for l in "ABCD"))
+        with st.expander("Lihat kunci jawaban"):
+            st.write(f"**Kunci:** {row['answer']}")
+            if row.get("kunci_diverifikasi"):
+                st.caption("✅ Kunci sudah dicek tim (audit).")
+            else:
+                st.caption("⚠️ Kunci dari sumber data, belum diverifikasi tim (audit sampel menemukan ±5% kunci keliru).")
+            if show_source:
+                st.caption(f"Sumber: {row.get('origin', '')} | lisensi {row.get('license', '')} | id `{row['sample_id']}`")
 
 
-def _render_similar_questions(result: dict) -> None:
-    st.subheader("2. Rekomendasi Top-K Soal Serupa")
-
-    if result.get("low_similarity_warning"):
-        st.warning(
-            "Kemiripan dengan bank soal referensi tergolong rendah. "
-            "Pertanyaan mungkin berada di luar cakupan bank soal atau menggunakan istilah yang sangat berbeda."
-        )
-
-    similar_questions = result.get("similar_questions", [])
-    if not similar_questions:
-        st.info("Tidak ditemukan soal serupa yang cocok.")
+def tab_klasifikasi(pipe) -> None:
+    st.session_state.setdefault("q", "")
+    st.selectbox("Contoh soal (opsional)", ["-"] + list(DEMO_EXAMPLES), key="example",
+                 on_change=lambda: st.session_state.update(q=DEMO_EXAMPLES.get(st.session_state["example"], "")))
+    st.text_area("Tempel soal (boleh beserta opsi A-D dalam satu teks)", key="q", height=140)
+    with st.expander("Atau isi opsi terpisah"):
+        cols = st.columns(2)
+        opts = [cols[i % 2].text_input(f"Opsi {l}", key=f"opt_{l}") for i, l in enumerate("ABCD")]
+    if not st.button("Proses", type="primary"):
         return
+    text = compose_query(st.session_state["q"], opts)
+    if len(text) < 15:
+        st.warning("Soal terlalu pendek.")
+        return
+    r = pipe.predict_and_retrieve(text)
 
-    for item in similar_questions:
-        with st.container(border=True):
-            header_left, header_right = st.columns([4, 1])
-            header_left.markdown(f"**#{item['rank']} — {item['course_label']}**")
-            header_left.caption(
-                f"Subjek: {item['subject']} | Sumber: {item['dataset_source']}"
-            )
-            header_right.markdown(
-                f"<div style='text-align: right;'><strong>Skor: {item['similarity_score']:.4f}</strong></div>",
-                unsafe_allow_html=True,
-            )
+    st.subheader("Mata kuliah")
+    if r["status"] == STATUS_COURSE:
+        st.success(f"**{r['course']}**  \nrumpun {r['rumpun']} - keyakinan {r['p_course']:.0%}")
+    elif r["status"] == STATUS_RUMPUN:
+        st.info(f"**Rumpun {r['rumpun']}** - mata kuliah belum dapat dipastikan  \n"
+                f"(keyakinan rumpun {r['p_rumpun']:.0%}; kandidat teratas: {r['top3_courses'][0]['course']})")
+    else:
+        why = "soal ini jauh dari semua soal di bank" if r["far_from_bank"] else "keyakinan model rendah"
+        st.warning(f"**Mata kuliah belum dapat dipastikan** ({why}). Soal mungkin di luar 23 mata kuliah yang dicakup.")
+    c1, c2 = st.columns(2)
+    with c1:
+        st.caption("3 mata kuliah teratas")
+        for item in r["top3_courses"]:
+            st.progress(min(1.0, item["probability"]), text=f"{item['course']} - {item['probability']:.0%}")
+    with c2:
+        st.caption("3 rumpun teratas")
+        for name, p in list(r["rumpun_probabilities"].items())[:3]:
+            st.progress(min(1.0, p), text=f"{name} - {p:.0%}")
+    st.caption(f"Waktu proses: {r['latency_ms']:.0f} ms klasifikasi + {r['retrieval_latency_ms']:.0f} ms pencarian")
 
-            st.markdown(item["question"])
+    st.subheader("5 soal latihan serupa")
+    scope = {STATUS_COURSE: f"dicari di mata kuliah {r['course']}", STATUS_RUMPUN: f"dicari di rumpun {r['rumpun']}"}.get(
+        r["status"], "dicari di seluruh bank soal")
+    st.caption(scope)
+    hits = r["similar_questions"]
+    if not hits:
+        st.info("Tidak ada soal serupa.")
+    if hits and hits[0]["similarity_score"] < 0.10:
+        st.warning("Kemiripan rendah: bank soal mungkin belum punya soal dengan topik ini.")
+    for h in hits:
+        render_question_card(h, f"**#{h['rank']} - {h['course_label']}** (kemiripan {h['similarity_score']:.2f})")
 
-            options = item.get("options", {})
-            option_lines = [
-                f"- **{letter}.** {options[letter]}"
-                for letter in ("A", "B", "C", "D")
-                if letter in options
-            ]
-            if option_lines:
-                st.markdown("\n".join(option_lines))
 
-            with st.expander("Lihat Kunci Jawaban dan Detail Skor"):
-                st.write(f"**Kunci Jawaban:** {item.get('answer', '-')}")
-                score_parts = [f"`sample_id`: `{item['sample_id']}`"]
-                score_parts.append(f"`sparse`: {item['sparse_score']:.4f}")
-                if item.get("bm25_score") is not None:
-                    score_parts.append(f"`bm25`: {item['bm25_score']:.4f}")
-                if item.get("dense_score") is not None:
-                    score_parts.append(f"`dense`: {item['dense_score']:.4f}")
-                if item.get("rrf_score") is not None:
-                    score_parts.append(f"`rrf`: {item['rrf_score']:.6f}")
-                st.caption(" | ".join(score_parts))
+def tab_katalog(pipe) -> None:
+    cat: pd.DataFrame = pipe.catalog
+    c1, c2, c3 = st.columns([1, 1, 1.2])
+    rumpun = c1.selectbox("Rumpun", ["Semua"] + list(RUMPUN_TO_COURSES))
+    courses = sum(RUMPUN_TO_COURSES.values(), []) if rumpun == "Semua" else RUMPUN_TO_COURSES[rumpun]
+    course = c2.selectbox("Mata kuliah", ["Semua"] + courses)
+    kw = c3.text_input("Cari kata", "")
+    view = cat
+    if rumpun != "Semua":
+        view = view[view["rumpun"] == rumpun]
+    if course != "Semua":
+        view = view[view["course_label"] == course]
+    if kw.strip():
+        view = view[view["full_text"].str.contains(kw.strip().lower(), regex=False)]
+    per_page = 10
+    pages = max(1, -(-len(view) // per_page))
+    page = st.number_input(f"Halaman (dari {pages})", 1, pages, 1)
+    st.caption(f"{len(view)} soal")
+    for _, row in view.iloc[(page - 1) * per_page: page * per_page].iterrows():
+        render_question_card(
+            {"question": row["question"], "options": {l: row[f"option_{l.lower()}"] for l in "ABCD"}, "answer": row["answer"],
+             "origin": row["origin"], "license": row["license"], "sample_id": row["sample_id"],
+             "kunci_diverifikasi": bool(row.get("kunci_diverifikasi", False))},
+            f"**{row['course_label']}** - {row['rumpun']}",
+        )
+
+
+def tab_tentang() -> None:
+    st.markdown(
+        "**Cara kerja.** Soal diubah menjadi vektor TF-IDF (potongan huruf), lalu Linear SVM yang dikalibrasi "
+        "memberi peluang untuk 23 mata kuliah. Peluang rumpun = jumlah peluang mata kuliah di rumpun itu. "
+        "Jika peluang mata kuliah di bawah ambang, aplikasi hanya menyebut rumpunnya; jika rumpun pun ragu, "
+        "atau soal sangat jauh dari semua soal latih, aplikasi menolak menebak. Semua ambang dipilih dari data "
+        "validasi. Soal serupa dicari dengan kemiripan kosinus TF-IDF di dalam mata kuliah/rumpun yang ditebak."
+    )
+    st.markdown(
+        "**Keterbatasan.** Soal latih adalah terjemahan Global-MMLU (Apache-2.0), bukan soal asli Indonesia. "
+        "Cakupan hanya 23 mata kuliah. Kunci jawaban berasal dari sumber data dan belum seluruhnya diverifikasi tim."
+    )
+    if SVM_CONFIG_PATH.exists():
+        cfg = json.loads(SVM_CONFIG_PATH.read_text())
+        st.caption(f"Model: {cfg['config']} | val macro-F1 {cfg['svm_val']['macro_f1']:.3f} | ambang {cfg['tau']}")
+    if RESULTS_CSV.exists():
+        st.caption("Hasil evaluasi final tersedia di artifacts/eval/results.csv")
 
 
 def main() -> None:
-    st.set_page_config(
-        page_title="Demo Inferensi NLP Soal Ujian",
-        layout="wide",
-    )
-
-    st.session_state.setdefault("question_input", "")
-    st.session_state.setdefault("opt_a", "")
-    st.session_state.setdefault("opt_b", "")
-    st.session_state.setdefault("opt_c", "")
-    st.session_state.setdefault("opt_d", "")
-
-    with st.sidebar:
-        st.header("Pengaturan Inferensi")
-        load_dense_opt = st.checkbox(
-            "Aktifkan Dense Embedding (E5-Small)",
-            value=True,
-            help="Menonaktifkan opsi ini membuat aplikasi hanya memakai indeks sparse (BM25 / TF-IDF) tanpa memuat model E5-Small.",
-        )
-
-    try:
-        pipeline, dense_active, dense_error = load_pipeline(load_dense_opt)
-    except Exception as exc:
-        st.error(f"Gagal memuat pipeline inferensi: {exc}")
+    st.set_page_config(page_title="Bank Soal Cerdas Indonesia", layout="wide")
+    st.title("Bank Soal Cerdas Indonesia")
+    st.caption("Tebak mata kuliah sebuah soal dan temukan latihan serupa - 23 mata kuliah, 7 rumpun")
+    missing = _artifacts_ready()
+    if missing:
+        st.error("Artefak belum ada: " + ", ".join(missing) + ". Jalankan `python run_all.py --mode dev` dulu.")
         st.stop()
+    if SVM_CONFIG_PATH.exists():
+        import sklearn
 
-    with st.sidebar:
-        if dense_error:
-            st.warning(
-                "Model dense embedding gagal dimuat; beralih ke mode sparse. "
-                f"Detail: {dense_error}"
-            )
-
-        if dense_active:
-            available_modes = ["hybrid", "bm25", "tfidf_tuned", "dense", "tfidf_raw"]
-        else:
-            available_modes = ["bm25", "tfidf_tuned", "tfidf_raw"]
-
-        retrieval_mode = st.selectbox(
-            "Mode Retrieval",
-            options=available_modes,
-            index=0,
-        )
-        top_k = st.slider(
-            "Top-K Soal Serupa",
-            min_value=1,
-            max_value=10,
-            value=3,
-        )
-        threshold = st.slider(
-            "Threshold Fallback IndoBERT",
-            min_value=0.30,
-            max_value=0.95,
-            value=float(DEFAULT_THRESHOLD),
-            step=0.05,
-            help="Jika confidence Linear SVM berada di bawah threshold ini, sistem otomatis melakukan fallback ke IndoBERT.",
-        )
-        soft_filter_threshold = st.slider(
-            "Threshold Soft Top-2 Filter",
-            min_value=0.50,
-            max_value=0.99,
-            value=float(SOFT_FILTER_THRESHOLD),
-            step=0.05,
-            help="Jika confidence berada di bawah threshold ini, retrieval mencari pada Top-2 mata kuliah teratas.",
-        )
-
-        st.divider()
-        st.caption(f"Perangkat aktif: `{pipeline.device}`")
-        st.caption("5 Target Mata Kuliah:")
-        st.caption("\n".join(f"• {lbl}" for lbl in COURSE_LABELS))
-
-    st.title("Demo Inferensi Klasifikasi dan Retrieval Soal Ujian")
-    st.write(
-        "Sistem dual-output untuk memprediksi mata kuliah Informatika/Ilmu Komputer "
-        "(Linear SVM + fallback IndoBERT) dan mencari soal serupa dari bank soal referensi "
-        "(Hybrid BM25 + E5-Small RRF)."
-    )
-
-    ex_col, btn_col = st.columns([4, 1], vertical_alignment="bottom")
-    ex_col.selectbox(
-        "Contoh Soal Cepat",
-        options=list(DEMO_EXAMPLES.keys()),
-        key="selected_example",
-    )
-    btn_col.button(
-        "Muat Contoh",
-        on_click=_load_selected_example,
-        use_container_width=True,
-    )
-
-    question_text = st.text_area(
-        "Teks Soal Ujian",
-        key="question_input",
-        height=140,
-        placeholder="Masukkan pertanyaan soal ujian berbahasa Indonesia (boleh menyertakan opsi A-D langsung atau melalui bagian opsional di bawah)...",
-    )
-
-    with st.expander("Opsi Pilihan Ganda (Opsional — A, B, C, D)"):
-        row1_a, row1_b = st.columns(2)
-        opt_a = row1_a.text_input("Opsi A", key="opt_a")
-        opt_b = row1_b.text_input("Opsi B", key="opt_b")
-        row2_c, row2_d = st.columns(2)
-        opt_c = row2_c.text_input("Opsi C", key="opt_c")
-        opt_d = row2_d.text_input("Opsi D", key="opt_d")
-
-    submitted = st.button("Prediksi dan Cari Soal Serupa", type="primary")
-    if submitted:
-        if not question_text.strip():
-            st.warning("Silakan masukkan teks soal ujian terlebih dahulu.")
-        else:
-            full_query = compose_query_text(question_text, opt_a, opt_b, opt_c, opt_d)
-            with st.spinner("Menjalankan inferensi klasifikasi dan retrieval..."):
-                result = pipeline.predict_and_retrieve(
-                    question_text=full_query,
-                    top_k=top_k,
-                    threshold=threshold,
-                    retrieval_mode=retrieval_mode,
-                    soft_filter_threshold=soft_filter_threshold,
-                )
-            st.session_state["last_result"] = result
-
-    if "last_result" in st.session_state:
-        st.divider()
-        _render_classification_result(st.session_state["last_result"])
-        st.divider()
-        _render_similar_questions(st.session_state["last_result"])
+        trained = json.loads(SVM_CONFIG_PATH.read_text()).get("sklearn_version")
+        if trained and trained != sklearn.__version__:
+            st.warning(f"Model dilatih dengan scikit-learn {trained}, tetapi terpasang {sklearn.__version__}. "
+                       f"Jalankan: pip install scikit-learn=={trained}")
+    pipe = load_pipeline()
+    t1, t2, t3 = st.tabs(["Klasifikasi & soal serupa", "Katalog", "Tentang"])
+    with t1:
+        tab_klasifikasi(pipe)
+    with t2:
+        tab_katalog(pipe)
+    with t3:
+        tab_tentang()
 
 
 if __name__ == "__main__":

@@ -1,0 +1,93 @@
+model,split,course,rumpun,f1,support
+SVM,test_terj,Algoritma & Struktur Data,Informatika,0.7222222222222222,15
+SVM,test_terj,Biologi Umum,Sains,0.8888888888888888,22
+SVM,test_terj,Dasar Teknik Elektro,Teknik Elektro,0.8181818181818182,22
+SVM,test_terj,Ekonometrika,Ekonomi & Bisnis,0.9090909090909091,17
+SVM,test_terj,Etika Bisnis,Ekonomi & Bisnis,0.8461538461538461,12
+SVM,test_terj,Fisika Dasar,Sains,0.72,13
+SVM,test_terj,Hubungan Masyarakat,Sosial & Humaniora,0.72,15
+SVM,test_terj,Hukum Internasional,Sosial & Humaniora,0.9696969696969697,16
+SVM,test_terj,Kalkulus & Aljabar Linear,Matematika & Statistika,0.8461538461538461,14
+SVM,test_terj,Keamanan Komputer,Informatika,1.0,15
+SVM,test_terj,Kimia Dasar,Sains,0.8275862068965517,15
+SVM,test_terj,Logika,Informatika,0.9411764705882353,35
+SVM,test_terj,Manajemen Pemasaran,Ekonomi & Bisnis,0.8571428571428571,35
+SVM,test_terj,Pembelajaran Mesin,Informatika,1.0,18
+SVM,test_terj,Pengantar Astronomi,Sains,0.8936170212765957,23
+SVM,test_terj,Pengantar Ekonomi Makro,Ekonomi & Bisnis,0.9107142857142857,58
+SVM,test_terj,Pengantar Ekonomi Mikro,Ekonomi & Bisnis,0.918918918918919,37
+SVM,test_terj,Pengantar Filsafat,Sosial & Humaniora,0.9285714285714286,41
+SVM,test_terj,Pengantar Manajemen,Ekonomi & Bisnis,0.7692307692307693,15
+SVM,test_terj,Pengantar Sosiologi,Sosial & Humaniora,0.723404255319149,27
+SVM,test_terj,Psikologi Umum,Psikologi,0.8985507246376812,169
+SVM,test_terj,Statistika Dasar,Matematika & Statistika,0.7777777777777778,33
+SVM,test_terj,Struktur Aljabar,Matematika & Statistika,0.967741935483871,15
+IndoBERT_median_seed,test_terj,Algoritma & Struktur Data,Informatika,0.7586206896551724,15
+IndoBERT_median_seed,test_terj,Biologi Umum,Sains,0.9545454545454546,22
+IndoBERT_median_seed,test_terj,Dasar Teknik Elektro,Teknik Elektro,0.926829268292683,22
+IndoBERT_median_seed,test_terj,Ekonometrika,Ekonomi & Bisnis,0.7741935483870968,17
+IndoBERT_median_seed,test_terj,Etika Bisnis,Ekonomi & Bisnis,0.8461538461538461,12
+IndoBERT_median_seed,test_terj,Fisika Dasar,Sains,0.8333333333333334,13
+IndoBERT_median_seed,test_terj,Hubungan Masyarakat,Sosial & Humaniora,0.6153846153846154,15
+IndoBERT_median_seed,test_terj,Hukum Internasional,Sosial & Humaniora,1.0,16
+IndoBERT_median_seed,test_terj,Kalkulus & Aljabar Linear,Matematika & Statistika,0.7142857142857143,14
+IndoBERT_median_seed,test_terj,Keamanan Komputer,Informatika,0.9090909090909091,15
+IndoBERT_median_seed,test_terj,Kimia Dasar,Sains,0.9333333333333333,15
+IndoBERT_median_seed,test_terj,Logika,Informatika,0.9714285714285714,35
+IndoBERT_median_seed,test_terj,Manajemen Pemasaran,Ekonomi & Bisnis,0.9014084507042254,35
+IndoBERT_median_seed,test_terj,Pembelajaran Mesin,Informatika,0.918918918918919,18
+IndoBERT_median_seed,test_terj,Pengantar Astronomi,Sains,0.92,23
+IndoBERT_median_seed,test_terj,Pengantar Ekonomi Makro,Ekonomi & Bisnis,0.8785046728971962,58
+IndoBERT_median_seed,test_terj,Pengantar Ekonomi Mikro,Ekonomi & Bisnis,0.7901234567901234,37
+IndoBERT_median_seed,test_terj,Pengantar Filsafat,Sosial & Humaniora,0.9411764705882353,41
+IndoBERT_median_seed,test_terj,Pengantar Manajemen,Ekonomi & Bisnis,0.8275862068965517,15
+IndoBERT_median_seed,test_terj,Pengantar Sosiologi,Sosial & Humaniora,0.8363636363636363,27
+IndoBERT_median_seed,test_terj,Psikologi Umum,Psikologi,0.9333333333333333,169
+IndoBERT_median_seed,test_terj,Statistika Dasar,Matematika & Statistika,0.684931506849315,33
+IndoBERT_median_seed,test_terj,Struktur Aljabar,Matematika & Statistika,0.9375,15
+SVM,test_asli,Algoritma & Struktur Data,Informatika,0.6666666666666666,10
+SVM,test_asli,Biologi Umum,Sains,0.8235294117647058,10
+SVM,test_asli,Dasar Teknik Elektro,Teknik Elektro,0.7692307692307693,10
+SVM,test_asli,Ekonometrika,Ekonomi & Bisnis,0.7,10
+SVM,test_asli,Etika Bisnis,Ekonomi & Bisnis,0.46153846153846156,10
+SVM,test_asli,Fisika Dasar,Sains,0.5882352941176471,10
+SVM,test_asli,Hubungan Masyarakat,Sosial & Humaniora,0.7777777777777778,10
+SVM,test_asli,Hukum Internasional,Sosial & Humaniora,1.0,10
+SVM,test_asli,Kalkulus & Aljabar Linear,Matematika & Statistika,0.631578947368421,10
+SVM,test_asli,Keamanan Komputer,Informatika,0.8421052631578947,10
+SVM,test_asli,Kimia Dasar,Sains,0.9473684210526315,10
+SVM,test_asli,Logika,Informatika,0.3333333333333333,10
+SVM,test_asli,Manajemen Pemasaran,Ekonomi & Bisnis,0.8,10
+SVM,test_asli,Pembelajaran Mesin,Informatika,0.5,10
+SVM,test_asli,Pengantar Astronomi,Sains,0.9090909090909091,10
+SVM,test_asli,Pengantar Ekonomi Makro,Ekonomi & Bisnis,0.782608695652174,10
+SVM,test_asli,Pengantar Ekonomi Mikro,Ekonomi & Bisnis,0.6666666666666666,10
+SVM,test_asli,Pengantar Filsafat,Sosial & Humaniora,0.7,10
+SVM,test_asli,Pengantar Manajemen,Ekonomi & Bisnis,0.75,10
+SVM,test_asli,Pengantar Sosiologi,Sosial & Humaniora,0.47058823529411764,10
+SVM,test_asli,Psikologi Umum,Psikologi,0.46511627906976744,10
+SVM,test_asli,Statistika Dasar,Matematika & Statistika,0.6086956521739131,10
+SVM,test_asli,Struktur Aljabar,Matematika & Statistika,0.7777777777777778,10
+IndoBERT_median_seed,test_asli,Algoritma & Struktur Data,Informatika,0.625,10
+IndoBERT_median_seed,test_asli,Biologi Umum,Sains,1.0,10
+IndoBERT_median_seed,test_asli,Dasar Teknik Elektro,Teknik Elektro,0.9,10
+IndoBERT_median_seed,test_asli,Ekonometrika,Ekonomi & Bisnis,0.625,10
+IndoBERT_median_seed,test_asli,Etika Bisnis,Ekonomi & Bisnis,0.9473684210526315,10
+IndoBERT_median_seed,test_asli,Fisika Dasar,Sains,1.0,10
+IndoBERT_median_seed,test_asli,Hubungan Masyarakat,Sosial & Humaniora,0.8421052631578947,10
+IndoBERT_median_seed,test_asli,Hukum Internasional,Sosial & Humaniora,0.8235294117647058,10
+IndoBERT_median_seed,test_asli,Kalkulus & Aljabar Linear,Matematika & Statistika,0.782608695652174,10
+IndoBERT_median_seed,test_asli,Keamanan Komputer,Informatika,0.9090909090909091,10
+IndoBERT_median_seed,test_asli,Kimia Dasar,Sains,0.9523809523809523,10
+IndoBERT_median_seed,test_asli,Logika,Informatika,0.631578947368421,10
+IndoBERT_median_seed,test_asli,Manajemen Pemasaran,Ekonomi & Bisnis,0.8421052631578947,10
+IndoBERT_median_seed,test_asli,Pembelajaran Mesin,Informatika,0.7272727272727273,10
+IndoBERT_median_seed,test_asli,Pengantar Astronomi,Sains,1.0,10
+IndoBERT_median_seed,test_asli,Pengantar Ekonomi Makro,Ekonomi & Bisnis,0.8571428571428571,10
+IndoBERT_median_seed,test_asli,Pengantar Ekonomi Mikro,Ekonomi & Bisnis,0.7692307692307693,10
+IndoBERT_median_seed,test_asli,Pengantar Filsafat,Sosial & Humaniora,0.8235294117647058,10
+IndoBERT_median_seed,test_asli,Pengantar Manajemen,Ekonomi & Bisnis,0.18181818181818182,10
+IndoBERT_median_seed,test_asli,Pengantar Sosiologi,Sosial & Humaniora,0.6,10
+IndoBERT_median_seed,test_asli,Psikologi Umum,Psikologi,0.5405405405405406,10
+IndoBERT_median_seed,test_asli,Statistika Dasar,Matematika & Statistika,0.8235294117647058,10
+IndoBERT_median_seed,test_asli,Struktur Aljabar,Matematika & Statistika,0.6666666666666666,10

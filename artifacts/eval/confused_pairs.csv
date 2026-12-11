@@ -1,0 +1,53 @@
+actual,predicted,count,same_rumpun
+Pengantar Sosiologi,Psikologi Umum,4,False
+Pembelajaran Mesin,Statistika Dasar,4,False
+Logika,Dasar Teknik Elektro,3,False
+Etika Bisnis,Pengantar Filsafat,2,False
+Fisika Dasar,Pengantar Astronomi,2,True
+Pengantar Ekonomi Mikro,Pengantar Ekonomi Makro,2,True
+Pengantar Manajemen,Psikologi Umum,2,False
+Pengantar Filsafat,Psikologi Umum,2,False
+Logika,Kalkulus & Aljabar Linear,2,False
+Etika Bisnis,Psikologi Umum,2,False
+Hubungan Masyarakat,Psikologi Umum,2,False
+Biologi Umum,Psikologi Umum,2,False
+Pembelajaran Mesin,Ekonometrika,2,False
+Algoritma & Struktur Data,Psikologi Umum,1,False
+Algoritma & Struktur Data,Pengantar Sosiologi,1,False
+Algoritma & Struktur Data,Keamanan Komputer,1,True
+Algoritma & Struktur Data,Statistika Dasar,1,False
+Biologi Umum,Fisika Dasar,1,True
+Ekonometrika,Pengantar Ekonomi Makro,1,True
+Ekonometrika,Pengantar Ekonomi Mikro,1,True
+Hubungan Masyarakat,Pengantar Ekonomi Mikro,1,False
+Fisika Dasar,Psikologi Umum,1,False
+Fisika Dasar,Dasar Teknik Elektro,1,False
+Fisika Dasar,Kalkulus & Aljabar Linear,1,False
+Ekonometrika,Psikologi Umum,1,False
+Etika Bisnis,Hubungan Masyarakat,1,False
+Etika Bisnis,Manajemen Pemasaran,1,True
+Etika Bisnis,Pengantar Ekonomi Mikro,1,True
+Kimia Dasar,Fisika Dasar,1,True
+Keamanan Komputer,Psikologi Umum,1,False
+Keamanan Komputer,Algoritma & Struktur Data,1,True
+Logika,Ekonometrika,1,False
+Kalkulus & Aljabar Linear,Struktur Aljabar,1,True
+Kalkulus & Aljabar Linear,Dasar Teknik Elektro,1,False
+Kalkulus & Aljabar Linear,Psikologi Umum,1,False
+Kalkulus & Aljabar Linear,Pengantar Ekonomi Makro,1,False
+Manajemen Pemasaran,Pengantar Ekonomi Mikro,1,True
+Manajemen Pemasaran,Statistika Dasar,1,False
+Logika,Pembelajaran Mesin,1,True
+Logika,Psikologi Umum,1,False
+Pengantar Filsafat,Pengantar Sosiologi,1,True
+Pengantar Manajemen,Manajemen Pemasaran,1,True
+Pengantar Manajemen,Pengantar Ekonomi Mikro,1,True
+Pengantar Ekonomi Makro,Psikologi Umum,1,False
+Pengantar Sosiologi,Pengantar Ekonomi Mikro,1,False
+Pengantar Sosiologi,Pengantar Filsafat,1,True
+Statistika Dasar,Dasar Teknik Elektro,1,False
+Statistika Dasar,Pembelajaran Mesin,1,False
+Statistika Dasar,Psikologi Umum,1,False
+Struktur Aljabar,Algoritma & Struktur Data,1,False
+Struktur Aljabar,Pengantar Sosiologi,1,False
+Struktur Aljabar,Psikologi Umum,1,False

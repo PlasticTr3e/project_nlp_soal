@@ -1,0 +1,105 @@
+{
+  "history": [
+    {
+      "timestamp": "2026-12-10T09:53:03.371137+00:00",
+      "reason": "first run"
+    }
+  ],
+  "translation_gap_svm_macro_f1": {
+    "value": 0.1688222865309995,
+    "ci_low": 0.10629978055197437,
+    "ci_high": 0.2445788374009918
+  },
+  "mcnemar_svm_vs_indobert": {
+    "test_terj": {
+      "svm_right_bert_wrong": 39,
+      "svm_wrong_bert_right": 41,
+      "p_value": 0.911072121226093
+    },
+    "test_asli": {
+      "svm_right_bert_wrong": 19,
+      "svm_wrong_bert_right": 39,
+      "p_value": 0.011928139715763179
+    }
+  },
+  "rating_sheets": {
+    "n_queries": 50,
+    "n_pairs": 250,
+    "sheets": [
+      "/content/project_nlp_soal/data/manual/penilaian_rater1.csv",
+      "/content/project_nlp_soal/data/manual/penilaian_rater2.csv"
+    ]
+  },
+  "svm_config": {
+    "config": {
+      "analyzer": "word",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "C": 10.0
+    },
+    "classes": [
+      "Algoritma & Struktur Data",
+      "Biologi Umum",
+      "Dasar Teknik Elektro",
+      "Ekonometrika",
+      "Etika Bisnis",
+      "Fisika Dasar",
+      "Hubungan Masyarakat",
+      "Hukum Internasional",
+      "Kalkulus & Aljabar Linear",
+      "Keamanan Komputer",
+      "Kimia Dasar",
+      "Logika",
+      "Manajemen Pemasaran",
+      "Pembelajaran Mesin",
+      "Pengantar Astronomi",
+      "Pengantar Ekonomi Makro",
+      "Pengantar Ekonomi Mikro",
+      "Pengantar Filsafat",
+      "Pengantar Manajemen",
+      "Pengantar Sosiologi",
+      "Psikologi Umum",
+      "Statistika Dasar",
+      "Struktur Aljabar"
+    ],
+    "baselines_val": [
+      {
+        "model": "Baseline: kelas terbanyak",
+        "macro_f1": 0.017124692370795735,
+        "accuracy": 0.24522760646108663,
+        "rumpun_accuracy": 0.24522760646108663
+      },
+      {
+        "model": "Baseline: TF-IDF + Complement NB",
+        "macro_f1": 0.7853753244656165,
+        "accuracy": 0.8252569750367107,
+        "rumpun_accuracy": 0.8781204111600588
+      }
+    ],
+    "svm_val": {
+      "macro_f1": 0.8412306180204974,
+      "accuracy": 0.8604992657856094,
+      "rumpun_accuracy": 0.920704845814978
+    },
+    "tau": {
+      "tau_course": 0.51,
+      "tau_rumpun": 0.51,
+      "sim_gate": 0.17867264300102023
+    },
+    "val_status_distribution": {
+      "mata_kuliah": 0.859,
+      "ditolak": 0.0984,
+      "rumpun": 0.0426
+    },
+    "latency_ms_per_query_cpu": 2.858,
+    "vocab_size": 11292,
+    "n_train": 3179,
+    "n_val": 681,
+    "split_fingerprint": "81ebe7ba06419eee",
+    "sklearn_version": "1.10.0"
+  },
+  "results_csv": "/content/project_nlp_soal/artifacts/eval/results.csv"
+}

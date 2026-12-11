@@ -4,9 +4,7 @@ from pathlib import Path
 import joblib
 import numpy as np
 import pandas as pd
-import torch
 from scipy.sparse import csr_matrix, load_npz
-from sentence_transformers import SentenceTransformer
 from sklearn.feature_extraction.text import CountVectorizer, TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
@@ -15,13 +13,14 @@ if __package__ in (None, ""):
 
 from src.config import (
     BANK_MATRIX_PATH,
+    CATALOG_PATH,
+    RETRIEVAL_DUP_COSINE,
     DENSE_EMBEDDINGS_PATH,
     DENSE_MODEL_NAME,
     RETRIEVAL_BM25_TF_PATH,
     RETRIEVAL_BM25_VECTORIZER_PATH,
     RETRIEVAL_TFIDF_MATRIX_PATH,
     RETRIEVAL_TFIDF_VECTORIZER_PATH,
-    TRAIN_REF_PATH,
     VECTORIZER_PATH,
 )
 from src.features import load_tfidf_artifacts
@@ -39,7 +38,7 @@ class QuestionRetriever:
         bm25_tf_matrix: csr_matrix | None = None,
         bm25_vectorizer: CountVectorizer | None = None,
         dense_embeddings: np.ndarray | None = None,
-        dense_model: SentenceTransformer | None = None,
+        dense_model=None,
     ) -> None:
         self.tfidf_matrix = tfidf_matrix.tocsr()
         self.vectorizer = vectorizer
@@ -66,6 +65,8 @@ class QuestionRetriever:
         self.dense_model = dense_model
 
         self._course_labels = self.metadata_df["course_label"].to_numpy()
+        self._rumpun_labels = self.metadata_df["rumpun"].to_numpy() if "rumpun" in self.metadata_df else None
+        self._ids = self.metadata_df["sample_id"].to_numpy()
 
         if self.bm25_tf_matrix is not None and self.bm25_vectorizer is not None:
             self._bm25_dl = np.asarray(self.bm25_tf_matrix.sum(axis=1)).ravel().astype(np.float64)
@@ -90,9 +91,9 @@ class QuestionRetriever:
         cls,
         matrix_path: Path = BANK_MATRIX_PATH,
         vectorizer_path: Path = VECTORIZER_PATH,
-        metadata_path: Path = TRAIN_REF_PATH,
+        metadata_path: Path = CATALOG_PATH,
         load_v2_indices: bool = True,
-        load_dense: bool = True,
+        load_dense: bool = False,
         dense_model_name: str = DENSE_MODEL_NAME,
         device: str | None = None,
     ) -> "QuestionRetriever":
@@ -117,6 +118,10 @@ class QuestionRetriever:
                 bm25_mat = load_npz(RETRIEVAL_BM25_TF_PATH).tocsr()
 
         if load_dense and DENSE_EMBEDDINGS_PATH.exists():
+            # Dense E5 is an ablation only; imported lazily so the app never needs torch.
+            import torch
+            from sentence_transformers import SentenceTransformer
+
             dense_emb = np.load(DENSE_EMBEDDINGS_PATH).astype(np.float32)
             target_device = device or ("cuda" if torch.cuda.is_available() else "cpu")
             dense_model = SentenceTransformer(dense_model_name, device=target_device)
@@ -223,10 +228,12 @@ class QuestionRetriever:
         query_text: str,
         subject_filter: str | None = None,
         top_k: int = 5,
-        mode: str = "hybrid",
+        mode: str = "tfidf_tuned",
         course_weights: dict[str, float] | None = None,
         exclude_exact_match: bool = True,
-        exact_match_threshold: float = 0.999,
+        exact_match_threshold: float = RETRIEVAL_DUP_COSINE,
+        rumpun_filter: str | None = None,
+        exclude_ids: set[str] | None = None,
         rrf_k: int = 60,
         query_dense_vec: np.ndarray | None = None,
     ) -> list[dict]:
@@ -242,27 +249,31 @@ class QuestionRetriever:
             mask = np.isin(self._course_labels, allowed_courses)
         elif subject_filter is not None:
             mask = self._course_labels == subject_filter
+        elif rumpun_filter is not None and self._rumpun_labels is not None:
+            mask = self._rumpun_labels == rumpun_filter
         else:
             mask = np.ones(self.tfidf_matrix.shape[0], dtype=bool)
+        if exclude_ids:
+            mask &= ~np.isin(self._ids, list(exclude_ids))
 
         candidate_indices = np.flatnonzero(mask)
         if candidate_indices.size == 0:
             return []
 
-        q_raw = self.vectorizer.transform([query_text])
-        raw_scores = cosine_similarity(q_raw, self.tfidf_matrix[candidate_indices]).ravel()
+        # raw classifier-space scores (char n-grams, slow) only when that mode is requested
+        raw_scores: np.ndarray | None = None
+        if mode == "tfidf_raw":
+            q_raw = self.vectorizer.transform([query_text])
+            raw_scores = (self.tfidf_matrix[candidate_indices] @ q_raw.T).toarray().ravel()
 
         tuned_scores: np.ndarray | None = None
         bm25_scores: np.ndarray | None = None
         dense_scores: np.ndarray | None = None
         rrf_scores: np.ndarray | None = None
 
-        if mode in {"tfidf_tuned", "hybrid"}:
-            q_tuned = self.retrieval_vectorizer.transform([query_text])
-            tuned_scores = cosine_similarity(
-                q_tuned,
-                self.retrieval_tfidf_matrix[candidate_indices],
-            ).ravel()
+        # tuned (word, stopword-aware) cosine is cheap: always computed, also used for the duplicate filter
+        q_tuned = self.retrieval_vectorizer.transform([query_text])
+        tuned_scores = (self.retrieval_tfidf_matrix[candidate_indices] @ q_tuned.T).toarray().ravel()
 
         if mode in {"bm25", "hybrid"}:
             bm25_scores = self._score_bm25(query_text, candidate_indices)
@@ -308,15 +319,12 @@ class QuestionRetriever:
         order = np.argsort(rank_scores)[::-1]
         results: list[dict] = []
         for local_idx in order:
-            if exclude_exact_match:
-                is_exact_raw = float(raw_scores[local_idx]) >= exact_match_threshold
-                is_exact_tuned = tuned_scores is not None and float(tuned_scores[local_idx]) >= exact_match_threshold
-                if is_exact_raw or is_exact_tuned:
-                    continue
+            if exclude_exact_match and float(tuned_scores[local_idx]) >= exact_match_threshold:
+                continue  # (near-)identical to the query: not a useful "similar" item
 
             row_idx = int(candidate_indices[local_idx])
             row = self.metadata_df.iloc[row_idx]
-            sparse_val = float(tuned_scores[local_idx]) if tuned_scores is not None else float(raw_scores[local_idx])
+            sparse_val = float(tuned_scores[local_idx])
             results.append(
                 {
                     "rank": len(results) + 1,
@@ -329,6 +337,9 @@ class QuestionRetriever:
                     "dataset_source": str(row.get("dataset_source", "global_mmlu_id")),
                     "subject": str(row["subject"]),
                     "course_label": str(row["course_label"]),
+                    "rumpun": str(row.get("rumpun", "")),
+                    "origin": str(row.get("origin", "")),
+                    "license": str(row.get("license", "")),
                     "question": str(row["question"]),
                     "options": {
                         "A": str(row["option_a"]),
@@ -337,6 +348,7 @@ class QuestionRetriever:
                         "D": str(row["option_d"]),
                     },
                     "answer": str(row["answer"]),
+                    "kunci_diverifikasi": bool(row.get("kunci_diverifikasi", False)),
                 }
             )
             if len(results) >= top_k:
