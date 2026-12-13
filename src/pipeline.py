@@ -1,7 +1,3 @@
-"""Inference pipeline used by the app: calibrated SVM + two-tier decision + TF-IDF cosine retrieval.
-
-No IndoBERT, no torch: IndoBERT is a paper-only comparator (see train_indobert.py / evaluate.py).
-"""
 import json
 import sys
 import time

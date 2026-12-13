@@ -1,8 +1,8 @@
 .venv/
 __pycache__/
 *.pyc
-# large model weights -> shared Google Drive, not git
 artifacts/indobert_s*/
 artifacts/indobert_checkpoints/
 artifacts/indobert_model/
 artifacts/bank_soal_dense.npy
+.streamlit/*
